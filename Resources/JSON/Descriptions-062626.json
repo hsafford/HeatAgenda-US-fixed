@@ -23,7 +23,7 @@
   {
     "Element": "Pillar",
     "Name": "Safe Communities",
-    "Description": "Help every community get heat-safe.",
+    "Description": "Help every community get heat-ready.",
     "AreasOfAlignment": "Disaster readiness and resilience; effective government; economic development.",
     "KeyStakeholders": "State legislatures, governors' offices, state chief heat and resilience officers, state emergency management agencies, state public health agencies, state environmental and climate agencies, state departments of transportation, state departments of agriculture, state departments of corrections, and state energy offices, public utility commissions, city councils, mayors' offices, county boards (elected supervisors and agency staff, local emergency management departments, local public health departments, local chief heat and resilience officers, metropolitan planning organizations, regional planning organizations, investor-owned and municipal utilities, grid operators, battery storage and virtual power plant providers, data centers, insurance industry, and construction industry, agricultural sector stakeholders, hospitals and health systems, community health workers, community-based organizations, tribal health organizations, academic institutions, state and community foundations, and faith-based organizations."
   },
@@ -101,35 +101,35 @@
     "Element": "Recommendation",
     "Name": "Prepare for higher temperatures as an acute emergency as well as a chronic risk",
     "Description": "Every government should have plans for annual heat preparedness and long-term risk mitigation as well as strategies to coordinate with surrounding governments on efforts.",
-    "AlignmentWithPillar": "Communities will be heat-safe when they create new plans or integrate extreme heat throughout existing plans and protocols.",
+    "AlignmentWithPillar": "Communities will be heat-ready when they create new plans or integrate extreme heat throughout existing plans and protocols.",
     "WaysToMeasureProgress": "Number of communities planning for extreme heat; number of plans with heat-related actions; number of communities reporting progress towards heat-related objectives; reductions in heat-related illness and death; reductions in economic losses; averted infrastructure damages; increase in public trust."
   },
   {
     "Element": "Recommendation",
     "Name": "Establish a governance structure and training for extreme heat",
     "Description": "Every government should designate a public official (either a new hire or current employee) with authority and budget to lead heat efforts, coordinate interagency and intergovernmental efforts, and form partnerships with nonprofits, health systems, and the private sector. Every government should also upskill all frontline employees in their roles for heat mitigation and response.",
-    "AlignmentWithPillar": "Communities will be heat-safe when they have leadership in place dedicated to addressing the issue and ensuring all key stakeholders are playing their part in extreme heat preparedness, response and resilience.",
+    "AlignmentWithPillar": "Communities will be heat-ready when they have leadership in place dedicated to addressing the issue and ensuring all key stakeholders are playing their part in extreme heat preparedness, response and resilience.",
     "WaysToMeasureProgress": "Number of communities with a designated heat point person; number of partners involved in preparedness, response, and resilience; number of public employees trained to be a part of heat response; increases in budgets for heat-related activities."
   },
   {
     "Element": "Recommendation",
     "Name": "Assess heat’s impacts and costs",
     "Description": "Every government should track heat impacts on people, infrastructure, the economy, and their budgets and set goals to reduce heat’s effects.",
-    "AlignmentWithPillar": "Communities will be heat-safe when they understand the costs and impacts and use that to guide decision-making.",
+    "AlignmentWithPillar": "Communities will be heat-ready when they understand the costs and impacts and use that to guide decision-making.",
     "WaysToMeasureProgress": "Number of communities tracking heat’s impacts and costs; number of communities that have identified heat-vulnerable populations and systems; number of communities with goals to reduce heat’s impacts; shown benefits of data-informed response like reductions in heat-related illness and deaths, economic losses, and infrastructure damages."
   },
   {
     "Element": "Recommendation",
     "Name": "Declare and respond to heat as an emergency",
     "Description": "Every government should have and deploy the resources to protect their populations, such as shelter and welfare checks. Every government should prepare for infrastructure failures like of energy and water systems.",
-    "AlignmentWithPillar": "Communities will be heat-safe when they can execute response measures that save lives and prevent infrastructure damage.",
+    "AlignmentWithPillar": "Communities will be heat-ready when they can execute response measures that save lives and prevent infrastructure damage.",
     "WaysToMeasureProgress": "Number of communities that can initiate response activities; Averted heat-related illness and deaths due to response activities; reductions in economic impacts of high heat events; prevention of high-risk outage events."
   },
   {
     "Element": "Recommendation",
     "Name": "Shape and finance heat-resilient infrastructure",
     "Description": "Every government should set incentives or requirements to reduce heat’s impacts on people and infrastructure and identify or create public and private funding for building and maintaining heat-resilient infrastructure like trees, shade, back up power for critical facilities, and grid upgrades.",
-    "AlignmentWithPillar": "Communities will be heat-safe when they are built for a hotter future.",
+    "AlignmentWithPillar": "Communities will be heat-ready when they are built for a hotter future.",
     "WaysToMeasureProgress": "Increase in the number of critical infrastructure systems prepared for extreme temperatures; increase in the shaded area in communities; increase in the number of trees in communities; increase in the number of blue spaces available in communities; increase in maintenance budgets for heat-related infrastructure; number of communities able to develop heat-resilient infrastructure project; increase in available resourcing for heat-resilience."
   },
   {

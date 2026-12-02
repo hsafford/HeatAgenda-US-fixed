@@ -31,7 +31,7 @@ const ReccOverviews = {
     ],
     "Safe Communities":[
         "To help every community",
-        "get heat-safe, policymakers should:"
+        "get heat-ready, policymakers should:"
     ]
 }
 
