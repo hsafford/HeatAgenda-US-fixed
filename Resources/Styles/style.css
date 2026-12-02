@@ -1037,6 +1037,52 @@ main.StateExplorerContent > *{
   clip-path: var(--ArrowUp);
 }
 
+/* Case Study Accordion */
+.CaseStudyAccordion{
+  border: var(--BorderLight) solid rgba(0, 0, 0, 0.12);
+  border-left: 3px solid var(--Accent100);
+  background-color: #ffffff;
+  padding: 1rem;
+}
+
+.CaseStudyAccordionSummary{
+  cursor: pointer;
+  font-weight: 700;
+  font-size: var(--FontSize-Med);
+  color: var(--Accent100);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.CaseStudyAccordionSummary::marker{
+  content: '';
+}
+
+.CaseStudyAccordionSummary::-webkit-details-marker{
+  display: none;
+}
+
+.CaseStudyAccordionSummary::before{
+  content: '';
+  display: inline-block;
+  flex-shrink: 0;
+  width: 0.55rem;
+  aspect-ratio: 1/1;
+  background-color: currentColor;
+  clip-path: var(--ArrowRight);
+  transition: transform 150ms ease;
+}
+
+.CaseStudyAccordion[open] > .CaseStudyAccordionSummary::before{
+  transform: rotate(90deg);
+}
+
+.CaseStudyAccordionList{
+  margin-top: 1rem;
+}
+
 /* Action Card */
 .ActionCard{
   list-style: none;

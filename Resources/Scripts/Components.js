@@ -518,6 +518,49 @@ export const caseStudyItem =({
     return CaseStudyItem
 }
 
+export function caseStudyItemFromRecord(study){
+    const AssociatedStatesArr = (study.State || '').split(',').map(s => s.trim()).filter(Boolean)
+    const LocationPills = AssociatedStatesArr.map(state => locationPill({ State: state }))
+
+    const SourceTitles = study['Link Title'] ? study['Link Title'].split(',').map(s => s.trim()) : []
+    const SourceUrls = study['Link URL'] ? study['Link URL'].split(',').map(s => s.trim()) : []
+    const Sources = SourceTitles.map((title, index) => ({
+        Title: title,
+        Url: SourceUrls[index] || ''
+    }))
+
+    const item = caseStudyItem({
+        Title: study['Case Study Title'],
+        LocationPills,
+        DescriptionText: study['Description'],
+        Sources,
+        Pillar: study['Pillar'],
+        Recc: study['Recommendation'],
+        PType: study['Policy Type']
+    })
+    item.dataset.states = AssociatedStatesArr.join('|')
+    return item
+}
+
+export const CaseStudyAccordion =(CaseStudies=[])=>{
+    if(!CaseStudies.length) return null
+
+    const Accordion = document.createElement('details')
+    Accordion.classList.add('CaseStudyAccordion')
+
+    const Summary = document.createElement('summary')
+    Summary.classList.add('CaseStudyAccordionSummary')
+    Summary.textContent = `See this strategy in action — ${CaseStudies.length} real-world example${CaseStudies.length === 1 ? '' : 's'}`
+    Accordion.append(Summary)
+
+    const List = document.createElement('ul')
+    List.classList.add('CaseStudyAccordionList', 'gridList')
+    CaseStudies.forEach(study => List.append(caseStudyItemFromRecord(study)))
+    Accordion.append(List)
+
+    return Accordion
+}
+
 const DrillDownFilterMenuItem = (value)=>{
     const MenuItem = document.createElement('button')
     MenuItem.value = value;

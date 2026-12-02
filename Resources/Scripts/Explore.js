@@ -61,6 +61,8 @@ async function render(){
         if(panel) level.append(panel)
         level.append(renderPrompt())
         level.append(renderActions())
+        const caseStudies = renderCaseStudies()
+        if(caseStudies) level.append(caseStudies)
     }
 
     ExploreContent.append(level)
@@ -341,6 +343,15 @@ function renderPolicyTypeButtons(){
         state.policyType = type
         render()
     })
+}
+
+function renderCaseStudies(){
+    const matches = Parser.Data.CaseStudies.filter(r =>
+        r.Pillar === state.pillar &&
+        r.Recommendation === state.recommendation &&
+        r['Policy Type'] === state.policyType
+    )
+    return Cmpnt.CaseStudyAccordion(matches)
 }
 
 function renderActions(){
