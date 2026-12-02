@@ -251,25 +251,65 @@ function getActionExampleLinks(ActionItemData, type){
     wrapper.append(label)
 
     const URLS = Parser.parseUrlList(ActionItemData[`${type} Link URL`]) || []
-    const pairs = LinkTitles.map((Title, i) => ({
-        title: Title.trim(),
-        url: URLS[i] || (URLS.length === 1 ? URLS[0] : '#')
-    }))
-    pairs.sort((a, b) => a.title.localeCompare(b.title, undefined, {sensitivity: 'base'}))
+    // Only attach a URL to a specific title when the pairing is unambiguous
+    // (equal counts, or one shared URL for every title). Otherwise a title
+    // list with a different count than its URL list (a comma inside one
+    // place name, a prose sentence, a missing/extra link) would silently
+    // shift every later title onto the wrong URL.
+    const canPairByPosition = URLS.length > 0 && (URLS.length === LinkTitles.length || URLS.length === 1)
 
     const list = document.createElement('ul')
     list.classList.add('ActionExamplesLinks')
-    pairs.forEach(({title, url}) => {
-        const li = document.createElement('li')
-        const ExampleLink = document.createElement('a')
-        ExampleLink.target = '_blank'
-        ExampleLink.rel = 'noopener'
-        ExampleLink.innerText = title
-        ExampleLink.href = url
-        li.append(ExampleLink)
-        list.append(li)
-    })
+
+    if(canPairByPosition){
+        const pairs = LinkTitles.map((Title, i) => ({
+            title: Title.trim(),
+            url: URLS[i] || URLS[0]
+        }))
+        pairs.sort((a, b) => a.title.localeCompare(b.title, undefined, {sensitivity: 'base'}))
+        pairs.forEach(({title, url}) => {
+            const li = document.createElement('li')
+            const ExampleLink = document.createElement('a')
+            ExampleLink.target = '_blank'
+            ExampleLink.rel = 'noopener'
+            ExampleLink.innerText = title
+            ExampleLink.href = url
+            li.append(ExampleLink)
+            list.append(li)
+        })
+    } else {
+        LinkTitles.map(title => title.trim())
+            .sort((a, b) => a.localeCompare(b, undefined, {sensitivity: 'base'}))
+            .forEach(title => {
+                const li = document.createElement('li')
+                li.textContent = title
+                list.append(li)
+            })
+    }
     wrapper.append(list)
+
+    if(!canPairByPosition && URLS.length){
+        const sources = document.createElement('div')
+        sources.classList.add('ActionExamplesSources')
+        const sourcesLabel = document.createElement('div')
+        sourcesLabel.classList.add('ActionExamplesSourcesLabel')
+        sourcesLabel.textContent = 'Sources'
+        sources.append(sourcesLabel)
+        const sourcesList = document.createElement('ul')
+        sourcesList.classList.add('ActionExamplesSourcesLinks')
+        URLS.forEach((url, i) => {
+            const li = document.createElement('li')
+            const a = document.createElement('a')
+            a.target = '_blank'
+            a.rel = 'noopener'
+            a.href = url
+            a.textContent = `Source ${i + 1}`
+            li.append(a)
+            sourcesList.append(li)
+        })
+        sources.append(sourcesList)
+        wrapper.append(sources)
+    }
 
     return wrapper
 }

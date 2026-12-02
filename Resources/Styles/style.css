@@ -1169,6 +1169,35 @@ main.StateExplorerContent > *{
   }
 }
 
+.ActionExamplesSources{
+  margin-top: 0.5rem;
+}
+
+.ActionExamplesSourcesLabel{
+  font-weight: 700;
+  font-size: 0.75rem;
+  color: var(--Accent100);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.ActionExamplesSourcesLinks{
+  margin: 0;
+  padding-left: 1.25rem;
+  list-style: disc outside;
+
+  & > li::marker{
+    color: var(--Accent100);
+  }
+
+  & a{
+    color: var(--Accent100);
+    text-decoration: underline;
+    max-width: none;
+  }
+}
+
 /* Explore */
 
 /* Implementation Guide drill-down */
