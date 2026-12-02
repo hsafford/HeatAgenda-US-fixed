@@ -67,7 +67,10 @@ const ReccsGroup =(Pillar)=>{
 function addStats(statContainer, statsFor){
      const stats = Parser.pullAllOf(Parser.Data.PullQuotes, 'StatFor', statsFor);
      stats.forEach((stat)=>{
-        const statBox = Cmpnt.statBlock(stat.StatNum, stat.StatText)
+        const StatNum = stat.StatText.includes('organizations')
+            ? String(Parser.Data.Signitories.length)
+            : stat.StatNum
+        const statBox = Cmpnt.statBlock(StatNum, stat.StatText)
         statContainer.append(statBox)
      })
 }

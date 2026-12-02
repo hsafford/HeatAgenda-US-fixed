@@ -15,6 +15,9 @@ function addHomeStats(){
     if(!statContainer) return
 
     const introStats = Parser.pullAllOf(Parser.Data.PullQuotes, 'StatFor', 'Agenda Introduction')
+        .map((stat) => stat.StatText.includes('organizations')
+            ? { ...stat, StatNum: String(Parser.Data.Signitories.length) }
+            : stat)
     const costStat = Parser.pullAllOf(Parser.Data.PullQuotes, 'StatFor', 'Safe Communities')
         .find((stat) => stat.StatNum.includes('162'))
 
