@@ -50,12 +50,5 @@ function addPillarCards(){
     })
 }
 
-function updateSignatoryCounts(){
-    document.querySelectorAll('.SignatoryCount').forEach((el) => {
-        el.textContent = Parser.Data.Signitories.length
-    })
-}
-
 addHomeStats()
 addPillarCards()
-updateSignatoryCounts()
