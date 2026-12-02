@@ -996,7 +996,8 @@ const PanelTableListRow =(label, text, delimiter=';')=>{
     const list = document.createElement('ul')
     items.forEach(item => {
         const li = document.createElement('li')
-        li.textContent = item.replace(/\.$/, '')
+        const text = item.replace(/\.$/, '')
+        li.textContent = text.charAt(0).toUpperCase() + text.slice(1)
         list.append(li)
     })
     val.append(list)
