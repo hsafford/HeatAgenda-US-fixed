@@ -425,7 +425,8 @@ export const caseStudyItem =({
     Sources=[],
     Pillar="Pillar",
     Recc="Policy Recommendation",
-    PType="Policy Type"
+    PType="Policy Type",
+    ShowTaxonomy=true
 }={})=>{
 
     const CaseStudyItem = document.createElement('li')
@@ -446,32 +447,38 @@ export const caseStudyItem =({
     StateNode.classList.add('CaseStudyFlag-State')
     StateNode.textContent = primaryState || '—'
     StateNode.dataset.defaultState = primaryState || ''
-    const ArrowNode = document.createElement('span')
-    ArrowNode.classList.add('CaseStudyFlag-Arrow')
-    ArrowNode.setAttribute('aria-hidden', 'true')
-    ArrowNode.textContent = '→'
-    const PillarNode = document.createElement('span')
-    PillarNode.classList.add('CaseStudyFlag-Pillar')
-    PillarNode.textContent = Pillar
-    Flag.append(StateNode, ArrowNode, PillarNode)
+    Flag.append(StateNode)
+    if(ShowTaxonomy){
+        const ArrowNode = document.createElement('span')
+        ArrowNode.classList.add('CaseStudyFlag-Arrow')
+        ArrowNode.setAttribute('aria-hidden', 'true')
+        ArrowNode.textContent = '→'
+        const PillarNode = document.createElement('span')
+        PillarNode.classList.add('CaseStudyFlag-Pillar')
+        PillarNode.textContent = Pillar
+        Flag.append(ArrowNode, PillarNode)
+    }
 
     const CaseStudyTitle = document.createElement('h4')
     CaseStudyTitle.classList.add('CaseStudyTitle')
     CaseStudyTitle.textContent = Title
 
-    const Taxonomy = document.createElement('div')
-    Taxonomy.classList.add('CaseStudyTaxonomy');
-    const ReccNode = document.createElement('span')
-    ReccNode.classList.add('CaseStudyTaxonomy-Recc')
-    ReccNode.textContent = Recc
-    const TaxonomyArrow = document.createElement('span')
-    TaxonomyArrow.classList.add('CaseStudyTaxonomy-Arrow')
-    TaxonomyArrow.setAttribute('aria-hidden', 'true')
-    TaxonomyArrow.textContent = '→'
-    const PTypeNode = document.createElement('span')
-    PTypeNode.classList.add('CaseStudyTaxonomy-PType')
-    PTypeNode.textContent = PType
-    Taxonomy.append(ReccNode, TaxonomyArrow, PTypeNode)
+    let Taxonomy = null
+    if(ShowTaxonomy){
+        Taxonomy = document.createElement('div')
+        Taxonomy.classList.add('CaseStudyTaxonomy');
+        const ReccNode = document.createElement('span')
+        ReccNode.classList.add('CaseStudyTaxonomy-Recc')
+        ReccNode.textContent = Recc
+        const TaxonomyArrow = document.createElement('span')
+        TaxonomyArrow.classList.add('CaseStudyTaxonomy-Arrow')
+        TaxonomyArrow.setAttribute('aria-hidden', 'true')
+        TaxonomyArrow.textContent = '→'
+        const PTypeNode = document.createElement('span')
+        PTypeNode.classList.add('CaseStudyTaxonomy-PType')
+        PTypeNode.textContent = PType
+        Taxonomy.append(ReccNode, TaxonomyArrow, PTypeNode)
+    }
 
     const MoreInfo = document.createElement('div')
     MoreInfo.classList.add('MoreInfo')
@@ -503,7 +510,7 @@ export const caseStudyItem =({
         SourcesList.append(list)
     }
 
-    CaseStudyInfo.append(Flag, CaseStudyTitle, Taxonomy, MoreInfo, SourcesList)
+    ;[Flag, CaseStudyTitle, Taxonomy, MoreInfo, SourcesList].filter(Boolean).forEach(el => CaseStudyInfo.append(el))
 
     if(otherStates.length){
         const AlsoIn = document.createElement('div')
@@ -518,7 +525,7 @@ export const caseStudyItem =({
     return CaseStudyItem
 }
 
-export function caseStudyItemFromRecord(study){
+export function caseStudyItemFromRecord(study, {ShowTaxonomy=true}={}){
     const AssociatedStatesArr = (study.State || '').split(',').map(s => s.trim()).filter(Boolean)
     const LocationPills = AssociatedStatesArr.map(state => locationPill({ State: state }))
 
@@ -536,7 +543,8 @@ export function caseStudyItemFromRecord(study){
         Sources,
         Pillar: study['Pillar'],
         Recc: study['Recommendation'],
-        PType: study['Policy Type']
+        PType: study['Policy Type'],
+        ShowTaxonomy
     })
     item.dataset.states = AssociatedStatesArr.join('|')
     return item
@@ -555,7 +563,7 @@ export const CaseStudyAccordion =(CaseStudies=[])=>{
 
     const List = document.createElement('ul')
     List.classList.add('CaseStudyAccordionList', 'gridList')
-    CaseStudies.forEach(study => List.append(caseStudyItemFromRecord(study)))
+    CaseStudies.forEach(study => List.append(caseStudyItemFromRecord(study, {ShowTaxonomy: false})))
     Accordion.append(List)
 
     return Accordion
