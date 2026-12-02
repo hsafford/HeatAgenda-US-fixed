@@ -418,6 +418,8 @@ function stateAbbrev(name){
     return US_STATE_ABBR[trimmed] || trimmed
 }
 
+const MULTI_STATE_THRESHOLD = 4
+
 export const caseStudyItem =({
     Title="Title",
     LocationPills=[],
@@ -443,10 +445,12 @@ export const caseStudyItem =({
         .filter(Boolean)
     const primaryState = stateNames[0] || null
     const otherStates = stateNames.slice(1)
+    const isMultiState = stateNames.length >= MULTI_STATE_THRESHOLD
+    const defaultStateLabel = isMultiState ? `${stateNames.length} States` : (primaryState || '—')
     const StateNode = document.createElement('span')
     StateNode.classList.add('CaseStudyFlag-State')
-    StateNode.textContent = primaryState || '—'
-    StateNode.dataset.defaultState = primaryState || ''
+    StateNode.textContent = defaultStateLabel
+    StateNode.dataset.defaultState = defaultStateLabel
     Flag.append(StateNode)
     if(ShowTaxonomy){
         const ArrowNode = document.createElement('span')
@@ -512,7 +516,7 @@ export const caseStudyItem =({
 
     ;[Flag, CaseStudyTitle, Taxonomy, MoreInfo, SourcesList].filter(Boolean).forEach(el => CaseStudyInfo.append(el))
 
-    if(otherStates.length){
+    if(otherStates.length && !isMultiState){
         const AlsoIn = document.createElement('div')
         AlsoIn.classList.add('CaseStudyAlsoIn')
         const label = document.createElement('span')
