@@ -124,10 +124,24 @@ function looksLikeState(token){
     return false
 }
 
+function isExactState(token){
+    const normalized = normalizeForStateCheck(token)
+    return US_STATE_NAMES.has(normalized) || US_STATE_ABBR.has(normalized)
+}
+
+const DC_TOKENS = new Set(['district of columbia', 'washington d.c.', 'washington dc', 'd.c.', 'd.c', 'dc'])
+function isDCToken(token){
+    return DC_TOKENS.has(normalizeForStateCheck(token))
+}
+
+function stripLeadingAnd(token){
+    return token.replace(/^and\s+/i, '')
+}
+
 export function parsePlaceList(rawString){
     if(!rawString || rawString === '#') return null
 
-    const tokens = splitRespectingParens(rawString).map(t => t.trim()).filter(Boolean)
+    const tokens = splitRespectingParens(rawString).map(t => stripLeadingAnd(t.trim())).filter(Boolean)
     if(tokens.length === 0) return null
 
     const grouped = []
@@ -135,7 +149,11 @@ export function parsePlaceList(rawString){
     while(i < tokens.length){
         const current = tokens[i]
         const next = tokens[i + 1]
-        if(next && looksLikeState(next)){
+        // Group "City, State" (and "County, State") pairs, but never merge two
+        // place names that are each already a bare state on their own (e.g.
+        // "Arizona, Colorado" should stay as two entries) — except the one
+        // real collision in US geography, "Washington, DC".
+        if(next && looksLikeState(next) && (!isExactState(current) || isDCToken(next))){
             grouped.push(`${current}, ${next}`)
             i += 2
         } else {

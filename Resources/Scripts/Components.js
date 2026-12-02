@@ -240,9 +240,7 @@ function getActionExampleLinks(ActionItemData, type){
     wrapper.classList.add('ActionExamplesList')
     wrapper.dataset.type = type
 
-    const LinkTitles = type === 'Local'
-        ? Parser.parsePlaceList(ActionItemData[`${type} Link Title`])
-        : Parser.parseListString(ActionItemData[`${type} Link Title`])
+    const LinkTitles = Parser.parsePlaceList(ActionItemData[`${type} Link Title`])
     if(!LinkTitles) return wrapper
 
     const label = document.createElement('div')
@@ -321,8 +319,8 @@ const ActionCardExamples =(ActionItemData)=>{
         <p>Policy in action</p>
     `
 
-    const hasState = Boolean(Parser.parseListString(ActionItemData['State Link Title']))
-    const hasLocal = Boolean(Parser.parseListString(ActionItemData['Local Link Title']))
+    const hasState = Boolean(Parser.parsePlaceList(ActionItemData['State Link Title']))
+    const hasLocal = Boolean(Parser.parsePlaceList(ActionItemData['Local Link Title']))
 
     if(!hasState && !hasLocal){
         const none = document.createElement('p')
