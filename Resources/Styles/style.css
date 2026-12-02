@@ -2086,6 +2086,183 @@ ul.signitoryList{
   }
 }
 
+/* Homepage */
+
+main.HomeContent > *{
+  margin-top: 4rem;
+  margin-bottom: 0;
+}
+main.HomeContent > *:first-child{
+  margin-top: 1rem;
+}
+main.HomeContent > #HomeHero:first-child{
+  margin-top: 0;
+}
+
+a.btn-outline{
+  background-color: transparent;
+  color: var(--Accent100);
+  border: var(--BorderMedium) solid var(--Accent100);
+}
+
+.LinkArrow{
+  display: inline-block;
+  font-weight: 700;
+  color: var(--Accent100);
+
+  &::after{
+    content: '→';
+    margin-left: 0.4em;
+  }
+}
+
+#HomeHero{
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  max-width: none;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  padding: 4rem var(--margin-body-sides) 3rem;
+  box-sizing: border-box;
+
+  background-image:
+    linear-gradient(180deg, rgba(13,30,43,0.6), rgba(13,30,43,0.78)),
+    url('../Assets/Images/pexels-sunset-city-skyline-12413177.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+
+  & h1{
+    max-width: 16ch;
+    color: #ffffff;
+  }
+
+  & .HomeHeroSub{
+    max-width: 48ch;
+    font-size: var(--FontSize-Lrg);
+    color: #ffffff;
+  }
+
+  & .btn-outline{
+    color: #ffffff;
+    border-color: #ffffff;
+  }
+}
+
+.HomeHeroActions{
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#HomeStats{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem 3rem;
+  padding: 1rem 0;
+  border-top: var(--BorderLight) solid var(--Accent100);
+  border-bottom: var(--BorderLight) solid var(--Accent100);
+
+  & .statBlock{
+    margin-bottom: 0;
+  }
+
+  & .statTxt{
+    max-width: 16ch;
+  }
+}
+
+#HomePillars > h2,
+#HomeExplore > h2{
+  text-align: center;
+}
+
+.HomePillarsGrid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.HomePillarCard{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  background-color: var(--Accent100);
+  color: #ffffff;
+
+  & h3{
+    margin: 0;
+  }
+
+  & p{
+    color: #ffffff;
+    max-width: none;
+  }
+
+  & .LinkArrow{
+    margin-top: auto;
+    color: #ffffff;
+  }
+}
+
+.HomeExploreGrid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.HomeExploreCard{
+  display: block;
+  padding: 1.5rem;
+  border: var(--BorderMedium) solid var(--Accent100);
+
+  & svg{
+    width: 2rem;
+    height: 2rem;
+    color: var(--Accent100);
+    display: block;
+    margin-bottom: 0.75rem;
+  }
+
+  & h3{
+    color: var(--Accent100);
+  }
+
+  & p{
+    max-width: none;
+  }
+}
+
+#HomeSignatories{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+
+  & p{
+    max-width: 48ch;
+  }
+}
+
+.HomeSignatoriesActions{
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
 /* Screen Size 1300px */
 @media screen and (max-width:1300px) {
   :root{
@@ -2124,6 +2301,11 @@ ul.signitoryList{
 
   ul.signitoryList{
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .HomePillarsGrid,
+  .HomeExploreGrid{
+    grid-template-columns: repeat(2, 1fr);
   }
 
 }
@@ -2175,6 +2357,29 @@ ul.signitoryList{
 
   ul.signitoryList{
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .HomePillarsGrid,
+  .HomeExploreGrid{
+    grid-template-columns: 1fr;
+  }
+
+  #HomeStats{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #HomeStats .statBlock{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #HomeStats .statNum{
+    text-align: center;
+
+    &::before{
+      display: none;
+    }
   }
 
   header > nav.navbar{

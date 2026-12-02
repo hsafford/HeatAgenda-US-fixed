@@ -91,6 +91,7 @@ Parser.List.Pillars.forEach(pillar => {
         classes:["PillarGroup"],
         datasets:[['pillar', pillar]]
     })
+    PillarSection.id = pillar.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 
     const PillarTitleCard = Cmpnt.container({
         classes:['PillarTitleCard']
