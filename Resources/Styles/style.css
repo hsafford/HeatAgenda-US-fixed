@@ -2163,20 +2163,37 @@ a.btn-outline{
 }
 
 #HomeStats{
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 1rem 3rem;
-  padding: 1rem 0;
-  border-top: var(--BorderLight) solid var(--Accent100);
-  border-bottom: var(--BorderLight) solid var(--Accent100);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background-color: var(--Accent100);
+  border: 1px solid var(--Accent100);
 
   & .statBlock{
     margin-bottom: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+    padding: 2rem 1.5rem;
+    background-color: var(--OffWhite);
+    border-left: var(--BorderHeavy) solid var(--Accent100);
+  }
+
+  & .statNum{
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 700;
+    color: var(--Accent100);
+    text-align: left;
+
+    &::before{
+      display: none;
+    }
   }
 
   & .statTxt{
-    max-width: 16ch;
+    max-width: 22ch;
+    font-size: var(--FontSize-Reg);
+    font-weight: 500;
   }
 }
 
@@ -2345,21 +2362,7 @@ a.btn-outline{
   }
 
   #HomeStats{
-    flex-direction: column;
-    align-items: center;
-  }
-
-  #HomeStats .statBlock{
-    flex-direction: column;
-    text-align: center;
-  }
-
-  #HomeStats .statNum{
-    text-align: center;
-
-    &::before{
-      display: none;
-    }
+    grid-template-columns: 1fr;
   }
 
   header > nav.navbar{
