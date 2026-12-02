@@ -562,7 +562,7 @@ export const CaseStudySection =(CaseStudies=[])=>{
     Section.append(Heading)
 
     const List = document.createElement('ul')
-    List.classList.add('CaseStudySectionList', 'gridList')
+    List.classList.add('CaseStudySectionList')
     CaseStudies.forEach(study => List.append(caseStudyItemFromRecord(study, {ShowTaxonomy: false})))
     Section.append(List)
 
