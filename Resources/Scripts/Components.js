@@ -550,23 +550,23 @@ export function caseStudyItemFromRecord(study, {ShowTaxonomy=true}={}){
     return item
 }
 
-export const CaseStudyAccordion =(CaseStudies=[])=>{
+export const CaseStudySection =(CaseStudies=[])=>{
     if(!CaseStudies.length) return null
 
-    const Accordion = document.createElement('details')
-    Accordion.classList.add('CaseStudyAccordion')
+    const Section = document.createElement('div')
+    Section.classList.add('CaseStudySection')
 
-    const Summary = document.createElement('summary')
-    Summary.classList.add('CaseStudyAccordionSummary')
-    Summary.textContent = `See this strategy in action — ${CaseStudies.length} real-world example${CaseStudies.length === 1 ? '' : 's'}`
-    Accordion.append(Summary)
+    const Heading = document.createElement('h3')
+    Heading.classList.add('CaseStudySectionHeading')
+    Heading.textContent = 'Policy in action'
+    Section.append(Heading)
 
     const List = document.createElement('ul')
-    List.classList.add('CaseStudyAccordionList', 'gridList')
+    List.classList.add('CaseStudySectionList', 'gridList')
     CaseStudies.forEach(study => List.append(caseStudyItemFromRecord(study, {ShowTaxonomy: false})))
-    Accordion.append(List)
+    Section.append(List)
 
-    return Accordion
+    return Section
 }
 
 const DrillDownFilterMenuItem = (value)=>{

@@ -351,7 +351,7 @@ function renderCaseStudies(){
         r.Recommendation === state.recommendation &&
         r['Policy Type'] === state.policyType
     )
-    return Cmpnt.CaseStudyAccordion(matches)
+    return Cmpnt.CaseStudySection(matches)
 }
 
 function renderActions(){
