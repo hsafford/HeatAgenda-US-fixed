@@ -399,26 +399,13 @@ const caseStudyItemTaxonomyItem = ({ TaxonomyName = "Taxonomy", Value = "Value" 
     return item;
 };
 
-const US_STATE_ABBR = {
-    'Alabama':'AL','Alaska':'AK','Arizona':'AZ','Arkansas':'AR','California':'CA',
-    'Colorado':'CO','Connecticut':'CT','Delaware':'DE','District of Columbia':'DC',
-    'D.C.':'DC','Florida':'FL','Georgia':'GA','Hawaii':'HI','Idaho':'ID',
-    'Illinois':'IL','Indiana':'IN','Iowa':'IA','Kansas':'KS','Kentucky':'KY',
-    'Louisiana':'LA','Maine':'ME','Maryland':'MD','Massachusetts':'MA','Michigan':'MI',
-    'Minnesota':'MN','Mississippi':'MS','Missouri':'MO','Montana':'MT','Nebraska':'NE',
-    'Nevada':'NV','New Hampshire':'NH','New Jersey':'NJ','New Mexico':'NM','New York':'NY',
-    'North Carolina':'NC','North Dakota':'ND','Ohio':'OH','Oklahoma':'OK','Oregon':'OR',
-    'Pennsylvania':'PA','Rhode Island':'RI','South Carolina':'SC','South Dakota':'SD',
-    'Tennessee':'TN','Texas':'TX','Utah':'UT','Vermont':'VT','Virginia':'VA',
-    'Washington':'WA','West Virginia':'WV','Wisconsin':'WI','Wyoming':'WY'
-}
-function stateAbbrev(name){
-    if(!name) return ''
-    const trimmed = name.trim()
-    return US_STATE_ABBR[trimmed] || trimmed
-}
-
 const MULTI_STATE_THRESHOLD = 4
+
+function joinStateNames(names){
+    if(names.length <= 1) return names[0] || '—'
+    if(names.length === 2) return names.join(' & ')
+    return names.slice(0, -1).join(', ') + ' & ' + names[names.length - 1]
+}
 
 export const caseStudyItem =({
     Title="Title",
@@ -443,10 +430,8 @@ export const caseStudyItem =({
     const stateNames = LocationPills
         .map(pill => pill?.dataset?.state)
         .filter(Boolean)
-    const primaryState = stateNames[0] || null
-    const otherStates = stateNames.slice(1)
     const isMultiState = stateNames.length >= MULTI_STATE_THRESHOLD
-    const defaultStateLabel = isMultiState ? `${stateNames.length} States` : (primaryState || '—')
+    const defaultStateLabel = isMultiState ? `${stateNames.length} States` : joinStateNames(stateNames)
     const StateNode = document.createElement('span')
     StateNode.classList.add('CaseStudyFlag-State')
     StateNode.textContent = defaultStateLabel
@@ -515,16 +500,6 @@ export const caseStudyItem =({
     }
 
     ;[Flag, CaseStudyTitle, Taxonomy, MoreInfo, SourcesList].filter(Boolean).forEach(el => CaseStudyInfo.append(el))
-
-    if(otherStates.length && !isMultiState){
-        const AlsoIn = document.createElement('div')
-        AlsoIn.classList.add('CaseStudyAlsoIn')
-        const label = document.createElement('span')
-        label.classList.add('CaseStudyAlsoIn-Label')
-        label.textContent = 'Also in:'
-        AlsoIn.append(label, ' ', otherStates.map(stateAbbrev).join(', '))
-        CaseStudyInfo.append(AlsoIn)
-    }
     CaseStudyItem.append(CaseStudyInfo)
     return CaseStudyItem
 }

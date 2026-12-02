@@ -923,23 +923,6 @@ main.StateExplorerContent > *{
   margin-top: 0.25rem;
 }
 
-.CaseStudyAlsoIn{
-  font-size: 0.8rem;
-  color: rgba(0, 0, 0, 0.65);
-  border-top: 1px solid rgba(0, 0, 0, 0.08);
-  padding-top: 0.5rem;
-  margin-top: 0.25rem;
-}
-
-.CaseStudyAlsoIn-Label{
-  font-weight: 700;
-  color: var(--Accent100);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  font-size: 0.75rem;
-  margin-right: 0.25rem;
-}
-
 .SourcesLabel{
   font-weight: 700;
   font-size: 0.75rem;
