@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>State Explorer</title>
     <link rel="stylesheet" href="./Resources/Styles/style.css">
+    <link rel="stylesheet" href="./Resources/Styles/scorecard-mockup.css">
 </head>
 <body>
     <header data-pagename="State Explorer"></header>
@@ -17,12 +18,23 @@
             <div class="mapContainer">
                 <div class="mapSelect"></div>
             </div>
+            <div class="ScorecardMapLegend">
+                <span>Fewer policy actions in place</span>
+                <span class="ScorecardMapLegendScale">
+                    <span class="ScorecardMapLegendSwatch" data-tier="0"></span>
+                    <span class="ScorecardMapLegendSwatch" data-tier="1"></span>
+                    <span class="ScorecardMapLegendSwatch" data-tier="2"></span>
+                    <span class="ScorecardMapLegendSwatch" data-tier="3"></span>
+                </span>
+                <span>More policy actions in place</span>
+                <span class="ScorecardMapLegendItem">
+                    <span class="ScorecardMapLegendSwatch" data-tier="unscored"></span>
+                    Not yet scored
+                </span>
+            </div>
             <button type="button" class="StateMap-Reset" hidden>Show all states</button>
         </div>
-        <div class="CaseStudiesMeta">
-            <p class="CaseStudiesCount"></p>
-        </div>
-        <div class="ContentContainer" id="CaseStudies"></div>
+        <section class="ScorecardSection" id="Scorecard"></section>
     </main>
     <footer></footer>
     <script type="module" src="./Resources/Scripts/Script.js"></script>

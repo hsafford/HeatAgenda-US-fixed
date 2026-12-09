@@ -1,0 +1,106 @@
+[
+  {
+    "Pillar": "Safe Homes",
+    "Agenda Policy": "Shutoff protections",
+    "Recommendations": ["Protect energy access during hot weather"],
+    "In Place": "No disconnections when temperatures reach 90°F for all regulated utilities. Lower thresholds count. A cooling-season ban is the gold standard, and noted as such.",
+    "Partial": "A heat protection that misses a piece: a trigger above 90°F, no cooling season, protections only for certain populations; or utility-by-utility policies that don't protect all customers in the state.",
+    "Fastest First Step": "Direct or request the PUC to lower the trigger, add a season and extend coverage."
+  },
+  {
+    "Pillar": "Safe Homes",
+    "Agenda Policy": "Cooling affordability",
+    "Recommendations": ["Protect energy access during hot weather"],
+    "In Place": "(1) Payment plans or arrearage management required before shutoff. (2) An energy burden target or income-based bill program. (3) Summer cooling assistance (AC unit provision or bill help).",
+    "Partial": "One or two of the three actions.",
+    "Fastest First Step": "Open LIHEAP to summer cooling; direct or request the PUC to set an energy burden target."
+  },
+  {
+    "Pillar": "Safe Homes",
+    "Agenda Policy": "Right to cooling",
+    "Recommendations": ["Establish the right to cooling"],
+    "In Place": "A duty to cool rentals to below a maximum indoor temperature for all rental housing. Landlords provide cooling systems if not already in place.",
+    "Partial": "A cooling duty that covers only some rentals (such as new construction or senior housing); a right to install so landlords, HOAs and manufactured-home parks can't block AC, heat pumps, cool roofs or shades, or a duty only to repair cooling a landlord already provides.",
+    "Fastest First Step": "Require cooling in state-financed rentals; back a renter cooling bill that also bars landlord and HOA cooling bans."
+  },
+  {
+    "Pillar": "Safe Homes",
+    "Agenda Policy": "Heat-ready homes",
+    "Recommendations": ["Create a heat-resilient housing supply", "Upgrade existing homes for extreme heat"],
+    "In Place": "Statewide effort to get cooling in new and existing homes. For new homes, codes and state housing funding (tax credit plan, housing trust funds) require cooling. For existing homes, housing programs (weatherization, repair, efficiency) support cooling upgrades. Prioritizing those without cooling is the gold standard, and noted as such.",
+    "Partial": "Some of the policies represented; cooling standards in only some state-funded housing; cool-roof or similar code provisions but no overall home cooling aim; or housing programs that don't fund cooling-related upgrades.",
+    "Fastest First Step": "Write cooling explicitly into the next tax credit allocation plan and efficiency program goals."
+  },
+  {
+    "Pillar": "Safe Homes",
+    "Agenda Policy": "Large-load cost and grid protections",
+    "Recommendations": ["Ensure large loads do not create affordability and reliability risks during extreme heat"],
+    "In Place": "(1) Statewide cost allocation, meaning a law or commission order covering the major utilities makes large loads pay for the grid upgrades they trigger (a rate class, minimum bills, upfront deposits), so costs stay off household bills. (2) A requirement that large loads curtail or join demand response in grid emergencies.",
+    "Partial": "One of the two statewide policies or a binding large-load tariff at a major utility. Studies, pauses, moratoria, tax-break conditions and proposals alone don't count.",
+    "Fastest First Step": "Direct the consumer advocate to argue this in pending large-load rate cases."
+  },
+  {
+    "Pillar": "Safe Workplaces",
+    "Agenda Policy": "Worker heat standards",
+    "Recommendations": ["Secure heat protections in all workplaces", "Incentivize uptake of best practices for workplace heat safety"],
+    "In Place": "An enforceable rule requires water, shade, paid rest, acclimatization at set temperature triggers, indoors and outdoors. It also includes training requirements, a written heat illness and injury prevention plan, a duty to report heat illness, and protection from retaliation.",
+    "Partial": "A final rule with gaps (outdoor-only, indoor-only, farmworkers-only or no temperature triggers); an OSHA emphasis program; or heat requirements for state employees and state-funded contracts and procurement. Proposed rules don't count.",
+    "Fastest First Step": "Where a state OSHA plan exists, start rulemaking for public employees and private employees (if covered) and require heat safety on state contracts."
+  },
+  {
+    "Pillar": "Safe Workplaces",
+    "Agenda Policy": "Income protection",
+    "Recommendations": ["Create or expand paid leave and income protection for days too hot to work"],
+    "In Place": "Paid leave explicitly usable for heat, and at least one income insurance pathway (workers' comp presumption, disability or unemployment coverage for heat).",
+    "Partial": "Any one heat-specific protection, including leave usable when a public official declares dangerous heat, or when a workplace, school or care facility closes for heat or weather. General paid sick leave alone doesn't count.",
+    "Fastest First Step": "Where paid sick leave exists, issue guidance that it covers dangerous heat days."
+  },
+  {
+    "Pillar": "Safe Schools and Childcare",
+    "Agenda Policy": "Heat safety standards for children",
+    "Recommendations": ["Keep kids safe from extreme heat at school and childcare"],
+    "In Place": "For indoors, a statewide maximum indoor temperature for classrooms and licensed childcare, pre-K, afterschool, and camp activities. For outdoors, statewide heat rules that change or cancel recess, PE, athletics, related activities such as band and cheer, and outdoor camps. Staff are trained on how to support actions in heat.",
+    "Partial": "Any one piece: an indoor maximum for schools and/or childcare; a general duty to provide \"sufficient\" cooling; or outdoor rules that only cover one population, like student athletes. Rules that only require fans or ventilation above a temperature, with no upper limit, don't count.",
+    "Fastest First Step": "Have the childcare licensing agency check temperatures during licensing visits; extend student-athlete heat rules to recess, PE, activities such as band and cheer, and outdoor camps."
+  },
+  {
+    "Pillar": "Safe Schools and Childcare",
+    "Agenda Policy": "Cooling investment in schools and childcare",
+    "Recommendations": ["Make heat resilience possible for all schools and childcare facilities"],
+    "In Place": "Dedicated funding for cooling school buildings and grounds, school buses, and childcare facilities. Prioritizing school upgrades by need is the gold standard, and noted as such.",
+    "Partial": "Dedicated funding for part of the school and childcare infrastructure ecosystem, or a current school construction program that can pay for cooling.",
+    "Fastest First Step": "Direct the education agency to survey every district or install indoor temperature monitors, publish the results, then aim the next capital budget at the highest-need schools."
+  },
+  {
+    "Pillar": "Safe Communities",
+    "Agenda Policy": "Heat action plan",
+    "Recommendations": ["Prepare for higher temperatures as an acute emergency as well as a chronic risk", "Declare and respond to heat as an emergency"],
+    "In Place": "A statewide heat plan exists that covers emergency response actions and long-term resilience building. The plan should identify the actions, responsible agencies, budget obligations, and schedule for execution and updates.",
+    "Partial": "Heat action plan with no regularly scheduled updates; heat emergency plans but no heat resilience or preparedness plan; heat appears only in a broader plan or tool (the hazard mitigation plan, a climate or resilience framework); a requirement for local plans.",
+    "Fastest First Step": "Executive order to write or update the plan before the next heat season."
+  },
+  {
+    "Pillar": "Safe Communities",
+    "Agenda Policy": "Named heat leader",
+    "Recommendations": ["Establish a governance structure and training for extreme heat"],
+    "In Place": "A Chief Heat Officer, heat office, a governor's office advisor, or other senior official holds explicit authority to coordinate heat work across state agencies and partners across the state.",
+    "Partial": "A climate and health office, resilience office, or other official that works on heat without explicit authority over it.",
+    "Fastest First Step": "Name the lead in the same executive order about the plan."
+  },
+  {
+    "Pillar": "Safe Communities",
+    "Agenda Policy": "Assessment of heat's toll",
+    "Recommendations": ["Assess heat’s impacts and costs"],
+    "In Place": "The state regularly tracks the health and economic impacts of extreme heat. On health, the state tracks heat illness in season, publishes it, and works with medical examiners on accurately counting heat deaths. On economic impacts, the state tracks the costs of heat waves, including insured and uninsured losses.",
+    "Partial": "The state tracks and publishes heat illness or heat deaths but not both, or not in season. City and county health data alone don't count, the state must compile the data. The state has completed a one-time economic analysis of heat's impacts.",
+    "Fastest First Step": "Direct the health agency to publish an annual heat-health report and a summer dashboard. Direct or request the Insurance Commissioner to study uninsured losses from heat waves."
+  },
+  {
+    "Pillar": "Safe Communities",
+    "Agenda Policy": "Resilient infrastructure funding",
+    "Recommendations": ["Shape and finance heat-resilient infrastructure"],
+    "In Place": "(1) Dedicated funding for heat-resilient infrastructure, which can include cooling centers or resilience hubs with backup power, shade structures, trees and cool surfaces in the hottest neighborhoods, cooling at transit stops and along walking and biking paths, and grid and water-system heat hardening. (2) Funding allocated to cool state-operated and contracted facilities for care and custody.",
+    "Partial": "Funding for general resilience where heat competes with other hazards or is not listed as an eligible activity or funding for only some of these activities, such as backup power or microgrids.",
+    "Fastest First Step": "Make heat an eligible use of existing resilience, infrastructure bank or emergency shelter grant funds."
+  }
+]
