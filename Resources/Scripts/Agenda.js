@@ -31,7 +31,7 @@ const ReccOverviews = {
     ],
     "Safe Communities":[
         "To help every community",
-        "get heat-safe, policymakers should:"
+        "get heat-ready, policymakers should:"
     ]
 }
 
@@ -67,7 +67,10 @@ const ReccsGroup =(Pillar)=>{
 function addStats(statContainer, statsFor){
      const stats = Parser.pullAllOf(Parser.Data.PullQuotes, 'StatFor', statsFor);
      stats.forEach((stat)=>{
-        const statBox = Cmpnt.statBlock(stat.StatNum, stat.StatText)
+        const StatNum = stat.StatText.includes('organizations')
+            ? String(Parser.Data.Signitories.length)
+            : stat.StatNum
+        const statBox = Cmpnt.statBlock(StatNum, stat.StatText)
         statContainer.append(statBox)
      })
 }
@@ -91,6 +94,7 @@ Parser.List.Pillars.forEach(pillar => {
         classes:["PillarGroup"],
         datasets:[['pillar', pillar]]
     })
+    PillarSection.id = pillar.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 
     const PillarTitleCard = Cmpnt.container({
         classes:['PillarTitleCard']

@@ -107,7 +107,8 @@ export function ProcessHeader(){
     )
 
     const nav = navBar([
-        { name: 'The Agenda', href: './index.html' },
+        { name: 'Home', href: './index.html' },
+        { name: 'The Agenda', href: './agenda.html' },
         { name: 'Implementation Guide', href: './explore.html' },
         { name: 'State Explorer', href: './map.html' },
         { name: 'Newsroom', href: './media-option-c.html' }
@@ -116,7 +117,7 @@ export function ProcessHeader(){
     header.append(headerMain, nav)
 
     const main = document.querySelector('main')
-    if(main){
+    if(main && header.dataset.pagename){
       main.prepend(PageTitle(header.dataset.pagename))
     }
 
