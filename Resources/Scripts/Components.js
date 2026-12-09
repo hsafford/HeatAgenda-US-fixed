@@ -241,9 +241,7 @@ function getActionExampleLinks(ActionItemData, type){
     wrapper.classList.add('ActionExamplesList')
     wrapper.dataset.type = type
 
-    const LinkTitles = type === 'Local'
-        ? Parser.parsePlaceList(ActionItemData[`${type} Link Title`])
-        : Parser.parseListString(ActionItemData[`${type} Link Title`])
+    const LinkTitles = Parser.parsePlaceList(ActionItemData[`${type} Link Title`])
     if(!LinkTitles) return wrapper
 
     const label = document.createElement('div')
@@ -252,25 +250,65 @@ function getActionExampleLinks(ActionItemData, type){
     wrapper.append(label)
 
     const URLS = Parser.parseUrlList(ActionItemData[`${type} Link URL`]) || []
-    const pairs = LinkTitles.map((Title, i) => ({
-        title: Title.trim(),
-        url: URLS[i] || (URLS.length === 1 ? URLS[0] : '#')
-    }))
-    pairs.sort((a, b) => a.title.localeCompare(b.title, undefined, {sensitivity: 'base'}))
+    // Only attach a URL to a specific title when the pairing is unambiguous
+    // (equal counts, or one shared URL for every title). Otherwise a title
+    // list with a different count than its URL list (a comma inside one
+    // place name, a prose sentence, a missing/extra link) would silently
+    // shift every later title onto the wrong URL.
+    const canPairByPosition = URLS.length > 0 && (URLS.length === LinkTitles.length || URLS.length === 1)
 
     const list = document.createElement('ul')
     list.classList.add('ActionExamplesLinks')
-    pairs.forEach(({title, url}) => {
-        const li = document.createElement('li')
-        const ExampleLink = document.createElement('a')
-        ExampleLink.target = '_blank'
-        ExampleLink.rel = 'noopener'
-        ExampleLink.innerText = title
-        ExampleLink.href = url
-        li.append(ExampleLink)
-        list.append(li)
-    })
+
+    if(canPairByPosition){
+        const pairs = LinkTitles.map((Title, i) => ({
+            title: Title.trim(),
+            url: URLS[i] || URLS[0]
+        }))
+        pairs.sort((a, b) => a.title.localeCompare(b.title, undefined, {sensitivity: 'base'}))
+        pairs.forEach(({title, url}) => {
+            const li = document.createElement('li')
+            const ExampleLink = document.createElement('a')
+            ExampleLink.target = '_blank'
+            ExampleLink.rel = 'noopener'
+            ExampleLink.innerText = title
+            ExampleLink.href = url
+            li.append(ExampleLink)
+            list.append(li)
+        })
+    } else {
+        LinkTitles.map(title => title.trim())
+            .sort((a, b) => a.localeCompare(b, undefined, {sensitivity: 'base'}))
+            .forEach(title => {
+                const li = document.createElement('li')
+                li.textContent = title
+                list.append(li)
+            })
+    }
     wrapper.append(list)
+
+    if(!canPairByPosition && URLS.length){
+        const sources = document.createElement('div')
+        sources.classList.add('ActionExamplesSources')
+        const sourcesLabel = document.createElement('div')
+        sourcesLabel.classList.add('ActionExamplesSourcesLabel')
+        sourcesLabel.textContent = 'Sources'
+        sources.append(sourcesLabel)
+        const sourcesList = document.createElement('ul')
+        sourcesList.classList.add('ActionExamplesSourcesLinks')
+        URLS.forEach((url, i) => {
+            const li = document.createElement('li')
+            const a = document.createElement('a')
+            a.target = '_blank'
+            a.rel = 'noopener'
+            a.href = url
+            a.textContent = `Source ${i + 1}`
+            li.append(a)
+            sourcesList.append(li)
+        })
+        sources.append(sourcesList)
+        wrapper.append(sources)
+    }
 
     return wrapper
 }
@@ -282,8 +320,8 @@ const ActionCardExamples =(ActionItemData)=>{
         <p>Policy in action</p>
     `
 
-    const hasState = Boolean(Parser.parseListString(ActionItemData['State Link Title']))
-    const hasLocal = Boolean(Parser.parseListString(ActionItemData['Local Link Title']))
+    const hasState = Boolean(Parser.parsePlaceList(ActionItemData['State Link Title']))
+    const hasLocal = Boolean(Parser.parsePlaceList(ActionItemData['Local Link Title']))
 
     if(!hasState && !hasLocal){
         const none = document.createElement('p')
@@ -400,23 +438,12 @@ const caseStudyItemTaxonomyItem = ({ TaxonomyName = "Taxonomy", Value = "Value" 
     return item;
 };
 
-const US_STATE_ABBR = {
-    'Alabama':'AL','Alaska':'AK','Arizona':'AZ','Arkansas':'AR','California':'CA',
-    'Colorado':'CO','Connecticut':'CT','Delaware':'DE','District of Columbia':'DC',
-    'D.C.':'DC','Florida':'FL','Georgia':'GA','Hawaii':'HI','Idaho':'ID',
-    'Illinois':'IL','Indiana':'IN','Iowa':'IA','Kansas':'KS','Kentucky':'KY',
-    'Louisiana':'LA','Maine':'ME','Maryland':'MD','Massachusetts':'MA','Michigan':'MI',
-    'Minnesota':'MN','Mississippi':'MS','Missouri':'MO','Montana':'MT','Nebraska':'NE',
-    'Nevada':'NV','New Hampshire':'NH','New Jersey':'NJ','New Mexico':'NM','New York':'NY',
-    'North Carolina':'NC','North Dakota':'ND','Ohio':'OH','Oklahoma':'OK','Oregon':'OR',
-    'Pennsylvania':'PA','Rhode Island':'RI','South Carolina':'SC','South Dakota':'SD',
-    'Tennessee':'TN','Texas':'TX','Utah':'UT','Vermont':'VT','Virginia':'VA',
-    'Washington':'WA','West Virginia':'WV','Wisconsin':'WI','Wyoming':'WY'
-}
-function stateAbbrev(name){
-    if(!name) return ''
-    const trimmed = name.trim()
-    return US_STATE_ABBR[trimmed] || trimmed
+const MULTI_STATE_THRESHOLD = 4
+
+function joinStateNames(names){
+    if(names.length <= 1) return names[0] || '—'
+    if(names.length === 2) return names.join(' & ')
+    return names.slice(0, -1).join(', ') + ' & ' + names[names.length - 1]
 }
 
 export const caseStudyItem =({
@@ -426,7 +453,8 @@ export const caseStudyItem =({
     Sources=[],
     Pillar="Pillar",
     Recc="Policy Recommendation",
-    PType="Policy Type"
+    PType="Policy Type",
+    ShowTaxonomy=true
 }={})=>{
 
     const CaseStudyItem = document.createElement('li')
@@ -441,38 +469,44 @@ export const caseStudyItem =({
     const stateNames = LocationPills
         .map(pill => pill?.dataset?.state)
         .filter(Boolean)
-    const primaryState = stateNames[0] || null
-    const otherStates = stateNames.slice(1)
+    const isMultiState = stateNames.length >= MULTI_STATE_THRESHOLD
+    const defaultStateLabel = isMultiState ? `${stateNames.length} States` : joinStateNames(stateNames)
     const StateNode = document.createElement('span')
     StateNode.classList.add('CaseStudyFlag-State')
-    StateNode.textContent = primaryState || '—'
-    StateNode.dataset.defaultState = primaryState || ''
-    const ArrowNode = document.createElement('span')
-    ArrowNode.classList.add('CaseStudyFlag-Arrow')
-    ArrowNode.setAttribute('aria-hidden', 'true')
-    ArrowNode.textContent = '→'
-    const PillarNode = document.createElement('span')
-    PillarNode.classList.add('CaseStudyFlag-Pillar')
-    PillarNode.textContent = Pillar
-    Flag.append(StateNode, ArrowNode, PillarNode)
+    StateNode.textContent = defaultStateLabel
+    StateNode.dataset.defaultState = defaultStateLabel
+    Flag.append(StateNode)
+    if(ShowTaxonomy){
+        const ArrowNode = document.createElement('span')
+        ArrowNode.classList.add('CaseStudyFlag-Arrow')
+        ArrowNode.setAttribute('aria-hidden', 'true')
+        ArrowNode.textContent = '→'
+        const PillarNode = document.createElement('span')
+        PillarNode.classList.add('CaseStudyFlag-Pillar')
+        PillarNode.textContent = Pillar
+        Flag.append(ArrowNode, PillarNode)
+    }
 
     const CaseStudyTitle = document.createElement('h4')
     CaseStudyTitle.classList.add('CaseStudyTitle')
     CaseStudyTitle.textContent = Title
 
-    const Taxonomy = document.createElement('div')
-    Taxonomy.classList.add('CaseStudyTaxonomy');
-    const ReccNode = document.createElement('span')
-    ReccNode.classList.add('CaseStudyTaxonomy-Recc')
-    ReccNode.textContent = Recc
-    const TaxonomyArrow = document.createElement('span')
-    TaxonomyArrow.classList.add('CaseStudyTaxonomy-Arrow')
-    TaxonomyArrow.setAttribute('aria-hidden', 'true')
-    TaxonomyArrow.textContent = '→'
-    const PTypeNode = document.createElement('span')
-    PTypeNode.classList.add('CaseStudyTaxonomy-PType')
-    PTypeNode.textContent = PType
-    Taxonomy.append(ReccNode, TaxonomyArrow, PTypeNode)
+    let Taxonomy = null
+    if(ShowTaxonomy){
+        Taxonomy = document.createElement('div')
+        Taxonomy.classList.add('CaseStudyTaxonomy');
+        const ReccNode = document.createElement('span')
+        ReccNode.classList.add('CaseStudyTaxonomy-Recc')
+        ReccNode.textContent = Recc
+        const TaxonomyArrow = document.createElement('span')
+        TaxonomyArrow.classList.add('CaseStudyTaxonomy-Arrow')
+        TaxonomyArrow.setAttribute('aria-hidden', 'true')
+        TaxonomyArrow.textContent = '→'
+        const PTypeNode = document.createElement('span')
+        PTypeNode.classList.add('CaseStudyTaxonomy-PType')
+        PTypeNode.textContent = PType
+        Taxonomy.append(ReccNode, TaxonomyArrow, PTypeNode)
+    }
 
     const MoreInfo = document.createElement('div')
     MoreInfo.classList.add('MoreInfo')
@@ -504,19 +538,53 @@ export const caseStudyItem =({
         SourcesList.append(list)
     }
 
-    CaseStudyInfo.append(Flag, CaseStudyTitle, Taxonomy, MoreInfo, SourcesList)
-
-    if(otherStates.length){
-        const AlsoIn = document.createElement('div')
-        AlsoIn.classList.add('CaseStudyAlsoIn')
-        const label = document.createElement('span')
-        label.classList.add('CaseStudyAlsoIn-Label')
-        label.textContent = 'Also in:'
-        AlsoIn.append(label, ' ', otherStates.map(stateAbbrev).join(', '))
-        CaseStudyInfo.append(AlsoIn)
-    }
+    ;[Flag, CaseStudyTitle, Taxonomy, MoreInfo, SourcesList].filter(Boolean).forEach(el => CaseStudyInfo.append(el))
     CaseStudyItem.append(CaseStudyInfo)
     return CaseStudyItem
+}
+
+export function caseStudyItemFromRecord(study, {ShowTaxonomy=true}={}){
+    const AssociatedStatesArr = (study.State || '').split(',').map(s => s.trim()).filter(Boolean)
+    const LocationPills = AssociatedStatesArr.map(state => locationPill({ State: state }))
+
+    const SourceTitles = study['Link Title'] ? study['Link Title'].split(',').map(s => s.trim()) : []
+    const SourceUrls = study['Link URL'] ? study['Link URL'].split(',').map(s => s.trim()) : []
+    const Sources = SourceTitles.map((title, index) => ({
+        Title: title,
+        Url: SourceUrls[index] || ''
+    }))
+
+    const item = caseStudyItem({
+        Title: study['Case Study Title'],
+        LocationPills,
+        DescriptionText: study['Description'],
+        Sources,
+        Pillar: study['Pillar'],
+        Recc: study['Recommendation'],
+        PType: study['Policy Type'],
+        ShowTaxonomy
+    })
+    item.dataset.states = AssociatedStatesArr.join('|')
+    return item
+}
+
+export const CaseStudySection =(CaseStudies=[])=>{
+    if(!CaseStudies.length) return null
+
+    const Section = document.createElement('div')
+    Section.classList.add('CaseStudySection')
+
+    const Heading = document.createElement('h3')
+    Heading.classList.add('CaseStudySectionHeading')
+    Heading.textContent = 'Policy in action'
+    Section.append(Heading)
+
+    const List = document.createElement('ul')
+    List.classList.add('CaseStudySectionList')
+    CaseStudies.forEach(study => List.append(caseStudyItemFromRecord(study, {ShowTaxonomy: false})))
+    Section.append(List)
+
+    return Section
 }
 
 const DrillDownFilterMenuItem = (value)=>{
@@ -929,7 +997,8 @@ const PanelTableListRow =(label, text, delimiter=';')=>{
     const list = document.createElement('ul')
     items.forEach(item => {
         const li = document.createElement('li')
-        li.textContent = item.replace(/\.$/, '')
+        const text = item.replace(/\.$/, '')
+        li.textContent = text.charAt(0).toUpperCase() + text.slice(1)
         list.append(li)
     })
     val.append(list)
