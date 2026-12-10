@@ -227,6 +227,20 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   font-size: 1.3rem;
 }
 
+.ScorecardActionMemoBtn{
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 0.6rem 1rem;
+  background-color: var(--Accent100);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.ScorecardActionMemoBtn:hover{
+  background-color: var(--Accent050);
+}
+
 .ScorecardBadge-Denom{
   font-size: 0.75rem;
   opacity: 0.75;

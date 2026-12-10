@@ -1,5 +1,6 @@
 import * as Cmpnt from './Components.js'
 import * as Scorecard from './ScorecardMock.js'
+import ActionMemos from '../JSON/ActionMemos-120926.json' with { type: 'json' }
 
 const statesLayout = [
   { State:'Alaska', Abbreviation:'AK', Pos:[1,1] },
@@ -218,6 +219,17 @@ function renderScorecardPanel(state){
         </div>
     `
     ScorecardContainer.append(badgeRow)
+
+    const actionMemoUrl = ActionMemos[state]
+    if(actionMemoUrl){
+        const actionMemoLink = document.createElement('a')
+        actionMemoLink.classList.add('ScorecardActionMemoBtn')
+        actionMemoLink.href = actionMemoUrl
+        actionMemoLink.target = '_blank'
+        actionMemoLink.rel = 'noopener'
+        actionMemoLink.textContent = `Download ${state}'s action memo`
+        ScorecardContainer.append(actionMemoLink)
+    }
 
     const accordion = document.createElement('div')
     accordion.classList.add('ScorecardAccordion')
