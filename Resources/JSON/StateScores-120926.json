@@ -1465,8 +1465,8 @@
       "sourceUrl": null
     },
     "Large-load cost and grid protections": {
-      "status": "partial",
-      "label": "Why it's partial",
+      "status": "in-place",
+      "label": "Why it's in place",
       "text": "State law ([LB1010](https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB1010.pdf)) lets public power allocate costs to large loads, makes large loads fund their own infrastructure, and requires curtailment or backup-generation use during grid emergencies.",
       "sourceUrl": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=63217"
     },
