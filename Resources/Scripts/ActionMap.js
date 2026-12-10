@@ -149,7 +149,7 @@ statesLayout.forEach((state)=>{
 })
 
 const selectionLabel = document.querySelector('#MapSelection')
-const resetBtn = document.querySelector('.StateMap-Reset')
+const viewingPrompt = document.querySelector('.StateMapPrompt-Viewing')
 const ScorecardContainer = document.querySelector('#Scorecard')
 
 renderScorecardPanel(null)
@@ -160,15 +160,9 @@ mapSelect.addEventListener('change', (e) => {
     applyStateFilter(selectedState)
 })
 
-resetBtn.addEventListener('click', () => {
-    const checked = mapSelect.querySelector('input.filterValue:checked')
-    if(checked) checked.checked = false
-    applyStateFilter(null)
-})
-
 function applyStateFilter(state){
-    selectionLabel.textContent = state || 'All states'
-    resetBtn.hidden = !state
+    selectionLabel.textContent = state || ''
+    viewingPrompt.hidden = !state
     renderScorecardPanel(state)
 }
 

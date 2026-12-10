@@ -790,20 +790,6 @@ main.StateExplorerContent > *{
   letter-spacing: 0.04em;
 }
 
-.StateMap-Reset{
-  padding: 0.4rem 0.9rem;
-  background-color: var(--Accent100);
-  color: #fff;
-  border: none;
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.StateMap-Reset:hover{
-  background-color: var(--Accent050);
-}
-
 .CaseStudiesMeta{
   border-top: 1px solid rgba(0,0,0,0.1);
   padding-top: 0.75rem;

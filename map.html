@@ -12,8 +12,8 @@
     <main class="StateExplorerContent">
         <div class="StateMapSection">
             <p class="StateMapPrompt">
-                Click a state to see how it's acting on heat policy. Currently viewing:
-                <strong id="MapSelection" class="StateMapPrompt-Selection">All states</strong>.
+                Click a state to see how it's acting on heat policy.
+                <span class="StateMapPrompt-Viewing" hidden>Currently viewing: <strong id="MapSelection" class="StateMapPrompt-Selection"></strong>.</span>
             </p>
             <div class="mapContainer">
                 <div class="mapSelect"></div>
@@ -32,7 +32,6 @@
                     Not yet scored
                 </span>
             </div>
-            <button type="button" class="StateMap-Reset" hidden>Show all states</button>
         </div>
         <section class="ScorecardSection" id="Scorecard"></section>
     </main>
