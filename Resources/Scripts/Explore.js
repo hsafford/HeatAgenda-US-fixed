@@ -14,6 +14,42 @@ const state = {
     policyType: null
 }
 
+// The drill-down selection lives in the URL (?pillar=...&recommendation=...
+// &policyType=...) so a link to this page can point straight at a specific
+// strategy. Each selection pushes a history entry so the back button steps
+// back through the drill-down, one level at a time.
+function stateFromUrl(){
+    const params = new URLSearchParams(location.search)
+    return {
+        pillar: params.get('pillar'),
+        recommendation: params.get('recommendation'),
+        policyType: params.get('policyType')
+    }
+}
+
+function syncUrl(){
+    const params = new URLSearchParams()
+    if(state.pillar) params.set('pillar', state.pillar)
+    if(state.recommendation) params.set('recommendation', state.recommendation)
+    if(state.policyType) params.set('policyType', state.policyType)
+    const url = new URL(location.href)
+    url.search = params.toString()
+    history.pushState({ ...state }, '', url)
+}
+
+function navigate(){
+    syncUrl()
+    render()
+}
+
+window.addEventListener('popstate', (e) => {
+    const restored = e.state || { pillar: null, recommendation: null, policyType: null }
+    state.pillar = restored.pillar
+    state.recommendation = restored.recommendation
+    state.policyType = restored.policyType
+    render()
+})
+
 const TRANSITION_MS = 160
 
 async function render(){
@@ -184,7 +220,7 @@ function renderSearchBox(){
             state.policyType = row['Policy Type']
             input.value = ''
             closeResults()
-            render()
+            navigate()
         })
         return li
     }
@@ -267,7 +303,7 @@ function goBack(){
     if(state.policyType) state.policyType = null
     else if(state.recommendation) state.recommendation = null
     else if(state.pillar) state.pillar = null
-    render()
+    navigate()
 }
 
 function jumpTo(target){
@@ -278,7 +314,7 @@ function jumpTo(target){
     } else if(target === 'recommendation'){
         state.policyType = null
     }
-    render()
+    navigate()
 }
 
 function bestColumnsFor(n){
@@ -318,7 +354,7 @@ function renderPillarButtons(){
         btn.textContent = pillar
         btn.addEventListener('click', () => {
             state.pillar = pillar
-            render()
+            navigate()
         })
         grid.append(btn)
     })
@@ -329,7 +365,7 @@ function renderRecommendationButtons(){
     const recs = Parser.getAssociated(Parser.Data.PolicyDataBase, 'Pillar', state.pillar, 'Recommendation')
     return makeGrid(recs, rec => {
         state.recommendation = rec
-        render()
+        navigate()
     })
 }
 
@@ -341,7 +377,7 @@ function renderPolicyTypeButtons(){
     const types = Parser.getUnique(filtered, 'Policy Type')
     return makeGrid(types, type => {
         state.policyType = type
-        render()
+        navigate()
     })
 }
 
@@ -371,4 +407,6 @@ function renderActions(){
     return list
 }
 
+Object.assign(state, stateFromUrl())
+history.replaceState({ ...state }, '', location.href)
 render()

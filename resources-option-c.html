@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Implementation Resources</title>
+    <link rel="stylesheet" href="./Resources/Styles/style.css">
+    <link rel="stylesheet" href="./Resources/Styles/resources-mockup.css">
+</head>
+<body>
+    <header data-pagename="Implementation Resources"></header>
+    <main class="ResourcesContent ResourcesSimple">
+        <div class="SketchBanner">Sketch C (simplified). Most titles are sample content; external links are real.</div>
+
+        <!-- 1. Intro + services -->
+        <section>
+            <div class="ResIntro">
+                <p class="Lead">Looking to put the Heat Policy Agenda into action? Here you’ll find model policy language, issue briefs, memos, and more developed by FAS, as well as external resources to support each pillar.</p>
+                <p>Beyond these resources, FAS offers direct support to policymakers and advocates working to protect people from dangerous heat:</p>
+            </div>
+            <ul class="ServiceGrid" id="Services"></ul>
+        </section>
+
+        <!-- 2. Resources by pillar -->
+        <section id="library">
+            <div class="SectionHead">
+                <h2>Resources</h2>
+            </div>
+            <div class="SimpleTools">
+                <div class="PillarChips" id="Chips"></div>
+                <input type="search" id="Q" class="SimpleSearch" placeholder="Search" aria-label="Search resources">
+            </div>
+            <div id="Groups"></div>
+            <p class="EmptyState" id="Empty" hidden>No resources match your search.</p>
+        </section>
+
+        <!-- 3. Contact -->
+        <section class="ContactBand ContactBand--form" id="contact">
+            <div>
+                <span class="Eyebrow Eyebrow--light">Request support</span>
+                <h2>Tell us what you’re working on</h2>
+                <p>FAS can provide bill and rule language, comment letters, testimony, and analysis of existing legal authority; connect you with peers through the Heat Policy Network; and help frame your ask around health, affordability, and wellbeing.</p>
+                <p class="ContactSmall">We typically respond within a few business days.</p>
+            </div>
+            <form class="RequestForm" id="RequestForm">
+                <label>Name<input required name="name"></label>
+                <label>Organization or office<input name="org"></label>
+                <div class="FormPair">
+                    <label>I am a…
+                        <select name="role">
+                            <option>Legislator or legislative staff</option>
+                            <option>State agency official</option>
+                            <option>Local government official</option>
+                            <option>Advocate or community organization</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+                    <label>State<select name="state" id="FormState"></select></label>
+                </div>
+                <label>Type of support<select name="service" id="FormService"></select></label>
+                <label>What do you need?<textarea name="msg" rows="3" placeholder="e.g. Draft language for a rental cooling standard before our January session"></textarea></label>
+                <button class="btn" type="submit">Send request</button>
+                <p class="FormNote" id="FormNote" hidden>Sketch only: nothing was sent.</p>
+            </form>
+        </section>
+    </main>
+    <footer></footer>
+
+    <script type="module" src="./Resources/Scripts/Script.js"></script>
+    <script type="module" src="./Resources/Scripts/ResourcesSimple.js"></script>
+</body>
+</html>

@@ -1,5 +1,6 @@
 import * as Cmpnt from './Components.js'
 import * as Scorecard from './ScorecardMock.js'
+import ActionMemos from '../JSON/ActionMemos-120926.json' with { type: 'json' }
 
 const statesLayout = [
   { State:'Alaska', Abbreviation:'AK', Pos:[1,1] },
@@ -152,19 +153,42 @@ const selectionLabel = document.querySelector('#MapSelection')
 const viewingPrompt = document.querySelector('.StateMapPrompt-Viewing')
 const ScorecardContainer = document.querySelector('#Scorecard')
 
-renderScorecardPanel(null)
+// The selected state lives in the URL (?state=...) so a link to this page
+// can point straight at a specific state's scorecard. Selecting a state
+// pushes a history entry so the back button steps back through selections.
+function stateFromUrl(){
+    return new URLSearchParams(location.search).get('state')
+}
 
-mapSelect.addEventListener('change', (e) => {
-    if(!e.target.classList.contains('filterValue')) return
-    const selectedState = e.target.value
-    applyStateFilter(selectedState)
-})
-
-function applyStateFilter(state){
+function syncSelection(state){
+    const checked = mapSelect.querySelector('input.filterValue:checked')
+    if(checked) checked.checked = false
+    if(state){
+        const input = mapSelect.querySelector(`input.filterValue[value="${CSS.escape(state)}"]`)
+        if(input) input.checked = true
+    }
     selectionLabel.textContent = state || ''
     viewingPrompt.hidden = !state
     renderScorecardPanel(state)
 }
+
+mapSelect.addEventListener('change', (e) => {
+    if(!e.target.classList.contains('filterValue')) return
+    const selectedState = e.target.value
+    const url = new URL(location.href)
+    if(selectedState) url.searchParams.set('state', selectedState)
+    else url.searchParams.delete('state')
+    history.pushState({ state: selectedState }, '', url)
+    syncSelection(selectedState)
+})
+
+window.addEventListener('popstate', (e) => {
+    syncSelection(e.state ? e.state.state : stateFromUrl())
+})
+
+const initialState = stateFromUrl()
+history.replaceState({ state: initialState }, '', location.href)
+syncSelection(initialState)
 
 function renderScorecardPanel(state){
     ScorecardContainer.innerHTML = ''
@@ -218,6 +242,17 @@ function renderScorecardPanel(state){
         </div>
     `
     ScorecardContainer.append(badgeRow)
+
+    const actionMemoUrl = ActionMemos[state]
+    if(actionMemoUrl){
+        const actionMemoLink = document.createElement('a')
+        actionMemoLink.classList.add('ScorecardActionMemoBtn')
+        actionMemoLink.href = actionMemoUrl
+        actionMemoLink.target = '_blank'
+        actionMemoLink.rel = 'noopener'
+        actionMemoLink.textContent = `Download ${state}'s action memo`
+        ScorecardContainer.append(actionMemoLink)
+    }
 
     const accordion = document.createElement('div')
     accordion.classList.add('ScorecardAccordion')

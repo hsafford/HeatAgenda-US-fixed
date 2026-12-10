@@ -109,8 +109,9 @@ export function ProcessHeader(){
     const nav = navBar([
         { name: 'Home', href: './index.html' },
         { name: 'The Agenda', href: './agenda.html' },
-        { name: 'Implementation Guide', href: './explore.html' },
-        { name: 'State Explorer', href: './map.html' },
+        { name: 'Policy Clearinghouse', href: './explore.html' },
+        { name: 'State Scorecards', href: './map.html' },
+        { name: 'Implementation Resources', href: './resources-option-c.html' },
         { name: 'Newsroom', href: './media-option-c.html' }
     ])
 

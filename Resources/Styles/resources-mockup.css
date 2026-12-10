@@ -1,0 +1,871 @@
+/* Resources page sketches: shared + per-option styles */
+
+.SketchBanner{
+  font-family: 'FraktionMono';
+  font-size: 0.75rem;
+  background: #fff3c4;
+  border: 1px dashed #c9a400;
+  padding: 0.4rem 0.75rem;
+  text-align: center;
+}
+
+main.ResourcesContent > *{
+  margin-top: 3rem;
+  margin-bottom: 0;
+}
+main.ResourcesContent > *:first-child,
+main.ResourcesContent > .PageTitle + *{
+  margin-top: 1rem;
+}
+
+.ResIntro p{
+  max-width: 62ch;
+}
+.ResIntro p.Lead{
+  font-size: var(--FontSize-Lrg);
+}
+
+.SectionHead{
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: var(--BorderMedium) solid var(--Accent100);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.25rem;
+
+  & h2{ margin: 0; }
+  & .SectionHeadNote{
+    font-size: 0.85rem;
+    color: rgba(0,0,0,0.6);
+  }
+}
+
+.Eyebrow{
+  font-family: 'FraktionMono';
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--Accent100);
+}
+
+/* ---------- Services ---------- */
+
+.ServiceGrid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--Accent100);
+  border: 1px solid var(--Accent100);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.ServiceCard{
+  background: var(--OffWhite);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  & h3{ font-size: var(--FontSize-Med); color: var(--Accent100); margin: 0; }
+  & p{ font-size: 0.95rem; margin: 0; flex: 1; }
+  & .ServiceLinks{ display: flex; flex-direction: column; gap: 0.25rem; }
+  & .LinkArrow{ font-size: 0.9rem; }
+}
+.ServiceNum{
+  font-family: 'FraktionMono';
+  font-size: 0.75rem;
+  color: rgba(0,0,0,0.5);
+}
+
+/* ---------- Resource card ---------- */
+
+ul.ResList{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.ResCard{
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-top: var(--BorderHeavy) solid var(--Accent100);
+  transition: box-shadow .15s, transform .15s;
+
+  &:hover{
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    transform: translateY(-1px);
+  }
+  &[hidden]{ display: none; }
+}
+.ResCardLink{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 1.1rem;
+  height: 100%;
+  box-sizing: border-box;
+  max-width: none;
+  color: inherit;
+}
+.ResCardTop{
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  align-items: center;
+}
+.ResType{
+  font-family: 'FraktionMono';
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.ResSource{
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.ResSource--FAS{
+  background: #255579;
+  color: #fff;
+}
+.ResSource--External{
+  background: transparent;
+  color: rgba(0,0,0,0.65);
+  border: 1px solid rgba(0,0,0,0.25);
+}
+.ResCardTitle{
+  font-size: var(--FontSize-Med);
+  font-weight: 700;
+  margin: 0;
+}
+.ResCardDesc{
+  font-size: 0.95rem;
+  max-width: none;
+  flex: 1;
+}
+.ResCardMeta{
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: rgba(0,0,0,0.6);
+}
+.ResPillarDot::before{
+  content: '';
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--Accent100);
+  margin-right: 0.35rem;
+  vertical-align: 0.02rem;
+}
+
+/* ---------- Contact band ---------- */
+
+.ContactBand{
+  background: var(--Accent025);
+  color: #fff;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.5rem;
+  align-items: center;
+
+  & h2{ color: #fff; }
+  & p{ color: rgba(255,255,255,0.85); max-width: 60ch; }
+  & a.btn{ background: #fff; color: var(--Accent025); padding: 0.75rem 1rem; }
+}
+
+/* =========================================================
+   OPTION A — Filterable library (sidebar facets)
+   ========================================================= */
+
+.ResLayout{
+  display: grid;
+  grid-template-columns: 15rem 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.FacetPanel{
+  position: sticky;
+  top: calc(var(--header-h) + 1rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-left: 3px solid var(--Accent100);
+  padding: 1rem;
+}
+.FacetSearch{
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid rgba(0,0,0,0.2);
+  width: 100%;
+  box-sizing: border-box;
+}
+.FacetGroup{
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  border: 0;
+  padding: 0;
+  margin: 0;
+
+  & legend{
+    font-family: 'FraktionMono';
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: rgba(0,0,0,0.6);
+    margin-bottom: 0.4rem;
+    padding: 0;
+  }
+  & label{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.92rem;
+    cursor: pointer;
+  }
+  & label .FacetCount{
+    margin-left: auto;
+    font-size: 0.75rem;
+    color: rgba(0,0,0,0.5);
+  }
+  & input[type=checkbox]{
+    accent-color: var(--Accent100);
+  }
+}
+.FacetSwatch{
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--Accent100);
+  flex: none;
+}
+.FacetClear{
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #255579;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+}
+.ResultBar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  color: rgba(0,0,0,0.6);
+}
+.PillarTabs{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+.PillarTab{
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: #fff;
+  color: var(--Accent100);
+  border: 1px solid var(--Accent100);
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+  cursor: pointer;
+
+  &.is-active{
+    background: var(--Accent100);
+    color: #fff;
+  }
+}
+.EmptyState{
+  padding: 2rem;
+  text-align: center;
+  background: #fff;
+  border: 1px dashed rgba(0,0,0,0.2);
+}
+
+/* =========================================================
+   OPTION B — Pillar shelves
+   ========================================================= */
+
+.PillarJump{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.PillarJump a{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 7rem;
+  padding: 1rem;
+  max-width: none;
+  color: #fff;
+  font-weight: 700;
+  font-size: var(--FontSize-Med);
+  background-color: var(--Accent100);
+  background-image: linear-gradient(180deg, transparent 20%, rgba(0,0,0,0.35)), var(--heroImage);
+  background-blend-mode: normal, luminosity;
+  background-size: cover;
+  background-position: center;
+
+  & small{
+    font-weight: 400;
+    font-size: 0.8rem;
+    opacity: 0.9;
+  }
+}
+
+.PillarShelf{
+  display: grid;
+  gap: 1.25rem;
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+
+  & .PillarTitleCard{
+    position: sticky;
+    top: var(--header-h);
+    z-index: 50;
+    grid-template-columns: 1fr 14rem;
+    min-height: 5rem;
+  }
+  & .PillarTitleCard h2{
+    font-size: 2rem;
+    margin: 0;
+    padding: 1rem 1.25rem;
+    align-self: center;
+  }
+}
+.ShelfCols{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+.ServiceStrip .ResIntro p.Lead{
+  font-size: var(--FontSize-Med);
+  margin: 0.5rem 0 1rem;
+}
+.ShelfCol > h3{
+  font-family: 'FraktionMono';
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(0,0,0,0.6);
+  margin-bottom: 0.75rem;
+}
+.ShelfCol--fas ul.ResList{
+  grid-template-columns: repeat(2, 1fr);
+}
+ul.ExtList{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid rgba(0,0,0,0.15);
+
+  & li{
+    border-bottom: 1px solid rgba(0,0,0,0.15);
+  }
+  & a{
+    display: block;
+    padding: 0.75rem 0;
+    max-width: none;
+    color: inherit;
+  }
+  & a:hover strong{ text-decoration: underline; }
+  & strong{ display: block; font-weight: 700; }
+  & small{ font-size: 0.8rem; color: rgba(0,0,0,0.6); }
+  & a::after{ content: ' ↗'; font-size: 0.8rem; color: var(--Accent100); }
+}
+.ShelfAsk{
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  background: #fff;
+  border-left: 3px solid var(--Accent100);
+  font-size: 0.9rem;
+
+  & p{ font-size: 0.9rem; }
+}
+
+.ServiceStrip{
+  display: grid;
+  grid-template-columns: 1.1fr 2fr;
+  gap: 2rem;
+  align-items: start;
+}
+.ServiceStrip .ServiceGrid{
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* =========================================================
+   OPTION C — Start with your need
+   ========================================================= */
+
+.NeedHero{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+.NeedPicker{
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  & h2{ font-size: var(--FontSize-Lrg); }
+}
+.NeedRow{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.NeedBtn{
+  font: inherit;
+  font-size: 0.9rem;
+  background: var(--OffWhite);
+  border: 1px solid rgba(0,0,0,0.15);
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  text-align: left;
+
+  &.is-active{
+    background: #255579;
+    border-color: #255579;
+    color: #fff;
+    font-weight: 700;
+  }
+}
+.NeedLabel{
+  font-family: 'FraktionMono';
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(0,0,0,0.55);
+}
+.NeedAnswer{
+  border-top: 1px solid rgba(0,0,0,0.1);
+  padding-top: 0.75rem;
+  font-size: 0.95rem;
+
+  & p{ font-size: 0.95rem; max-width: none; }
+  & ul{ margin: 0.5rem 0 0; padding-left: 1.1rem; }
+  & li{ margin-bottom: 0.3rem; font-weight: 500; }
+}
+
+.FeaturedRow{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.FeaturedRow .ResCard .ResCardLink{
+  min-height: 15rem;
+}
+
+.ResTableWrap{
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+}
+.ResTableTools{
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+
+  & select, & input{
+    font: inherit;
+    font-size: 0.9rem;
+    padding: 0.4rem 0.5rem;
+    border: 1px solid rgba(0,0,0,0.2);
+    background: #fff;
+  }
+  & input{ flex: 1; min-width: 12rem; }
+}
+table.ResTable{
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+
+  & th{
+    font-family: 'FraktionMono';
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    color: rgba(0,0,0,0.6);
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid rgba(0,0,0,0.12);
+  }
+  & td{
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    vertical-align: top;
+  }
+  & tr:hover td{ background: #fafafa; }
+  & td a{ font-weight: 700; font-size: 0.95rem; max-width: none; color: #0D1E2B; }
+  & td a:hover{ text-decoration: underline; }
+  & tr[hidden]{ display: none; }
+}
+
+/* =========================================================
+   OPTION C — developed
+   ========================================================= */
+
+.ResourcesC section{ scroll-margin-top: calc(var(--header-h) + 1rem); }
+
+.LinkBtn{
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #255579;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+a.btn.btn-small, button.btn-small{
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.4rem 0.75rem;
+  background: #255579;
+  color: #fff;
+  border: 0;
+  cursor: pointer;
+}
+.Eyebrow--light{ color: rgba(255,255,255,0.75); }
+
+.JumpLinks{
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+
+  & a{
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #255579;
+    border-bottom: 1px solid currentColor;
+  }
+}
+
+/* Need picker */
+.ResourcesC .NeedPicker{
+  border-top: var(--BorderHeavy) solid #255579;
+  box-shadow: 0 8px 24px rgba(13,30,43,0.06);
+}
+.ResourcesC .NeedRow{ gap: 0.35rem; }
+.NeedHits{
+  list-style: none;
+  padding: 0 !important;
+  margin: 0.4rem 0 0.6rem !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+
+  & li{ margin: 0 !important; }
+  & a{
+    display: block;
+    color: #0D1E2B;
+    font-weight: 700;
+    font-size: 0.98rem;
+    max-width: none;
+  }
+  & a:hover{ text-decoration: underline; }
+  & small{ font-size: 0.78rem; color: rgba(0,0,0,0.6); }
+}
+.NeedHelp{
+  margin-top: 0.9rem;
+  padding: 0.8rem 0.9rem;
+  background: var(--OffWhite);
+  border-left: 3px solid #255579;
+
+  & strong{ font-size: 0.9rem; }
+  & p{ font-size: 0.9rem; margin: 0.2rem 0 0.6rem; }
+}
+.NeedHelpLinks{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+
+  & .LinkArrow{ font-size: 0.88rem; }
+}
+
+/* Services, sketch C */
+.ServiceGrid--C .ServiceCard{ padding: 1.4rem 1.25rem; }
+.ServiceGrid--C .LinkBtn{ font-size: 0.9rem; }
+
+/* Library */
+.ResourcesC .ResTableTools{
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+.ToolsRow{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+
+  & input{ flex: 1; min-width: 12rem; }
+}
+.Segmented{
+  display: inline-flex;
+  border: 1px solid #255579;
+
+  & button{
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 0.4rem 0.75rem;
+    background: #fff;
+    color: #255579;
+    border: 0;
+    cursor: pointer;
+  }
+  & button + button{ border-left: 1px solid #255579; }
+  & button.is-active{ background: #255579; color: #fff; }
+}
+.PillarChips{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.PillarChip[data-pillar]::before{
+  content: '';
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--Accent100);
+  margin-right: 0.4rem;
+}
+.PillarChip.is-active[data-pillar]::before{ background: #fff; }
+.NeedFilterNote{
+  font-size: 0.85rem;
+  padding: 0.45rem 0.7rem;
+  background: #eef4f9;
+  border-left: 3px solid #255579;
+
+  & .LinkBtn{ font-size: 0.8rem; margin-left: 0.5rem; }
+}
+.SortBtn{
+  font: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+
+  &::after{ content: ' ↕'; opacity: 0.35; }
+  &.is-sorted::after{ content: ' ↑'; opacity: 1; }
+  &.is-sorted.is-desc::after{ content: ' ↓'; }
+}
+.ResourcesC table.ResTable td:first-child{ max-width: 34rem; }
+.RowDesc{
+  display: block;
+  font-size: 0.85rem;
+  color: rgba(0,0,0,0.6);
+  margin-top: 0.15rem;
+}
+.RowFormat{
+  display: block;
+  font-family: 'FraktionMono';
+  font-size: 0.68rem;
+  color: rgba(0,0,0,0.5);
+  margin-top: 0.15rem;
+}
+.ExtIcon{ color: #255579; font-size: 0.85em; }
+.ResTable[hidden]{ display: none; }
+.ResTableWrap .EmptyState{ border: 0; }
+
+/* Request form */
+.ContactBand--form{
+  grid-template-columns: 1fr 1.1fr;
+  align-items: start;
+  gap: 2.5rem;
+  padding: 2.5rem;
+}
+.ContactSmall{ font-size: 0.85rem !important; margin-top: 1rem !important; }
+.RequestForm{
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: #fff;
+  color: #0D1E2B;
+  padding: 1.5rem;
+
+  & label{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+  & input, & select, & textarea{
+    font: inherit;
+    font-weight: 400;
+    font-size: 0.95rem;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid rgba(0,0,0,0.2);
+    background: #fff;
+  }
+  & input:focus, & select:focus, & textarea:focus{
+    outline: 2px solid #255579;
+    outline-offset: 1px;
+  }
+  & button.btn{
+    align-self: flex-start;
+    font: inherit;
+    font-weight: 700;
+    background: #255579;
+    color: #fff;
+    border: 0;
+    padding: 0.7rem 1.1rem;
+    cursor: pointer;
+  }
+}
+.FormPair{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+.FormNote{ font-size: 0.85rem; color: #1b7a52; font-weight: 700; }
+
+/* =========================================================
+   OPTION C — simplified
+   ========================================================= */
+
+.ResourcesSimple section{ scroll-margin-top: calc(var(--header-h) + 1rem); }
+.ResourcesSimple .ResIntro{ margin-bottom: 1.5rem; }
+.ResourcesSimple .ResIntro p + p{ margin-top: 0.75rem; }
+
+.SimpleTools{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.SimpleSearch{
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid rgba(0,0,0,0.2);
+  background: #fff;
+  width: 14rem;
+}
+.SimpleSearch:focus{
+  outline: 2px solid #255579;
+  outline-offset: 1px;
+}
+
+#Groups{
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+.PillarList{
+  display: grid;
+  grid-template-columns: 14rem 1fr;
+  gap: 2rem;
+  align-items: start;
+
+  &[hidden]{ display: none; }
+}
+.PillarListHead{
+  font-size: var(--FontSize-Lrg);
+  color: var(--Accent100);
+  border-top: var(--BorderHeavy) solid var(--Accent100);
+  padding-top: 0.6rem;
+  margin: 0;
+}
+.PillarList ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid rgba(0,0,0,0.15);
+}
+.PillarList li{
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+
+  &[hidden]{ display: none; }
+  & > a{
+    font-weight: 700;
+    font-size: var(--FontSize-Reg);
+    color: #0D1E2B;
+    max-width: none;
+    margin-right: 0.5rem;
+  }
+  & > a:hover{ text-decoration: underline; }
+  & .ResSource{ vertical-align: 0.1rem; }
+  & p{
+    font-size: 0.92rem;
+    color: rgba(0,0,0,0.65);
+    margin-top: 0.25rem;
+    max-width: 65ch;
+  }
+}
+.ResourcesSimple .EmptyState[hidden]{ display: none; }
+
+@media (max-width: 900px){
+  .PillarList{ grid-template-columns: 1fr; gap: 0.75rem; }
+  .SimpleSearch{ width: 100%; }
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px){
+  .ServiceGrid,
+  .PillarJump,
+  .FeaturedRow{ grid-template-columns: repeat(2, 1fr); }
+  .ResLayout,
+  .ShelfCols,
+  .ServiceStrip,
+  .NeedHero,
+  .ContactBand,
+  .ContactBand--form,
+  .FormPair{ grid-template-columns: 1fr; }
+  .ContactBand--form{ padding: 1.25rem; }
+  .FacetPanel{ position: static; }
+  ul.ResList{ grid-template-columns: 1fr; }
+  table.ResTable .col-hide{ display: none; }
+}
