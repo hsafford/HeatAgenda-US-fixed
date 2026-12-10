@@ -674,7 +674,7 @@ li.pill{
 .stateBox{
   --ColorMain: var(--Accent100);
   --BorderWeight:1px;
-  font-size:0.7rem;
+  font-size:0.75rem;
   font-weight:700;
   position:relative;
   display:flex;

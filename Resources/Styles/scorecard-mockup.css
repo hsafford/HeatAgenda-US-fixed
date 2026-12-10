@@ -228,7 +228,7 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 }
 
 .ScorecardBadge-Denom{
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   opacity: 0.75;
 }
 
@@ -470,7 +470,7 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 
 @media screen and (max-width: 600px){
   .ScorecardMapLegend{
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     gap: 0.4rem;
   }
   .ScorecardMapLegendSwatch{
@@ -523,16 +523,20 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 .MethodologyAccordion{
   display: flex;
   flex-direction: column;
+  gap: 0.75rem;
 }
 
 .MethodologyPillarSection{
-  border-top: 1px solid rgba(0,0,0,0.08);
-}
-.MethodologyPillarSection:first-child{
-  border-top: none;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 0.75rem;
+  background-color: rgba(0,0,0,0.015);
+  overflow: hidden;
 }
 .MethodologyPillarSection[open] .ScorecardPillarSummary-Chevron{
   transform: rotate(-135deg);
+}
+.MethodologyPillarSection[open] .MethodologyPillarSummary{
+  border-bottom: 1px solid rgba(0,0,0,0.08);
 }
 
 .MethodologyPillarSummary{
@@ -543,7 +547,7 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   justify-content: space-between;
   gap: 0.75rem;
   width: 100%;
-  padding: 1rem 0;
+  padding: 1.5rem;
   cursor: pointer;
   list-style: none;
 }
@@ -552,14 +556,14 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 }
 .MethodologyPillarSummary-Name{
   font-weight: 700;
-  font-size: 1.1rem;
+  font-size: 1.3rem;
   color: var(--Accent100);
 }
 .MethodologyPillarSummary-Meta{
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  font-size: 0.86rem;
+  font-size: 0.9rem;
   color: rgba(0,0,0,0.55);
   white-space: nowrap;
 }
@@ -568,7 +572,7 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  padding-bottom: 1.5rem;
+  padding: 1.5rem;
 }
 
 .MethodologyAction{
