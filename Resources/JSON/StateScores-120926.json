@@ -45,7 +45,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare has [an indoor heat standard](https://regulations.justia.com/states/alabama/title-660/chapter-660-5-26/section-660-5-26-01), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare has [an indoor heat standard](https://admincode.alaleg.gov/api/rule/660-5-19-.03), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://regulations.justia.com/states/alabama/title-660/chapter-660-5-26/section-660-5-26-01"
     },
     "Cooling investment in schools and childcare": {
@@ -113,7 +113,7 @@
     "Worker heat standards": {
       "status": "gap",
       "label": "First step",
-      "text": "Turn [AKOSH's heat stress guidance](https://labor.alaska.gov/lss/oshhome.htm) into an enforceable heat and smoke rule, starting with public employees.",
+      "text": "Turn [AKOSH's heat stress guidance](https://labor.alaska.gov/lss/pads/heat.htm) into an enforceable heat and smoke rule, starting with public employees.",
       "sourceUrl": "https://labor.alaska.gov/lss/oshhome.htm"
     },
     "Income protection": {
@@ -187,7 +187,7 @@
     "Large-load cost and grid protections": {
       "status": "gap",
       "label": "First step",
-      "text": "Direct the Residential Utility Consumer Office to argue for [large-load cost allocation and curtailment](https://www.kold.com/2026/06/10/arizona-budget-deal-includes-3-year-pause-data-center-tax-exemptions/) in pending rate cases.",
+      "text": "Direct the Residential Utility Consumer Office to argue for large-load cost allocation and curtailment in pending rate cases.",
       "sourceUrl": "https://www.kold.com/2026/06/10/arizona-budget-deal-includes-3-year-pause-data-center-tax-exemptions/"
     },
     "Worker heat standards": {
@@ -229,7 +229,7 @@
     "Assessment of heat's toll": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "ADHS publishes a heat dashboard and [annual mortality reports](https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/extreme-weather/pubs/heat-related-mortality-year-2013-2024.pdf), but the state doesn't track heat's economic costs.",
+      "text": "ADHS publishes a [heat dashboard](https://www.azdhs.gov/preparedness/epidemiology-disease-control/extreme-weather/heat-safety/index.php#heat-dashboard) and [annual mortality reports](https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/extreme-weather/pubs/heat-related-mortality-year-2013-2024.pdf), but the state doesn't track heat's economic costs.",
       "sourceUrl": "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/extreme-weather/pubs/heat-related-mortality-year-2013-2024.pdf"
     },
     "Resilient infrastructure funding": {
@@ -249,7 +249,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Summer [cooling assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no payment plans before shutoff and no discount rates.",
+      "text": "Summer [cooling assistance through LIHEAP](https://adeq.state.ar.us/energy/assistance/liheap.aspx), but no payment plans before shutoff and no discount rates.",
       "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
     },
     "Right to cooling": {
@@ -329,7 +329,7 @@
     "Cooling affordability": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "All three parts: an arrearage management plan, income-based discounts ([CARE and FERA](https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program)) and LIHEAP cooling help, though only about 6% of LIHEAP goes to cooling.",
+      "text": "All three parts: an [arrearage management plan](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M615/K656/615656425.PDF), income-based discounts ([CARE and FERA](https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program)) and [LIHEAP cooling help](https://www.csd.ca.gov/Pages/LIHEAPProgram.aspx), though only about 6% of LIHEAP goes to cooling.",
       "sourceUrl": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program"
     },
     "Right to cooling": {
@@ -341,7 +341,7 @@
     "Heat-ready homes": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Cool roof rules in the [Title 24 energy code](https://coolroofs.org/resources/california-title-24) and a statewide heat pump program (TECH Clean California) help, but codes and housing finance don't require cooling.",
+      "text": "Cool roof rules in the [Title 24 energy code](https://coolroofs.org/resources/california-title-24) and a statewide heat pump program ([TECH Clean California](https://techcleanca.com)) help, but codes and housing finance don't require cooling.",
       "sourceUrl": "https://coolroofs.org/resources/california-title-24"
     },
     "Large-load cost and grid protections": {
@@ -389,7 +389,7 @@
     "Assessment of heat's toll": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Statewide syndromic surveillance](https://trackingcalifornia.org/topics/heat-related-illness#gsc.tab=0) tracks heat illness, and the Department of Insurance did a one-time study of heat-wave losses ($7.7B). The state doesn't track heat's economic costs on an ongoing basis.",
+      "text": "[Statewide syndromic surveillance](https://trackingcalifornia.org/topics/heat-related-illness#gsc.tab=0) tracks heat illness, and the Department of Insurance did a [one-time study of heat-wave losses](https://www.insurance.ca.gov/01-consumers/180-climate-change/upload/Impacts-of-Extreme-Heat-to-California-s-People-Infrastructure-and-Economy-Key-Findings-and-Recommendations.pdf) ($7.7B). The state doesn't track heat's economic costs on an ongoing basis.",
       "sourceUrl": "https://trackingcalifornia.org/topics/heat-related-illness#gsc.tab=0"
     },
     "Resilient infrastructure funding": {
@@ -403,13 +403,13 @@
     "Shutoff protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[PUC rules](https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=244&fileName=4%20CCR%20723-3) limit shutoffs in hot weather, but they don't meet the full bar of a 90°F trigger for all regulated utilities.",
+      "text": "[PUC rules](https://www.law.cornell.edu/regulations/colorado/4-CCR-723-3-3407) bar shutoffs only when forecasts top 95°F, short of the 90°F bar used elsewhere.",
       "sourceUrl": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=244&fileName=4%20CCR%20723-3"
     },
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Percentage-of-income payment plans](https://puc.colorado.gov/energy-pipp) with arrearage management, but state energy assistance focuses on winter, so there's no summer cooling help.",
+      "text": "[Percentage-of-income payment plans](https://puc.colorado.gov/energy-pipp) with [arrearage management](https://www.law.cornell.edu/regulations/colorado/4-CCR-723-3-3411), but state energy assistance focuses on winter, so there's no summer cooling help.",
       "sourceUrl": "https://puc.colorado.gov/energy-pipp"
     },
     "Right to cooling": {
@@ -635,7 +635,7 @@
     "Resilient infrastructure funding": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The Resilient Florida Program funds resilience projects, but heat isn't a named eligible use.",
+      "text": "The [Resilient Florida Program](https://floridadep.gov/rcp/resilient-florida-program) funds resilience projects, but heat isn't a named eligible use.",
       "sourceUrl": null
     }
   },
@@ -649,7 +649,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Summer cooling assistance](https://dhs.georgia.gov/node/22821) covers only seniors and the medically homebound, and there are no discount rates or arrearage management.",
+      "text": "[Summer cooling assistance](https://dhs.georgia.gov/node/22821) is open to all eligible low-income residents, with seniors and the medically homebound getting an earlier application window; there are no discount rates or arrearage management.",
       "sourceUrl": "https://dhs.georgia.gov/node/22821"
     },
     "Right to cooling": {
@@ -889,7 +889,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "A [percentage-of-income payment plan](https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/utilitybillassistance/documents/pipp-brochure-2019.pdf) with arrearage management and a new discount rate, but no summer energy assistance.",
+      "text": "A [percentage-of-income payment plan](https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/utilitybillassistance/documents/pipp-brochure-2019.pdf) with [arrearage management](https://www.ilga.gov/legislation/ilcs/documents/030500200K18.htm) and a new discount rate, but no summer energy assistance.",
       "sourceUrl": "https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/utilitybillassistance/documents/pipp-brochure-2019.pdf"
     },
     "Right to cooling": {
@@ -955,7 +955,7 @@
     "Resilient infrastructure funding": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "CRGA and the [Illinois Climate Bank](https://illinoisclimatebank.com) fund grid resilience, storage and efficiency, but heat isn't their focus.",
+      "text": "[CRGA](https://ipa.illinois.gov/announcements/illinois-power-agency-launches-new-dedicated-resource-page-on-cl.html) and the [Illinois Climate Bank](https://illinoisclimatebank.com) fund grid resilience, storage and efficiency, but heat isn't their focus.",
       "sourceUrl": "https://illinoisclimatebank.com"
     }
   },
@@ -969,7 +969,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The [Energy Crisis Intervention Program](https://hhs.iowa.gov/assistance-programs/housing-rent-assistance/low-income-home-energy-assistance) covers cooling, but there's no arrearage management or discount rate.",
+      "text": "The [Energy Crisis Intervention Program](https://hhs.iowa.gov/media/19560/download?inline) covers cooling, but there's no arrearage management or discount rate.",
       "sourceUrl": "https://hhs.iowa.gov/assistance-programs/housing-rent-assistance/low-income-home-energy-assistance"
     },
     "Right to cooling": {
@@ -1049,7 +1049,7 @@
     "Cooling affordability": {
       "status": "gap",
       "label": "First step",
-      "text": "Open [energy assistance to summer cooling](https://www.eia.gov/analysis/requests/residential/utility/pdf/Residential%20Utility%20Disconnections%20Report%20-%20April%202026.pdf), and direct the KCC to set arrearage management and discount rates.",
+      "text": "Open energy assistance to summer cooling, and direct the KCC to set arrearage management and discount rates.",
       "sourceUrl": "https://www.eia.gov/analysis/requests/residential/utility/pdf/Residential%20Utility%20Disconnections%20Report%20-%20April%202026.pdf"
     },
     "Right to cooling": {
@@ -1289,7 +1289,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The Michigan Energy Assistance Program covers cooling costs, and [the MPSC set a 6% energy burden target](https://www.michigan.gov/mpsc/commission/news-releases/2026/06/11/mpsc-sets-goal-to-lower-energy-burden-on-low-income-households). Discount rates and arrearage management aren't standard across utilities.",
+      "text": "The [Michigan Energy Assistance Program](https://www.michigan.gov/mpsc/consumer/energy-assistance) covers cooling costs, and [the MPSC set a 6% energy burden target](https://www.michigan.gov/mpsc/commission/news-releases/2026/06/11/mpsc-sets-goal-to-lower-energy-burden-on-low-income-households). Discount rates and arrearage management aren't standard across utilities.",
       "sourceUrl": "https://www.michigan.gov/mpsc/commission/news-releases/2026/06/11/mpsc-sets-goal-to-lower-energy-burden-on-low-income-households"
     },
     "Right to cooling": {
@@ -1369,7 +1369,7 @@
     "Cooling affordability": {
       "status": "gap",
       "label": "First step",
-      "text": "Open energy assistance to summer cooling ([HF 771](https://minnesotareformer.com/2026/04/14/regulators-legislators-take-up-energy-assistance-as-need-rises/)), and direct the PUC to set a statewide arrearage management program and discount rate.",
+      "text": "Open energy assistance to summer cooling ([SF 486](https://www.revisor.mn.gov/bills/94/2025/0/SF/486/versions/latest/)), and direct the PUC to set a statewide arrearage management program and discount rate.",
       "sourceUrl": "https://minnesotareformer.com/2026/04/14/regulators-legislators-take-up-energy-assistance-as-need-rises/"
     },
     "Right to cooling": {
@@ -1467,7 +1467,7 @@
     "Large-load cost and grid protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "State law lets [public power allocate costs to large loads](https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=63217) and makes large loads fund their own infrastructure, but there's no requirement to curtail in emergencies.",
+      "text": "State law ([LB1010](https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB1010.pdf)) lets public power allocate costs to large loads, makes large loads fund their own infrastructure, and requires curtailment or backup-generation use during grid emergencies.",
       "sourceUrl": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=63217"
     },
     "Worker heat standards": {
@@ -1769,7 +1769,7 @@
     "Cooling affordability": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "All three parts: [HEAP cooling assistance](https://www.ny.gov/services/apply-cooling-assistance), the Energy Affordability Program discount and the bill relief arrearage program, plus free AC for high-risk Essential Plan members.",
+      "text": "All three parts: [HEAP cooling assistance](https://www.ny.gov/services/apply-cooling-assistance), the [Energy Affordability Program](https://dps.ny.gov/energy-affordability-program) discount and the [bill relief arrearage program](https://dps.ny.gov/electric-and-gas-bill-relief-program), plus [free AC for high-risk Essential Plan members](https://info.nystateofhealth.ny.gov/CoolingProgram).",
       "sourceUrl": "https://www.ny.gov/services/apply-cooling-assistance"
     },
     "Right to cooling": {
@@ -1811,7 +1811,7 @@
     "Cooling investment in schools and childcare": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Clean Green Schools](https://www.nyserda.ny.gov/All-Programs/P-12-Initiative) funds school cooling upgrades, but nothing covers childcare or buses, and no funding helps schools meet the classroom temperature law.",
+      "text": "[Clean Green Schools](https://www.nyserda.ny.gov/All-Programs/Clean-Green-Schools-Initiative) funds school cooling upgrades, but nothing covers childcare or buses, and no funding helps schools meet the classroom temperature law.",
       "sourceUrl": "https://www.nyserda.ny.gov/All-Programs/P-12-Initiative"
     },
     "Heat action plan": {
@@ -1849,7 +1849,7 @@
     "Cooling affordability": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "All three parts: the Percentage of Income Payment Plan sets income-based bills and erases arrears over time, and the [HEAP Summer Crisis Program](https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/heap-summer-crisis-program) helps with cooling bills and AC units.",
+      "text": "All three parts: the [Percentage of Income Payment Plan](https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/percentage-of-income-payment-plan-pipp) sets income-based bills and erases arrears over time, and the [HEAP Summer Crisis Program](https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/heap-summer-crisis-program) helps with cooling bills and AC units.",
       "sourceUrl": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/heap-summer-crisis-program"
     },
     "Right to cooling": {
@@ -1929,7 +1929,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Summer [cooling assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no payment plans required before shutoff and no low-income discount rates.",
+      "text": "Summer [cooling assistance through LIHEAP](https://oklahoma.gov/okdhs/newsroom/2026/july/comm07132026.html), but no payment plans required before shutoff and no low-income discount rates.",
       "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
     },
     "Right to cooling": {
@@ -2009,19 +2009,19 @@
     "Cooling affordability": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "All three parts: [arrearage management programs at the electric utilities](https://oregoncub.org/news/blog/oregons-electric-utilities-launch-new-past-due-bill-programs/3354/), income-based discount rates, and summer cooling help through Medicaid cooling benefits (AC units, power banks).",
+      "text": "All three parts: [arrearage management programs at the electric utilities](https://oregoncub.org/news/blog/oregons-electric-utilities-launch-new-past-due-bill-programs/3354/), income-based discount rates, and summer cooling help through [Medicaid cooling benefits](https://washingtonstatestandard.com/2024/05/01/ac-power-banks-mini-fridges-oregon-equips-medicaid-patients-for-climate-change/) (AC units, power banks).",
       "sourceUrl": "https://oregoncub.org/news/blog/oregons-electric-utilities-launch-new-past-due-bill-programs/3354/"
     },
     "Right to cooling": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Renters have a [right to install cooling](https://www.oregon.gov/oha/HSD/OHP/Tools/Tenant-Rights-Cooling-Devices.pdf) and new rentals must have cooling (SB 1536), but there's no maximum indoor temperature for existing rentals.",
+      "text": "Renters have a [right to install cooling](https://www.oregon.gov/oha/HSD/OHP/Tools/Tenant-Rights-Cooling-Devices.pdf) and new rentals must have cooling ([SB 1536](https://olis.oregonlegislature.gov/liz/2022R1/Measures/Overview/SB1536)), but there's no maximum indoor temperature for existing rentals.",
       "sourceUrl": "https://www.oregon.gov/oha/HSD/OHP/Tools/Tenant-Rights-Cooling-Devices.pdf"
     },
     "Heat-ready homes": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "SB 1536 requires cooling in new rentals, but codes and state housing finance don't require cooling in all new homes, and funding for the state's [free AC and heat pump programs](https://www.kdrv.com/news/top-stories/oregons-free-ac-program-for-vulnerable-residents-at-risk-of-ending/article_54456edc-487b-421e-81e7-8e5b716de2b4.html) is running out.",
+      "text": "[SB 1536](https://olis.oregonlegislature.gov/liz/2022R1/Measures/Overview/SB1536) requires cooling in new rentals, but codes and state housing finance don't require cooling in all new homes, and funding for the state's [free AC and heat pump programs](https://www.kdrv.com/news/top-stories/oregons-free-ac-program-for-vulnerable-residents-at-risk-of-ending/article_54456edc-487b-421e-81e7-8e5b716de2b4.html) is running out.",
       "sourceUrl": "https://www.kdrv.com/news/top-stories/oregons-free-ac-program-for-vulnerable-residents-at-risk-of-ending/article_54456edc-487b-421e-81e7-8e5b716de2b4.html"
     },
     "Large-load cost and grid protections": {
@@ -2101,7 +2101,7 @@
     "Heat-ready homes": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "A tax credit scoring bonus for Passive House construction and the [Whole-Home Repairs program](https://dced.pa.gov/programs/covid-19-arpa-whole-home-repairs-program/) (now spent) supported cooler homes, but codes and the Housing Action Plan don't require cooling.",
+      "text": "A [tax credit scoring bonus for Passive House construction](https://www.greenbuildinglawupdate.com/2015/01/articles/leed/pennsylvania-is-first-state-to-offer-tax-credit-for-passive-house/) and the [Whole-Home Repairs program](https://dced.pa.gov/programs/covid-19-arpa-whole-home-repairs-program/) (now spent) supported cooler homes, but codes and the [Housing Action Plan](https://dced.pa.gov/housing-and-development/pennsylvania-housing-action-plan/) don't require cooling.",
       "sourceUrl": "https://dced.pa.gov/programs/covid-19-arpa-whole-home-repairs-program/"
     },
     "Large-load cost and grid protections": {
@@ -2249,7 +2249,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Summer [cooling assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no arrearage management or discount rates.",
+      "text": "Summer [cooling assistance through LIHEAP](https://oeo.sc.gov/managedsites/prd/oeo/liheap.html), but no arrearage management or discount rates.",
       "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
     },
     "Right to cooling": {
@@ -2329,7 +2329,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Cooling crisis assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no payment plans before shutoff and no discount rates.",
+      "text": "Cooling crisis assistance through LIHEAP, but no payment plans before shutoff and no discount rates.",
       "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
     },
     "Right to cooling": {
@@ -2409,7 +2409,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Summer [cooling assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no payment plans before shutoff and no income-based bill program.",
+      "text": "Summer [cooling assistance through LIHEAP](https://thda.org/help-for-homeowners/low-income-home-energy-assistance-program-liheap/), but no payment plans before shutoff and no income-based bill program.",
       "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
     },
     "Right to cooling": {
@@ -2495,7 +2495,7 @@
     "Right to cooling": {
       "status": "gap",
       "label": "First step",
-      "text": "Back a renter cooling bill that sets a maximum indoor temperature, and require cooling in rentals the state finances through [TDHCA](https://www.sll.texas.gov/faqs/tenants-rights-ac-heating/).",
+      "text": "Back a renter cooling bill that sets a maximum indoor temperature, and require cooling in rentals the state finances through TDHCA.",
       "sourceUrl": "https://www.sll.texas.gov/faqs/tenants-rights-ac-heating/"
     },
     "Heat-ready homes": {
@@ -2555,7 +2555,7 @@
     "Resilient infrastructure funding": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The [Texas Backup Power Package](https://www.txenergyfund.texas.gov/TBPP) funds backup power at critical facilities, which is only one piece. No funding is dedicated to heat-resilient infrastructure, and prison cooling ordered by a federal court isn't yet funded.",
+      "text": "The [Texas Backup Power Package](https://www.txenergyfund.texas.gov/TBPP) funds backup power at critical facilities, which is only one piece. No funding is dedicated to heat-resilient infrastructure, and [prison cooling ordered by a federal court](https://www.texastribune.org/2026/09/22/texas-prison-air-conditioning-lawsuit-ruling/) isn't yet funded.",
       "sourceUrl": "https://www.txenergyfund.texas.gov/TBPP"
     }
   },
@@ -2611,7 +2611,7 @@
     "Cooling investment in schools and childcare": {
       "status": "gap",
       "label": "First step",
-      "text": "Add cooling to school construction aid, starting with a survey of [which schools lack AC](https://www.yahoo.com/news/vermont-school-district-closed-early-104724534.html).",
+      "text": "Add cooling to school construction aid, starting with a survey of which schools lack AC.",
       "sourceUrl": "https://www.yahoo.com/news/vermont-school-district-closed-early-104724534.html"
     },
     "Heat action plan": {
@@ -2789,7 +2789,7 @@
     "Assessment of heat's toll": {
       "status": "gap",
       "label": "First step",
-      "text": "[Wyoming doesn't track heat illness or deaths statewide](https://www.boisestatepublicradio.org/2026-08-05/mountain-west-states-struggle-to-track-heat-related-illnesses-and-deaths-as-summer-temperatures-climb). Direct WDH to publish a heat illness dashboard each summer.",
+      "text": "[Wyoming tracks heat-related ER visits by overall population, but not broken out by housing status](https://www.boisestatepublicradio.org/2026-08-05/mountain-west-states-struggle-to-track-heat-related-illnesses-and-deaths-as-summer-temperatures-climb). Direct WDH to publish a heat illness dashboard each summer.",
       "sourceUrl": "https://www.boisestatepublicradio.org/2026-08-05/mountain-west-states-struggle-to-track-heat-related-illnesses-and-deaths-as-summer-temperatures-climb"
     },
     "Resilient infrastructure funding": {
