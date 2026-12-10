@@ -21,10 +21,10 @@ export const SERVICES = [
   {
     key: 'clearinghouse',
     title: 'Policy clearinghouse',
-    body: 'Find best practices and model policies from jurisdictions across the country in the Implementation Guide and State Explorer.',
+    body: 'Find best practices and model policies from jurisdictions across the country in the Policy Clearinghouse and State Scorecards.',
     links: [
-      { label: 'Implementation Guide', href: './explore.html' },
-      { label: 'State Explorer', href: './map.html' },
+      { label: 'Policy Clearinghouse', href: './explore.html' },
+      { label: 'State Scorecards', href: './map.html' },
     ],
   },
   {
