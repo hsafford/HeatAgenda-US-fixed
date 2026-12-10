@@ -111,6 +111,7 @@ export function ProcessHeader(){
         { name: 'The Agenda', href: './agenda.html' },
         { name: 'Policy Clearinghouse', href: './explore.html' },
         { name: 'State Scorecards', href: './map.html' },
+        { name: 'Resources', href: './resources-option-c.html' },
         { name: 'Newsroom', href: './media-option-c.html' }
     ])
 
