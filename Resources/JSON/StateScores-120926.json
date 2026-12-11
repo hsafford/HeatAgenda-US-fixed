@@ -2467,10 +2467,10 @@
       "sourceUrl": null
     },
     "Assessment of heat's toll": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Direct TDH to publish heat illness data in real time each summer and an annual heat-health report.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "A [weekly dashboard tracks heat-related ER visits](https://healthdata.tn.gov/stories/s/5qcy-8cp2) by health region and statewide in season, but the state doesn't track heat's economic costs.",
+      "sourceUrl": "https://healthdata.tn.gov/stories/s/5qcy-8cp2"
     },
     "Resilient infrastructure funding": {
       "status": "gap",
@@ -2525,7 +2525,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[A UIL rule limits athletic practice](https://www.tpr.org/text/news/2026-08-03/texas-schools-must-tailor-outdoor-athletic-practices-based-on-heat-readings-in-new-statewide-safety-measure) or moves it indoors as heat rises. There's no indoor maximum for classrooms or childcare, and no rules for recess or PE.",
+      "text": "[A UIL rule limits athletic practice](https://www.tpr.org/text/news/2026-08-03/texas-schools-must-tailor-outdoor-athletic-practices-based-on-heat-readings-in-new-statewide-safety-measure) or moves it indoors as heat rises, and [schools must plan extreme-heat shelter and evacuation for extracurricular events](https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-adopted/26-09-103-1217.pdf) like graduation and prom. There's no indoor maximum for classrooms or childcare, and no rules for recess or PE.",
       "sourceUrl": "https://www.tpr.org/text/news/2026-08-03/texas-schools-must-tailor-outdoor-athletic-practices-based-on-heat-readings-in-new-statewide-safety-measure"
     },
     "Cooling investment in schools and childcare": {
