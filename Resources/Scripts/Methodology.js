@@ -9,6 +9,13 @@ function escapeHtml(str){
     return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
 
+// Mid-sentence clauses (e.g. after splitting on ";") start lowercase in the
+// source text; capitalize just the leading letter once they become their
+// own bullet.
+function capitalizeFirst(str){
+    return str.replace(/^[a-z]/, c => c.toUpperCase())
+}
+
 // Criteria text is written two ways: "(1) ...(2) ..." or semicolon-separated
 // clauses. Both are really bulleted lists wearing inconsistent punctuation,
 // so split either form into real list items instead of leaving plain prose.
@@ -43,7 +50,7 @@ function renderCriteria(text){
     const split = splitCriteria(text)
     if(!split) return escapeHtml(text)
     const intro = split.intro ? `<p class="MethodologyCriteria-Intro">${escapeHtml(split.intro)}</p>` : ''
-    const list = `<ul class="MethodologyCriteria-List">${split.items.map(i => `<li>${escapeHtml(i)}</li>`).join('')}</ul>`
+    const list = `<ul class="MethodologyCriteria-List">${split.items.map(i => `<li>${escapeHtml(capitalizeFirst(i))}</li>`).join('')}</ul>`
     return intro + list
 }
 
