@@ -2178,6 +2178,14 @@ a.btn-outline{
     padding: 2rem 1.5rem;
     background-color: var(--OffWhite);
     border-left: var(--BorderHeavy) solid var(--Accent100);
+
+    & svg{
+      width: 2rem;
+      height: 2rem;
+      color: var(--Accent100);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
   }
 
   & .statNum{

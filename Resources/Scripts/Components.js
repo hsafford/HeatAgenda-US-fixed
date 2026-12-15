@@ -884,11 +884,12 @@ function SetChildrenVis(e){
     })
 }
 
-export const statBlock =(value, description)=>{
+export const statBlock =(value, description, icon)=>{
     const statBlock = document.createElement('div')
     statBlock.classList.add('statBlock')
 
     statBlock.innerHTML = `
+    ${icon ?? ''}
     <p class="statNum">${value}</p>
     <p class="statTxt">${description}</p>
     `
