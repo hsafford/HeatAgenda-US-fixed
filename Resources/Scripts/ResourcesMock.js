@@ -21,29 +21,26 @@ export const SERVICES = [
   {
     key: 'clearinghouse',
     title: 'Policy clearinghouse',
-    body: 'Find best practices and model policies from jurisdictions across the country in the Policy Clearinghouse and State Scorecards.',
-    links: [
-      { label: 'Policy Clearinghouse', href: './explore.html' },
-      { label: 'State Scorecards', href: './map.html' },
-    ],
+    body: 'Find best practices and model policies from jurisdictions across the country in the Policy Clearinghouse.',
+    links: [{ label: 'Policy Clearinghouse', href: './explore.html' }],
   },
   {
     key: 'drafting',
     title: 'Drafting & rapid response',
     body: 'On request, FAS can provide bill and rule language, comment letters, testimony, and analysis of existing legal authority.',
-    links: [{ label: 'Request drafting support', href: '#contact' }],
+    request: true,
+  },
+  {
+    key: 'state',
+    title: 'State of your state',
+    body: 'Understand your state’s strengths and weaknesses to identify opportunities for policy action.',
+    links: [{ label: 'State Scorecards', href: './map.html' }],
   },
   {
     key: 'peer',
     title: 'Peer learning',
     body: 'Through the Heat Policy Network, FAS can connect you with officials, practitioners, and experts working on similar challenges.',
-    links: [{ label: 'Get connected', href: '#contact' }],
-  },
-  {
-    key: 'narrative',
-    title: 'Narrative support',
-    body: 'Frame your asks around health, affordability, and wellbeing outcomes that hold up across political contexts.',
-    links: [{ label: 'Talk to our team', href: '#contact' }],
+    request: true,
   },
 ]
 
