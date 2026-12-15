@@ -2285,6 +2285,8 @@ a.btn-outline{
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  min-height: 200px;
+  box-sizing: border-box;
   padding: 1.5rem;
   border: var(--BorderMedium) solid var(--Accent100);
   transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
