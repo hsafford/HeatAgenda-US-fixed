@@ -2119,10 +2119,10 @@ a.btn-outline{
   box-sizing: border-box;
 
   background-image:
-    linear-gradient(180deg, rgba(13,30,43,0.6), rgba(13,30,43,0.78)),
-    url('../Assets/Images/pexels-sunset-city-skyline-12413177.jpg');
+    linear-gradient(180deg, rgba(13,30,43,0.68), rgba(13,30,43,0.82)),
+    url('../Assets/Images/pexels-hazy-urban-alley-31318372.jpg');
   background-size: cover;
-  background-position: center;
+  background-position: center 70%;
   color: #ffffff;
 
   & h1{
