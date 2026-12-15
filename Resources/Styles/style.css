@@ -676,6 +676,7 @@ li.pill{
   --BorderWeight:1px;
   font-size:0.75rem;
   font-weight:700;
+  color: var(--TierTextColor, inherit);
   position:relative;
   display:flex;
   align-items:center;

@@ -2627,10 +2627,10 @@
       "sourceUrl": "https://www.healthvermont.gov/environment/climate-health"
     },
     "Assessment of heat's toll": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Direct the Health Department to publish heat illness data each summer and an annual heat-health report.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "The [Vermont Tracking Program publishes heat-related illness and deaths](https://www.healthvermont.gov/environment/tracking/climate-and-health) by county, but the state doesn't track heat's economic costs.",
+      "sourceUrl": "https://www.healthvermont.gov/environment/tracking/climate-and-health"
     },
     "Resilient infrastructure funding": {
       "status": "partial",

@@ -16,6 +16,18 @@
   gap: 1.25rem;
 }
 
+/* The scorecard card is much narrower than the page's full content width,
+   so it needs to stop stretching to fill it (that's what left a wide blank
+   margin on the right of every detail line). */
+.StateExplorerContent > .ScorecardSection{
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 900px;
+  align-self: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .ScorecardHeader{
   display: flex;
   flex-wrap: wrap;
@@ -367,6 +379,8 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 .ScorecardChecklistItem-Text{
   display: flex;
   flex-direction: column;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .ScorecardChecklistItem-Name{
@@ -384,7 +398,6 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   font-size: 0.86rem;
   color: rgba(0,0,0,0.6);
   margin-top: 0.15rem;
-  max-width: 42rem;
 }
 .ScorecardChecklistItem-Detail a{
   font-size: inherit;
@@ -393,11 +406,26 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 }
 
 .ScorecardChecklistItem-Links{
-  display: block;
-  font-size: 0.78rem;
-  font-style: italic;
-  color: rgba(0,0,0,0.45);
-  margin-top: 0.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.4rem;
+}
+
+.PriorityTag{
+  display: inline-flex;
+  align-items: center;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: rgba(0,0,0,0.5);
+  border-left: 2px solid var(--Accent100);
+  padding-left: 0.5rem;
+  white-space: nowrap;
+  cursor: default;
 }
 
 @media screen and (max-width: 900px){
@@ -421,10 +449,13 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 .stateBox[data-tier]:not(:has(>input:checked))::after{
   background-color: var(--TierFill, transparent);
 }
-.stateBox[data-tier="0"]{ --TierFill: color-mix(in srgb, var(--ColorMain) 15%, white); }
-.stateBox[data-tier="1"]{ --TierFill: color-mix(in srgb, var(--ColorMain) 25%, white); }
-.stateBox[data-tier="2"]{ --TierFill: color-mix(in srgb, var(--ColorMain) 50%, white); }
-.stateBox[data-tier="3"]{ --TierFill: color-mix(in srgb, var(--ColorMain) 80%, white); }
+/* Colorblind-safe diverging scale (ColorBrewer BrBG): fewer policy actions
+   in place reads warm/brown, more reads cool teal, instead of a single-hue
+   blue gradient that doesn't read as "good vs. bad" at a glance. */
+.stateBox[data-tier="0"]{ --TierFill: #a6611a; --TierTextColor: #ffffff; }
+.stateBox[data-tier="1"]{ --TierFill: #dfc27d; --TierTextColor: #000000; }
+.stateBox[data-tier="2"]{ --TierFill: #80cdc1; --TierTextColor: #000000; }
+.stateBox[data-tier="3"]{ --TierFill: #018571; --TierTextColor: #ffffff; }
 
 .ScorecardMapLegend{
   display: flex;
@@ -450,10 +481,10 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   border: 1px solid rgba(0,0,0,0.25);
   border-radius: 2px;
 }
-.ScorecardMapLegendSwatch[data-tier="0"]{ background-color: color-mix(in srgb, var(--Accent100) 15%, white); }
-.ScorecardMapLegendSwatch[data-tier="1"]{ background-color: color-mix(in srgb, var(--Accent100) 25%, white); }
-.ScorecardMapLegendSwatch[data-tier="2"]{ background-color: color-mix(in srgb, var(--Accent100) 50%, white); }
-.ScorecardMapLegendSwatch[data-tier="3"]{ background-color: color-mix(in srgb, var(--Accent100) 80%, white); }
+.ScorecardMapLegendSwatch[data-tier="0"]{ background-color: #a6611a; }
+.ScorecardMapLegendSwatch[data-tier="1"]{ background-color: #dfc27d; }
+.ScorecardMapLegendSwatch[data-tier="2"]{ background-color: #80cdc1; }
+.ScorecardMapLegendSwatch[data-tier="3"]{ background-color: #018571; }
 .ScorecardMapLegendSwatch[data-tier="unscored"]{ background-color: #ffffff; }
 
 .ScorecardMapLegendItem{
@@ -599,10 +630,10 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 }
 
 .MethodologyAction-Links{
-  font-size: 0.86rem;
-  font-style: italic;
-  color: rgba(0,0,0,0.5);
-  margin: 0 0 0.6rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin: 0 0 0.75rem 0;
   max-width: none;
 }
 
@@ -624,4 +655,81 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   margin: 0 0 0.6rem 0;
   color: rgba(0,0,0,0.75);
   font-size: 0.95rem;
+}
+
+.MethodologyCriteria-Intro{
+  margin: 0 0 0.3rem 0;
+}
+
+.MethodologyCriteria-List{
+  margin: 0;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+/* ============================================================
+   State map hover snapshot
+   ============================================================ */
+
+.StateSnapshotTooltip{
+  position: fixed;
+  z-index: 1000;
+  pointer-events: none;
+  background-color: #ffffff;
+  border: 1px solid rgba(0,0,0,0.12);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+  border-radius: 0.6rem;
+  padding: 0.75rem 0.9rem;
+  min-width: 180px;
+  max-width: 220px;
+}
+.StateSnapshotTooltip[hidden]{
+  display: none;
+}
+
+.StateSnapshotTooltip-Name{
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--Accent100);
+  margin-bottom: 0.35rem;
+}
+
+.StateSnapshotTooltip-Score{
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.StateSnapshotTooltip-ScoreNum{
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--Accent100);
+}
+
+.StateSnapshotTooltip-ScoreDenom{
+  font-size: 0.78rem;
+  color: rgba(0,0,0,0.55);
+}
+
+.StateSnapshotTooltip-Breakdown{
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.StateSnapshotTooltip-Breakdown span{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: rgba(0,0,0,0.75);
+}
+
+.StateSnapshotTooltip-Hint{
+  font-size: 0.72rem;
+  color: rgba(0,0,0,0.5);
 }
