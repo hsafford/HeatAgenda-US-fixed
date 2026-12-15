@@ -80,7 +80,7 @@ const HeaderInfo=()=>{
             <img class="Logo Logo-Desktop" src="./Resources/Assets/Graphics/FAS-Logo-Primary-Blue.svg"/>
             <img class="Logo Logo-Mobile" src="./Resources/Assets/Graphics/FAS-Logo-Secondary-Blue.svg"/>
         </a>
-        <h1 class="site-title">Heat Policy Agenda</h1>
+        <h1 class="site-title"><a href="./index.html">Heat Policy Agenda</a></h1>
     `
     return HeaderInfo
 }
