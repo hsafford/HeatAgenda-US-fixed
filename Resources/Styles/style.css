@@ -249,7 +249,7 @@ header{
       display: flex;
       align-items: center;
       color:var(--Accent100);
-      font-size: clamp(2.1rem, 4.2vw, 3.3rem);
+      font-size: clamp(2.5rem, 5vw, 4rem);
 
       & a.LogoLink{
         display: flex;
