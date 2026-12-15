@@ -1,6 +1,7 @@
 import * as Cmpnt from './Components.js'
 import * as Scorecard from './ScorecardMock.js'
 import ActionMemos from '../JSON/ActionMemos-120926.json' with { type: 'json' }
+import { priorityFor } from './RecommendationPriority.js'
 
 const statesLayout = [
   { State:'Alaska', Abbreviation:'AK', Pos:[1,1] },
@@ -136,16 +137,69 @@ const tierByState = new Map(stateFractions.map(s => [s.State, tierFor(s.fraction
 // ---------------------------------------------------------------
 
 const mapSelect = document.querySelector('.mapSelect');
+
+const snapshotTooltip = document.createElement('div')
+snapshotTooltip.classList.add('StateSnapshotTooltip')
+snapshotTooltip.hidden = true
+document.body.append(snapshotTooltip)
+
+function positionSnapshot(box){
+    const rect = box.getBoundingClientRect()
+    const tipRect = snapshotTooltip.getBoundingClientRect()
+    let left = rect.left + rect.width / 2 - tipRect.width / 2
+    left = Math.max(8, Math.min(left, window.innerWidth - tipRect.width - 8))
+    let top = rect.top - tipRect.height - 10
+    if(top < 8) top = rect.bottom + 10
+    snapshotTooltip.style.left = `${left}px`
+    snapshotTooltip.style.top = `${top}px`
+}
+
+function showSnapshot(box, stateName){
+    const stats = statsByState.get(stateName)
+    if(stats){
+        const { counts, total } = Scorecard.summarize(Scorecard.scorecardForState(stateName))
+        const score = weightedScore(counts)
+        snapshotTooltip.innerHTML = `
+            <div class="StateSnapshotTooltip-Name">${stateName}</div>
+            <div class="StateSnapshotTooltip-Score">
+                <span class="StateSnapshotTooltip-ScoreNum">${formatScore(score)}</span>
+                <span class="StateSnapshotTooltip-ScoreDenom">of ${total}</span>
+            </div>
+            <div class="StateSnapshotTooltip-Breakdown">
+                <span><span class="ScorecardSwatch" data-status="in-place"></span> ${counts['in-place']} In Place</span>
+                <span><span class="ScorecardSwatch" data-status="partial"></span> ${counts['partial']} Partial</span>
+                <span><span class="ScorecardSwatch" data-status="gap"></span> ${counts['gap']} Gap</span>
+            </div>
+            <div class="StateSnapshotTooltip-Hint">Click for the full scorecard</div>
+        `
+    } else {
+        snapshotTooltip.innerHTML = `
+            <div class="StateSnapshotTooltip-Name">${stateName}</div>
+            <div class="StateSnapshotTooltip-Hint">Not yet scored</div>
+        `
+    }
+    snapshotTooltip.hidden = false
+    positionSnapshot(box)
+}
+
+function hideSnapshot(){
+    snapshotTooltip.hidden = true
+}
+
+window.addEventListener('scroll', hideSnapshot, true)
+
 statesLayout.forEach((state)=>{
     const box = Cmpnt.StateBox(state)
     const stats = statsByState.get(state.State)
     if(stats){
-        box.setAttribute('title', `${state.State} — ${formatScore(stats.score)} of ${stats.total} policy actions in place`)
         box.dataset.tier = tierByState.get(state.State)
-    } else {
-        box.setAttribute('title', `${state.State} — not yet scored`)
     }
     box.dataset.state = state.State
+    box.addEventListener('mouseenter', () => showSnapshot(box, state.State))
+    box.addEventListener('mouseleave', hideSnapshot)
+    const input = box.querySelector('input.filterValue')
+    input.addEventListener('focus', () => showSnapshot(box, state.State))
+    input.addEventListener('blur', hideSnapshot)
     mapSelect.append(box)
 })
 
@@ -280,12 +334,16 @@ function renderScorecardPanel(state){
             const li = document.createElement('li')
             li.classList.add('ScorecardChecklistItem')
             const justification = `<span class="ScorecardChecklistItem-Detail">${escapeHtml(action.justificationLabel)}: ${renderInlineLinks(action.justification)}</span>`
+            const priorityTags = action.linkedRecommendations
+                .slice().sort((a, b) => priorityFor(a) - priorityFor(b))
+                .map(name => `<span class="PriorityTag" title="${escapeHtml(name)}">Heat Agenda Priority #${priorityFor(name)}</span>`)
+                .join('')
             li.innerHTML = `
                 <span class="ScorecardStatusIcon" data-status="${action.status}" role="img" aria-label="${STATUS_LABELS[action.status]}"></span>
                 <span class="ScorecardChecklistItem-Text">
                     <span class="ScorecardChecklistItem-Name">${action.name}</span>
                     ${justification}
-                    <span class="ScorecardChecklistItem-Links">Supports: ${action.linkedRecommendations.join('; ')}</span>
+                    <span class="ScorecardChecklistItem-Links">${priorityTags}</span>
                 </span>
             `
             list.append(li)

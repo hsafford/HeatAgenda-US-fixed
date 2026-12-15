@@ -203,8 +203,10 @@ function renderSocial(embedItems){
     }).observe(container)
 
     platformsUsed.forEach(platform => {
+        const src = EMBED_SCRIPTS[platform]
+        if(!src) return
         const embedScript = document.createElement('script')
-        embedScript.src = EMBED_SCRIPTS[platform]
+        embedScript.src = src
         embedScript.async = true
         document.body.append(embedScript)
     })
