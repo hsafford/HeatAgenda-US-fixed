@@ -3,20 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Implementation Resources</title>
+    <title>Implementation Support</title>
     <link rel="stylesheet" href="./Resources/Styles/style.css">
     <link rel="stylesheet" href="./Resources/Styles/resources-mockup.css">
 </head>
 <body>
-    <header data-pagename="Implementation Resources"></header>
+    <header data-pagename="Implementation Support"></header>
     <main class="ResourcesContent ResourcesSimple">
-        <div class="SketchBanner">Sketch C (simplified). Most titles are sample content; external links are real.</div>
-
         <!-- 1. Intro + services -->
         <section>
-            <div class="ResIntro">
-                <p class="Lead">Looking to put the Heat Policy Agenda into action? Here you’ll find model policy language, issue briefs, memos, and more developed by FAS, as well as external resources to support each pillar.</p>
-                <p>Beyond these resources, FAS offers direct support to policymakers and advocates working to protect people from dangerous heat:</p>
+            <div class="ResIntro ResIntro--centered">
+                <p class="Lead">Looking to put the Heat Policy Agenda into action? Here you’ll find model policy language, issue briefs, memos, and more developed by FAS and our partners to support each pillar.</p>
+                <p class="Lead">Beyond these resources, FAS can directly support policymakers and advocates working to protect people from dangerous heat in the following ways:</p>
             </div>
             <ul class="ServiceGrid" id="Services"></ul>
         </section>
@@ -43,8 +41,11 @@
                 <p class="ContactSmall">We typically respond within a few business days.</p>
             </div>
             <form class="RequestForm" id="RequestForm">
-                <label>Name<input required name="name"></label>
-                <label>Organization or office<input name="org"></label>
+                <div class="FormPair">
+                    <label>Name<input required name="name" autocomplete="name"></label>
+                    <label>Email<input required type="email" name="email" autocomplete="email"></label>
+                </div>
+                <label>Organization or office<input name="org" autocomplete="organization"></label>
                 <div class="FormPair">
                     <label>I am a…
                         <select name="role">
@@ -57,10 +58,11 @@
                     </label>
                     <label>State<select name="state" id="FormState"></select></label>
                 </div>
+                <label class="RoleOther" id="RoleOther" hidden>Please describe your role<input name="role_other"></label>
                 <label>Type of support<select name="service" id="FormService"></select></label>
-                <label>What do you need?<textarea name="msg" rows="3" placeholder="e.g. Draft language for a rental cooling standard before our January session"></textarea></label>
+                <label>What do you need?<textarea name="msg" rows="3" placeholder="e.g. Bill language for a rental cooling standard, or testimony for an upcoming hearing"></textarea></label>
                 <button class="btn" type="submit">Send request</button>
-                <p class="FormNote" id="FormNote" hidden>Sketch only: nothing was sent.</p>
+                <p class="FormNote" id="FormNote" role="status" hidden></p>
             </form>
         </section>
     </main>

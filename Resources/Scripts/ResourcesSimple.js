@@ -8,9 +8,9 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 SERVICES.forEach(s => {
   const li = document.createElement('li')
   li.className = 'ServiceCard'
-  const links = s.key === 'clearinghouse'
-    ? s.links.map(l => `<a class="LinkArrow" href="${l.href}">${esc(l.label)}</a>`).join('')
-    : `<a class="LinkArrow" href="#contact" data-request="${s.key}">Contact us</a>`
+  const links = s.request
+    ? `<a class="LinkArrow" href="#contact" data-request="${s.key}">Contact us</a>`
+    : s.links.map(l => `<a class="LinkArrow" href="${l.href}">${esc(l.label)}</a>`).join('')
   li.innerHTML = `<h3>${esc(s.title)}</h3><p>${esc(s.body)}</p><div class="ServiceLinks">${links}</div>`
   $('#Services').append(li)
 })
@@ -77,9 +77,20 @@ const formState = $('#FormState')
 formState.append(new Option('Select…', ''))
 STATES.forEach(s => formState.append(new Option(s, s)))
 
+// Only services you request from FAS (not the self-serve link-outs)
 const formSvc = $('#FormService')
-SERVICES.forEach(s => formSvc.append(new Option(s.title, s.key)))
+SERVICES.filter(s => s.request).forEach(s => formSvc.append(new Option(s.title, s.key)))
 formSvc.append(new Option('Something else', 'other'))
+
+// "Other" role reveals a box to describe it
+const roleSel = $('#RequestForm [name=role]')
+const roleOther = $('#RoleOther')
+roleSel.addEventListener('change', () => {
+  const isOther = roleSel.value === 'Other'
+  roleOther.hidden = !isOther
+  roleOther.querySelector('input').required = isOther
+  if (isOther) roleOther.querySelector('input').focus()
+})
 
 // "Contact us" on a service card preselects that service
 document.addEventListener('click', e => {
@@ -89,7 +100,42 @@ document.addEventListener('click', e => {
   setTimeout(() => $('#RequestForm [name=name]').focus({ preventScroll: true }), 400)
 })
 
-$('#RequestForm').addEventListener('submit', e => {
+/*
+  Where requests go. Paste the form-service endpoint here (for example a
+  Formspree form URL, https://formspree.io/f/xxxxxxx), set up to email the
+  FAS inbox. While it's empty, the form only shows a "not sent" note.
+*/
+const FORM_ENDPOINT = ''
+
+const note = $('#FormNote')
+const showNote = (text, isError = false) => {
+  note.textContent = text
+  note.classList.toggle('FormNote--error', isError)
+  note.hidden = false
+}
+
+$('#RequestForm').addEventListener('submit', async e => {
   e.preventDefault()
-  $('#FormNote').hidden = false
+  const form = e.target
+  if (!FORM_ENDPOINT) {
+    showNote('Not sent: this form isn’t connected to an inbox yet.')
+    return
+  }
+  const btn = form.querySelector('button[type=submit]')
+  btn.disabled = true
+  try {
+    const res = await fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { Accept: 'application/json' },
+    })
+    if (!res.ok) throw new Error(res.status)
+    form.reset()
+    roleOther.hidden = true
+    showNote('Thanks! Your request was sent. We typically respond within a few business days.')
+  } catch {
+    showNote('Something went wrong sending your request. Please try again.', true)
+  } finally {
+    btn.disabled = false
+  }
 })
