@@ -80,7 +80,7 @@ const HeaderInfo=()=>{
             <img class="Logo Logo-Desktop" src="./Resources/Assets/Graphics/FAS-Logo-Primary-Blue.svg"/>
             <img class="Logo Logo-Mobile" src="./Resources/Assets/Graphics/FAS-Logo-Secondary-Blue.svg"/>
         </a>
-        <h1 class="site-title">Heat Policy Agenda</h1>
+        <h1 class="site-title"><a href="./index.html">Heat Policy Agenda</a></h1>
     `
     return HeaderInfo
 }
@@ -953,11 +953,12 @@ function SetChildrenVis(e){
     })
 }
 
-export const statBlock =(value, description)=>{
+export const statBlock =(value, description, icon)=>{
     const statBlock = document.createElement('div')
     statBlock.classList.add('statBlock')
 
     statBlock.innerHTML = `
+    ${icon ?? ''}
     <p class="statNum">${value}</p>
     <p class="statTxt">${description}</p>
     `

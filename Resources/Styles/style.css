@@ -249,7 +249,13 @@ header{
       display: flex;
       align-items: center;
       color:var(--Accent100);
-      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-size: clamp(2.1rem, 4.2vw, 3.3rem);
+
+      & a.LogoLink{
+        display: flex;
+        align-items: center;
+      }
+
       & img.Logo{
         height: 1em;
 
@@ -268,6 +274,12 @@ header{
         font-weight: bold;
         margin:0px;
         align-self: center;
+
+        & a{
+          color: inherit;
+          font-weight: inherit;
+          text-decoration: none;
+        }
       }
     }
 
@@ -277,9 +289,11 @@ header{
   &>nav.navbar{
     display: flex;
     justify-content: center;
-    background-color: var(--Accent100);
-    padding: 0.5rem 1rem;
-    margin: var(--Spc-Small) auto 0;
+    background-color: transparent;
+    border-top: 1px solid var(--Accent100);
+    border-bottom: 1px solid var(--Accent100);
+    padding: 0.625rem 1rem;
+    margin: var(--Spc-Small) auto var(--Spc-Small);
     width: fit-content;
     max-width: 100%;
 
@@ -295,9 +309,10 @@ header{
         position:relative;
         margin:0;
         padding: 0 0.625rem 0 0.75rem;
-        color:#ffffff;
+        color: var(--Accent100);
         font-weight: 500;
         text-align: center;
+        text-underline-offset: 3px;
 
         &:first-child{
           padding-left: 0;
@@ -318,11 +333,18 @@ header{
           top:0px;
           bottom: 0px;
           display:inline-block;
-          background-color:#ffffff;
+          background-color: var(--Accent100);
+          opacity: 0.3;
+        }
+
+        &:hover{
+          text-decoration: underline;
         }
 
         &.navItemActive{
           font-weight: 700;
+          text-decoration: underline;
+          text-decoration-thickness: 2px;
         }
       }
     }
@@ -2119,6 +2141,9 @@ main.HomeContent > *:first-child{
 main.HomeContent > #HomeHero:first-child{
   margin-top: 0;
 }
+main.HomeContent > *:last-child{
+  margin-bottom: 4rem;
+}
 
 a.btn-outline{
   background-color: transparent;
@@ -2134,6 +2159,8 @@ a.btn-outline{
   &::after{
     content: '→';
     margin-left: 0.4em;
+    display: inline-block;
+    transition: transform 150ms ease;
   }
 }
 
@@ -2146,26 +2173,26 @@ a.btn-outline{
 
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;
+  text-align: left;
   gap: 1rem;
-  padding: 4rem var(--margin-body-sides) 3rem;
+  padding: 5rem var(--margin-body-sides) 4rem;
   box-sizing: border-box;
 
   background-image:
-    linear-gradient(180deg, rgba(13,30,43,0.6), rgba(13,30,43,0.78)),
-    url('../Assets/Images/pexels-sunset-city-skyline-12413177.jpg');
+    linear-gradient(90deg, rgba(13,30,43,0.82), rgba(13,30,43,0.55)),
+    url('../Assets/Images/pexels-chicago-lakefront-38523989.jpg');
   background-size: cover;
-  background-position: center;
+  background-position: center 48%;
   color: #ffffff;
 
   & h1{
-    max-width: 16ch;
+    max-width: 14ch;
     color: #ffffff;
   }
 
   & .HomeHeroSub{
-    max-width: 48ch;
+    max-width: 42ch;
     font-size: var(--FontSize-Lrg);
     color: #ffffff;
   }
@@ -2180,7 +2207,7 @@ a.btn-outline{
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 #HomeStats{
@@ -2198,6 +2225,14 @@ a.btn-outline{
     padding: 2rem 1.5rem;
     background-color: var(--OffWhite);
     border-left: var(--BorderHeavy) solid var(--Accent100);
+
+    & svg{
+      width: 2rem;
+      height: 2rem;
+      color: var(--Accent100);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
   }
 
   & .statNum{
@@ -2234,22 +2269,43 @@ a.btn-outline{
   flex-direction: column;
   align-items: flex-start;
   gap: 0.5rem;
+  min-height: 220px;
   padding: 1.5rem;
+  box-sizing: border-box;
   background-color: var(--Accent100);
+  background-image:
+    linear-gradient(180deg, rgba(13,30,43,0.55), rgba(13,30,43,0.7)),
+    var(--heroImage);
+  background-blend-mode: normal, luminosity;
+  background-position: center;
+  background-size: cover;
   color: #ffffff;
+  transition: transform 150ms ease, box-shadow 150ms ease;
 
   & h3{
     margin: 0;
+    text-shadow: 0 1px 4px rgba(13,30,43,0.7);
   }
 
   & p{
     color: #ffffff;
     max-width: none;
+    text-shadow: 0 1px 4px rgba(13,30,43,0.7);
   }
 
   & .LinkArrow{
     margin-top: auto;
     color: #ffffff;
+    text-shadow: 0 1px 4px rgba(13,30,43,0.7);
+  }
+
+  &:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(13,30,43,0.3);
+  }
+
+  &:hover .LinkArrow::after{
+    transform: translateX(4px);
   }
 }
 
@@ -2260,9 +2316,14 @@ a.btn-outline{
 }
 
 .HomeExploreCard{
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 200px;
+  box-sizing: border-box;
   padding: 1.5rem;
   border: var(--BorderMedium) solid var(--Accent100);
+  transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
 
   & svg{
     width: 2rem;
@@ -2278,6 +2339,21 @@ a.btn-outline{
 
   & p{
     max-width: none;
+  }
+
+  & .LinkArrow{
+    margin-top: auto;
+    padding-top: 0.75rem;
+  }
+
+  &:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(13,30,43,0.12);
+    background-color: color-mix(in srgb, var(--Accent100) 6%, transparent);
+  }
+
+  &:hover .LinkArrow::after{
+    transform: translateX(4px);
   }
 }
 
