@@ -2240,7 +2240,7 @@ a.btn-outline{
   box-sizing: border-box;
   background-color: var(--Accent100);
   background-image:
-    linear-gradient(180deg, rgba(13,30,43,0.25), rgba(13,30,43,0.65)),
+    linear-gradient(180deg, rgba(13,30,43,0.55), rgba(13,30,43,0.7)),
     var(--heroImage);
   background-blend-mode: normal, luminosity;
   background-position: center;
@@ -2250,16 +2250,19 @@ a.btn-outline{
 
   & h3{
     margin: 0;
+    text-shadow: 0 1px 4px rgba(13,30,43,0.7);
   }
 
   & p{
     color: #ffffff;
     max-width: none;
+    text-shadow: 0 1px 4px rgba(13,30,43,0.7);
   }
 
   & .LinkArrow{
     margin-top: auto;
     color: #ffffff;
+    text-shadow: 0 1px 4px rgba(13,30,43,0.7);
   }
 
   &:hover{
