@@ -229,8 +229,6 @@ header{
   z-index:100;
   position:sticky;
   top:0px;
-  padding-bottom: var(--Spc-Small);
-  border-bottom: 1px solid var(--Accent100);
 
   &>.headerMain{
     display: grid;
@@ -292,8 +290,9 @@ header{
     justify-content: center;
     background-color: transparent;
     border-top: 1px solid var(--Accent100);
+    border-bottom: 1px solid var(--Accent100);
     padding: 0.625rem 1rem;
-    margin: var(--Spc-Small) auto 0;
+    margin: var(--Spc-Small) auto var(--Spc-Small);
     width: fit-content;
     max-width: 100%;
 
