@@ -2085,6 +2085,9 @@ main.HomeContent > *:first-child{
 main.HomeContent > #HomeHero:first-child{
   margin-top: 0;
 }
+main.HomeContent > *:last-child{
+  margin-bottom: 4rem;
+}
 
 a.btn-outline{
   background-color: transparent;
