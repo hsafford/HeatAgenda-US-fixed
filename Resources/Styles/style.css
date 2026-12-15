@@ -2234,7 +2234,9 @@ a.btn-outline{
 }
 
 .HomeExploreCard{
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   padding: 1.5rem;
   border: var(--BorderMedium) solid var(--Accent100);
 
@@ -2252,6 +2254,11 @@ a.btn-outline{
 
   & p{
     max-width: none;
+  }
+
+  & .LinkArrow{
+    margin-top: auto;
+    padding-top: 0.75rem;
   }
 }
 
