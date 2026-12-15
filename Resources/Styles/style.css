@@ -2301,14 +2301,10 @@ a.btn-outline{
 
   & h3{
     color: var(--Accent100);
-    line-height: 1.2;
-    min-height: 2.4em;
   }
 
   & p{
     max-width: none;
-    line-height: 1.3;
-    min-height: 2.6em;
   }
 
   & .LinkArrow{
