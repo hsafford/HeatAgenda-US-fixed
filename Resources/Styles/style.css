@@ -2200,8 +2200,16 @@ a.btn-outline{
   flex-direction: column;
   align-items: flex-start;
   gap: 0.5rem;
+  min-height: 220px;
   padding: 1.5rem;
+  box-sizing: border-box;
   background-color: var(--Accent100);
+  background-image:
+    linear-gradient(180deg, rgba(13,30,43,0.25), rgba(13,30,43,0.65)),
+    var(--heroImage);
+  background-blend-mode: normal, luminosity;
+  background-position: center;
+  background-size: cover;
   color: #ffffff;
 
   & h3{
