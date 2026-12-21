@@ -46,30 +46,76 @@ let pillar = ''
   $('#Chips').append(b)
 })
 
+/*
+  Paging: with "All" pillars selected, show PAGE_SIZE resources per page,
+  in the same pillar order. A single pillar shows all of its resources.
+*/
+const PAGE_SIZE = 16
+let page = 1
+
 function update() {
   const q = $('#Q').value.trim().toLowerCase()
-  let shown = 0
+
+  // Every resource that matches the pillar and search, in page order
+  const matches = []
   document.querySelectorAll('.PillarList').forEach(sec => {
-    let n = 0
+    const inPillar = !pillar || sec.dataset.pillar === pillar
     sec.querySelectorAll('li').forEach(li => {
-      const ok = !q || li.dataset.text.includes(q)
-      li.hidden = !ok
-      if (ok) n++
+      const ok = inPillar && (!q || li.dataset.text.includes(q))
+      li.hidden = true
+      if (ok) matches.push(li)
     })
-    sec.hidden = (pillar && sec.dataset.pillar !== pillar) || n === 0
-    if (!sec.hidden) shown += n
   })
-  $('#Empty').hidden = shown > 0
+
+  const paged = !pillar && matches.length > PAGE_SIZE
+  const pages = paged ? Math.ceil(matches.length / PAGE_SIZE) : 1
+  page = Math.min(Math.max(page, 1), pages)
+  const start = paged ? (page - 1) * PAGE_SIZE : 0
+  const visible = paged ? matches.slice(start, start + PAGE_SIZE) : matches
+  visible.forEach(li => { li.hidden = false })
+
+  // Hide pillar headings with nothing showing on this page
+  document.querySelectorAll('.PillarList').forEach(sec => {
+    sec.hidden = !sec.querySelector('li:not([hidden])')
+  })
+
+  $('#Empty').hidden = matches.length > 0
+  renderPager(paged, pages, start, visible.length, matches.length)
 }
+
+function renderPager(paged, pages, start, count, total) {
+  const pager = $('#Pager')
+  pager.hidden = !paged
+  if (!paged) { pager.innerHTML = ''; return }
+  const nums = Array.from({ length: pages }, (_, i) => i + 1).map(n =>
+    `<button class="PagerNum${n === page ? ' is-active' : ''}" data-page="${n}"${n === page ? ' aria-current="page"' : ''}>${n}</button>`).join('')
+  pager.innerHTML = `
+    <span class="PagerCount">Showing ${start + 1}–${start + count} of ${total}</span>
+    <div class="PagerBtns">
+      <button class="PagerStep" data-page="${page - 1}"${page === 1 ? ' disabled' : ''}>← Previous</button>
+      ${nums}
+      <button class="PagerStep" data-page="${page + 1}"${page === pages ? ' disabled' : ''}>Next →</button>
+    </div>`
+}
+
+$('#Pager').addEventListener('click', e => {
+  const b = e.target.closest('button[data-page]')
+  if (!b || b.disabled) return
+  page = Number(b.dataset.page)
+  update()
+  $('#library').scrollIntoView({ behavior: 'smooth' })
+})
 
 $('#Chips').addEventListener('click', e => {
   const b = e.target.closest('button')
   if (!b) return
   pillar = b.dataset.v
+  page = 1
   document.querySelectorAll('#Chips button').forEach(x => x.classList.toggle('is-active', x === b))
   update()
 })
-$('#Q').addEventListener('input', update)
+$('#Q').addEventListener('input', () => { page = 1; update() })
+update()
 
 /* Request form */
 const STATES = ['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','District of Columbia','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Puerto Rico','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming','Multi-state / national']
