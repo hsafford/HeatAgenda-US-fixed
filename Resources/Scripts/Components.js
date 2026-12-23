@@ -130,10 +130,6 @@ export function ProcessFooter(){
     const FASInfo = document.createElement('p')
     FASInfo.textContent = 'Federation of American Scientists © 2026'
     footer.appendChild(FASInfo)
-
-    const Attribution = document.createElement('p')
-    Attribution.textContent = 'Designed & Built by Harrison Jude'
-    footer.appendChild(Attribution)
 }
 
 export function CheckGroup({ name='name', value='value', taxonomy='taxonomy', checked = true, level=1}={}){
