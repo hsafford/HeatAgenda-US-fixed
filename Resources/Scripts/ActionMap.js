@@ -118,12 +118,10 @@ const stateFractions = scoredStates.map(({ State }) => {
     return { State, fraction: total ? score / total : 0, score, total }
 })
 const statsByState = new Map(stateFractions.map(s => [s.State, s]))
-const sortedFractions = stateFractions.map(s => s.fraction).slice().sort((a, b) => a - b)
-function quartileBreak(p){
-    const idx = Math.min(sortedFractions.length - 1, Math.floor(p * sortedFractions.length))
-    return sortedFractions[idx]
-}
-const breaks = [quartileBreak(0.25), quartileBreak(0.5), quartileBreak(0.75)]
+// Fixed, even quarters of the full 0–13 point scale (not quantiles of the
+// states' actual scores), so a state's color reflects its absolute progress
+// against the whole agenda rather than its rank among other states.
+const breaks = [0.25, 0.5, 0.75]
 function tierFor(fraction){
     if(fraction <= breaks[0]) return 0
     if(fraction <= breaks[1]) return 1
