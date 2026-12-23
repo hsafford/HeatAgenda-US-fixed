@@ -500,6 +500,9 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   border: 1px solid rgba(0,0,0,0.25);
   border-radius: 2px;
 }
+/* Anchors the "fewer" end with a concrete color, same as the gradient
+   bar's leftmost stop, since the bar alone left that end ambiguous. */
+.ScorecardMapLegendSwatch[data-tier="0"]{ background-color: #543005; }
 .ScorecardMapLegendSwatch[data-tier="unscored"]{ background-color: #ffffff; }
 
 .ScorecardMapLegendItem{
