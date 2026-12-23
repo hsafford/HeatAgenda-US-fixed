@@ -2535,16 +2535,16 @@
       "sourceUrl": "https://www.nyserda.ny.gov/All-Programs/P-12-Initiative"
     },
     "Heat action plan": {
-      "status": "partial",
-      "label": "Why it's partial",
-      "text": "[The Extreme Heat Action Plan](https://www.nyserda.ny.gov/All-Programs/Extreme-Heat-Action-Plan) reports progress regularly, but it isn't clear that it names budgets and a schedule for updates.",
+      "status": "in-place",
+      "label": "Why it's in place",
+      "text": "The [Extreme Heat Action Plan](https://www.nyserda.ny.gov/All-Programs/Extreme-Heat-Action-Plan) reports progress annually and names the agencies and funding behind its actions.",
       "sourceUrl": "https://www.nyserda.ny.gov/All-Programs/Extreme-Heat-Action-Plan"
     },
     "Named heat leader": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Name a Chief Heat Officer to lead the Extreme Heat Action Plan, with targets to cut heat deaths.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "[DEC and NYSERDA](https://www.nyserda.ny.gov/All-Programs/Extreme-Heat-Action-Plan) lead the Extreme Heat Action Plan, with other agencies named for specific actions, but no one has explicit authority over heat.",
+      "sourceUrl": "https://www.nyserda.ny.gov/All-Programs/Extreme-Heat-Action-Plan"
     },
     "Assessment of heat's toll": {
       "status": "partial",
