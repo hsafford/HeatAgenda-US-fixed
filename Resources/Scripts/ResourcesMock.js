@@ -5,8 +5,8 @@
 //   Within each pillar, FAS items show first, then the order below.
 
 export const PILLARS = [
-  'Safe Workplaces',
   'Safe Homes',
+  'Safe Workplaces',
   'Safe Schools and Childcare',
   'Safe Communities',
 ]
