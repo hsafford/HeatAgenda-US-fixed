@@ -118,10 +118,10 @@ const stateFractions = scoredStates.map(({ State }) => {
     return { State, fraction: total ? score / total : 0, score, total }
 })
 const statsByState = new Map(stateFractions.map(s => [s.State, s]))
-// 5 fixed, even fifths of the full 0–13 point scale (not quantiles of the
+// 8 fixed, even eighths of the full 0–13 point scale (not quantiles of the
 // states' actual scores), so a state's color reflects its absolute progress
 // against the whole agenda rather than its rank among other states.
-const TIER_COUNT = 5
+const TIER_COUNT = 8
 const breaks = Array.from({ length: TIER_COUNT - 1 }, (_, i) => (i + 1) / TIER_COUNT)
 function tierFor(fraction){
     for(let tier = 0; tier < breaks.length; tier++){
