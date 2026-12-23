@@ -569,8 +569,8 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Summer cooling assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no income-based bill program.",
-      "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
+      "text": "[Summer cooling assistance through LIHEAP](https://dhss.delaware.gov/dss/division-of-social-services/utility-assistance/), but no income-based bill program.",
+      "sourceUrl": "https://dhss.delaware.gov/dss/division-of-social-services/utility-assistance/"
     },
     "Right to cooling": {
       "status": "gap",
@@ -593,7 +593,7 @@
     "Worker heat standards": {
       "status": "gap",
       "label": "First step",
-      "text": "Protect state employees from extreme heat by executive order, and act on the [Climate Action Plan](https://dnrec.delaware.gov/climate-plan/protecting-communities/extreme-heat)'s call to update outdoor worker rules.",
+      "text": "Protect state employees from extreme heat by executive order, act on the [Climate Action Plan](https://dnrec.delaware.gov/climate-plan/protecting-communities/extreme-heat)'s call to update outdoor worker rules, make extreme heat preparedness an eligible activity for [insurance program discounts](https://regulations.delaware.gov/register/february2020/final/23%20DE%20Reg%20676%2002-01-20.htm).",
       "sourceUrl": "https://dnrec.delaware.gov/climate-plan/protecting-communities/extreme-heat"
     },
     "Income protection": {
@@ -605,7 +605,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare must stay below [a maximum temperature](https://regulations.justia.com/states/delaware/title-14/900/933/part-v/section-933-v-48-0) or close, and student athletes have [heat rules](https://koreystringer.institute.uconn.edu/hsssp-delaware). There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare must stay below [a maximum temperature](https://regulations.justia.com/states/delaware/title-14/900/933/part-v/section-933-v-48-0) or close, student athletes have [heat rules](https://koreystringer.institute.uconn.edu/hsssp-delaware), and classrooms are expected to stay within [an allowable range](https://publichealthalerts.delaware.gov/wp-content/blogs.dir/203/files/sites/203/2026/09/Indoor-Air-Quality-Guidance-2026.pdf). There's no classroom maximum temperature standard and no rules for recess or PE.",
       "sourceUrl": "https://regulations.justia.com/states/delaware/title-14/900/933/part-v/section-933-v-48-0"
     },
     "Cooling investment in schools and childcare": {
@@ -1067,8 +1067,8 @@
     "Large-load cost and grid protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "A settlement with [Indiana Michigan Power](https://indianacapitalchronicle.com/2024/11/26/ratepayer-advocates-hail-landmark-settlement-with-data-centers-utility-company/) binds data centers to cover their costs and fund low-income weatherization, but there's no statewide rule or curtailment requirement.",
-      "sourceUrl": "https://indianacapitalchronicle.com/2024/11/26/ratepayer-advocates-hail-landmark-settlement-with-data-centers-utility-company/"
+      "text": "[HEA 1007](https://legiscan.com/IN/text/HB1007/id/3218004) mandates a large load customer reimburse at least 80% of the project costs and commits to protections for the energy utility's existing and future customers from project costs, but there's no statewide rule or curtailment requirement.",
+      "sourceUrl": "https://legiscan.com/IN/text/HB1007/id/3218004"
     },
     "Worker heat standards": {
       "status": "gap",
@@ -1289,8 +1289,8 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Summer cooling assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no payment plans required before shutoff and no income-based bill program.",
-      "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
+      "text": "[Summer cooling assistance through LIHEAP](https://www.chfs.ky.gov/agencies/dcbs/dfs/pdb/Pages/liheap.aspx), but no payment plans required before shutoff and no income-based bill program.",
+      "sourceUrl": "https://www.chfs.ky.gov/agencies/dcbs/dfs/pdb/Pages/liheap.aspx"
     },
     "Right to cooling": {
       "status": "gap",
@@ -1307,14 +1307,14 @@
     "Large-load cost and grid protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The [PSC](https://www.wkms.org/2025-10-31/kentucky-regulators-approve-power-co-ops-rates-terms-for-future-data-centers) has approved large-load rates and terms at major utilities and cooperatives, but there's no statewide rule or curtailment requirement.",
-      "sourceUrl": "https://www.wkms.org/2025-10-31/kentucky-regulators-approve-power-co-ops-rates-terms-for-future-data-centers"
+      "text": "The [PSC](https://psc.ky.gov/pscscf/2025%20Cases/2025-00140//20251030_PSC_ORDER.pdf) has approved large-load rates and terms at major utilities and cooperatives, but there's no statewide rule or curtailment requirement.",
+      "sourceUrl": "https://psc.ky.gov/pscscf/2025%20Cases/2025-00140//20251030_PSC_ORDER.pdf"
     },
     "Worker heat standards": {
       "status": "gap",
       "label": "First step",
-      "text": "Start Kentucky OSH heat rulemaking for public employees, building on the state's [heat stress outreach program](https://kysafe.ky.gov/services/Pages/heat-stress-outreach.aspx), and require heat safety on state contracts.",
-      "sourceUrl": "https://kysafe.ky.gov/services/Pages/heat-stress-outreach.aspx"
+      "text": "Start Kentucky OSH heat rulemaking for public employees, require heat safety on state contracts, and repeal [HB 398](https://apps.legislature.ky.gov/record/25rs/hb398.html).",
+      "sourceUrl": "https://apps.legislature.ky.gov/record/25rs/hb398.html"
     },
     "Income protection": {
       "status": "gap",
@@ -1363,14 +1363,14 @@
     "Shutoff protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "PSC rules bar shutoffs only on days with an [Excessive Heat Warning](https://www.networkforphl.org/wp-content/uploads/2026/07/State-Laws-to-Prevent-Utility-Shutoffs-During-Extreme-Heat.pdf) in the parish, above the 90°F bar, and there's no cooling season.",
-      "sourceUrl": "https://www.networkforphl.org/wp-content/uploads/2026/07/State-Laws-to-Prevent-Utility-Shutoffs-During-Extreme-Heat.pdf"
+      "text": "PSC rules bar shutoffs only on days with an [Excessive Heat Warning](https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=46j1cnIKxpM%3D) in the parish, above the 90°F bar, and there's no cooling season.",
+      "sourceUrl": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=46j1cnIKxpM%3D"
     },
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Summer cooling assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no payment plans required before shutoff and no income-based bill program.",
-      "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
+      "text": "[Summer cooling assistance through LIHEAP](https://www.lhc.la.gov/energy-assistance), but no payment plans required before shutoff and no income-based bill program.",
+      "sourceUrl": "https://www.lhc.la.gov/energy-assistance"
     },
     "Right to cooling": {
       "status": "gap",
@@ -1429,7 +1429,7 @@
     "Assessment of heat's toll": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[LDH](https://ldh.la.gov/page/heat) publishes heat illness data during the season, but the state doesn't track heat's economic costs.",
+      "text": "[LDH](https://ldh.la.gov/page/heat) publishes heat illness data during the season, but the state doesn't track heat's economic costs outside of [hazard mitigation plan updates](https://gohsep.la.gov/media/3x4jz0m1/state-of-louisiana-2024-hm-plan_final.pdf).",
       "sourceUrl": "https://ldh.la.gov/page/heat"
     },
     "Resilient infrastructure funding": {
@@ -1603,8 +1603,8 @@
     "Shutoff protections": {
       "status": "gap",
       "label": "First step",
-      "text": "Direct the DPU to bar shutoffs on days that reach 90°F, with a summer season; bills to do this ([H 3972, S 2612](https://malegislature.gov/Bills/194/H3972)) are pending.",
-      "sourceUrl": "https://malegislature.gov/Bills/194/H3972"
+      "text": "Direct the DPU to bar shutoffs on days that reach 90°F, with a summer season; bill to do this is [S3166](https://legiscan.com/MA/text/S3166/id/3452498).",
+      "sourceUrl": "https://legiscan.com/MA/text/S3166/id/3452498"
     },
     "Cooling affordability": {
       "status": "partial",
@@ -1627,8 +1627,8 @@
     "Large-load cost and grid protections": {
       "status": "gap",
       "label": "First step",
-      "text": "Direct the Attorney General's ratepayer advocacy office to seek large-load cost allocation and curtailment rules at the DPU before data center demand arrives.",
-      "sourceUrl": null
+      "text": "Finalize large-load cost allocation and curtailment rules per [EO 658](https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment).",
+      "sourceUrl": "https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
     },
     "Worker heat standards": {
       "status": "gap",
@@ -1651,7 +1651,7 @@
     "Cooling investment in schools and childcare": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The School Building Authority's [Accelerated Repair Program](https://www.massschoolbuildings.org/programs/Accelerated_Repair) funds HVAC upgrades, and family childcare providers can get [capital grants](https://www.mass.gov/info-details/early-education-and-out-of-school-time-capital-grants). Nothing covers school buses.",
+      "text": "The School Building Authority's [Accelerated Repair Program](https://www.massschoolbuildings.org/programs/Accelerated_Repair) funds HVAC upgrades, and family childcare providers can get [capital grants](https://www.mass.gov/info-details/early-education-and-out-of-school-time-capital-grants). Nothing covers AC school buses.",
       "sourceUrl": "https://www.massschoolbuildings.org/programs/Accelerated_Repair"
     },
     "Heat action plan": {
@@ -1669,7 +1669,7 @@
     "Assessment of heat's toll": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[DPH](https://www.mass.gov/info-details/ma-epht-heat-related-illness) publishes heat-related illness data, including monthly summer reports, but the state doesn't track heat's economic costs.",
+      "text": "[DPH](https://www.mass.gov/info-details/ma-epht-heat-related-illness) publishes heat-related illness data, including monthly summer reports, but the state doesn't track heat's economic costs outside of [hazard mitigation plan updates](https://www.mass.gov/info-details/2023-resilientmass-plan).",
       "sourceUrl": "https://www.mass.gov/info-details/ma-epht-heat-related-illness"
     },
     "Resilient infrastructure funding": {
@@ -1843,14 +1843,14 @@
     "Shutoff protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "PSC rules bar shutoffs only on days with an [Excessive Heat Warning](https://www.networkforphl.org/wp-content/uploads/2026/07/State-Laws-to-Prevent-Utility-Shutoffs-During-Extreme-Heat.pdf), above the 90°F bar, and there's no cooling season.",
-      "sourceUrl": "https://www.networkforphl.org/wp-content/uploads/2026/07/State-Laws-to-Prevent-Utility-Shutoffs-During-Extreme-Heat.pdf"
+      "text": "PSC rules bar shutoffs only on days with an [Excessive Heat Warning](https://www.psc.ms.gov/sites/default/files/Documents/Service%20Rules.pdf#page=14), above the 90°F bar, and there's no cooling season.",
+      "sourceUrl": "https://www.psc.ms.gov/sites/default/files/Documents/Service%20Rules.pdf#page=14"
     },
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Summer cooling assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no payment plans required before shutoff and no income-based bill program.",
-      "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
+      "text": "[Summer cooling assistance through LIHEAP](https://www.mdhs.ms.gov/community/liheap/), but no payment plans required before shutoff and no income-based bill program.",
+      "sourceUrl": "https://www.mdhs.ms.gov/community/liheap/"
     },
     "Right to cooling": {
       "status": "gap",
@@ -1885,19 +1885,19 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "State law requires [air conditioning](https://codes.findlaw.com/ms/title-37-education/ms-code-sect-37-17-6/) in schools, and student athletes have [heat rules](https://koreystringer.institute.uconn.edu/hsssp-mississippi). There's no indoor maximum and no rules for recess, PE or childcare.",
+      "text": "State law requires [air conditioning](https://codes.findlaw.com/ms/title-37-education/ms-code-sect-37-17-6/) in schools, student athletes have [heat rules](https://koreystringer.institute.uconn.edu/hsssp-mississippi), and there's a maximum rule for [childcare](https://regulations.justia.com/states/mississippi/title-15/part-11/subpart-55/chapter-2/subchapter-11/rule-15-11-55-2-11-8/). There's no indoor maximum for classrooms and no rules for recess or PE.",
       "sourceUrl": "https://codes.findlaw.com/ms/title-37-education/ms-code-sect-37-17-6/"
     },
     "Cooling investment in schools and childcare": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Fund the school air conditioning the state already requires, starting with a survey of which schools can't meet it.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "[The Education Enhancement Fund](https://law.justia.com/codes/mississippi/title-37/chapter-61/section-37-61-33/) provides funding to upgrade HVAC in schools. No fund exists for childcare.",
+      "sourceUrl": "https://law.justia.com/codes/mississippi/title-37/chapter-61/section-37-61-33/"
     },
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Heat appears in the state's [Climate Resiliency Support Annex](https://www.msema.org/sites/default/files/about/Climate-Resiliency-Support-Annex-2024-CEMP.pdf), but there's no standalone heat action plan.",
+      "text": "Responsibility for each agency on extreme heat is laid out via the state's comprehensive emergency management plan's ['Climate Resiliency Annex'](https://www.msema.org/sites/default/files/about/Climate-Resiliency-Support-Annex-2024-CEMP.pdf), but there's no standalone heat action plan.",
       "sourceUrl": "https://www.msema.org/sites/default/files/about/Climate-Resiliency-Support-Annex-2024-CEMP.pdf"
     },
     "Named heat leader": {
@@ -1923,8 +1923,8 @@
     "Shutoff protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "State law bars shutoffs June 1–Sept. 30 when the forecast reaches [95°F or a 105°F heat index](https://psc.mo.gov/General/Hot_Weather_Rule), above the 90°F bar.",
-      "sourceUrl": "https://psc.mo.gov/General/Hot_Weather_Rule"
+      "text": "State law bars shutoffs June 1–Sept. 30 when the forecast reaches [95°F or a 105°F heat index](https://psc.mo.gov/CMSInternetData/ConsumerInformation/Hot%20Weather%20Law.pdf), above the 90°F bar.",
+      "sourceUrl": "https://psc.mo.gov/CMSInternetData/ConsumerInformation/Hot%20Weather%20Law.pdf"
     },
     "Cooling affordability": {
       "status": "partial",
@@ -1977,8 +1977,8 @@
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Heat appears in the state's [hazard mitigation plan](https://sema.dps.mo.gov/docs/programs/LRMF/mitigation/MO_Hazard_Mitigation_Plan_2023-2028.pdf), but there's no standalone heat action plan.",
-      "sourceUrl": "https://sema.dps.mo.gov/docs/programs/LRMF/mitigation/MO_Hazard_Mitigation_Plan_2023-2028.pdf"
+      "text": "Missouri has an [extreme weather toolkit](https://health.mo.gov/sites/health/files/media/pdf/archive/MOextremeWeatherToolkit.pdf) that includes extreme heat response, but there's no standalone heat action plan.",
+      "sourceUrl": "https://health.mo.gov/sites/health/files/media/pdf/archive/MOextremeWeatherToolkit.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -2043,16 +2043,16 @@
       "sourceUrl": null
     },
     "Heat safety standards for children": {
-      "status": "partial",
-      "label": "Why it's partial",
-      "text": "Student athletes have [heat safety rules](https://koreystringer.institute.uconn.edu/hsssp-montana/), but there's no indoor maximum for classrooms or childcare and no rules for recess or PE.",
-      "sourceUrl": "https://koreystringer.institute.uconn.edu/hsssp-montana/"
+      "status": "gap",
+      "label": "First step",
+      "text": "Issue heat safety rules for athletics, recess, and PE and identify a maximum indoor temperature threshold for classrooms and childcare.",
+      "sourceUrl": null
     },
     "Cooling investment in schools and childcare": {
       "status": "gap",
       "label": "First step",
-      "text": "Survey cooling and ventilation in schools and childcare, and aim the next capital budget at the highest-need buildings.",
-      "sourceUrl": null
+      "text": "Survey cooling capacity in schools and childcare when implementing [37.111.826](https://dphhs.mt.gov/schoolhealth/schoolrules/guidance), and aim the next capital budget at the highest-need buildings.",
+      "sourceUrl": "https://dphhs.mt.gov/schoolhealth/schoolrules/guidance"
     },
     "Heat action plan": {
       "status": "partial",
@@ -2347,8 +2347,8 @@
     "Large-load cost and grid protections": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "The [Data Center Fair Share Act](https://njleg.state.nj.us/bill-search/2026/S731/bill-text?f=S1000&n=731_I1) (S 731, 2026) gives large data centers their own rate class with cost allocation rules, and requires them to reduce demand before grid strain reaches households.",
-      "sourceUrl": "https://njleg.state.nj.us/bill-search/2026/S731/bill-text?f=S1000&n=731_I1"
+      "text": "The [Data Center Fair Share Act](https://legiscan.com/NJ/bill/A796/2026) (S 731, 2026) gives large data centers their own rate class with cost allocation rules, and requires them to reduce demand before grid strain reaches households.",
+      "sourceUrl": "https://legiscan.com/NJ/bill/A796/2026"
     },
     "Worker heat standards": {
       "status": "gap",
@@ -2377,13 +2377,13 @@
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The [Extreme Heat Resilience Action Plan](https://dep.nj.gov/climatechange/resilience/nj-extreme-heat-resilience-action-plan/) (2024, updated 2025) is a statewide heat plan, but it isn't clear that it names budgets and a schedule.",
+      "text": "The [Extreme Heat Resilience Action Plan](https://dep.nj.gov/climatechange/resilience/nj-extreme-heat-resilience-action-plan/) (2024, updated 2025) is a statewide heat plan, but it isn't clear that it names budgets and a schedule. There is a budget for emergency response via [Code Red legislation](https://legiscan.com/NJ/bill/S2346/2024).",
       "sourceUrl": "https://dep.nj.gov/climatechange/resilience/nj-extreme-heat-resilience-action-plan/"
     },
     "Named heat leader": {
-      "status": "partial",
-      "label": "Why it's partial",
-      "text": "[DEP](https://dep.nj.gov/ocr/) and the [Interagency Council on Climate Resilience](https://dep.nj.gov/climatechange/resilience/resilience-council/) lead the heat plan, but no one has explicit authority over heat.",
+      "status": "in-place",
+      "label": "Why it's in place",
+      "text": "[DEP](https://dep.nj.gov/ocr/) and the [Interagency Council on Climate Resilience](https://dep.nj.gov/climatechange/resilience/resilience-council/) lead the heat plan.",
       "sourceUrl": "https://dep.nj.gov/climatechange/resilience/resilience-council/"
     },
     "Assessment of heat's toll": {
@@ -2563,8 +2563,8 @@
     "Shutoff protections": {
       "status": "gap",
       "label": "First step",
-      "text": "Direct the Utilities Commission to bar shutoffs on days that reach 90°F, with a summer season.",
-      "sourceUrl": null
+      "text": "Direct the Utilities Commission to bar shutoffs on days that reach 90°F, with a summer season, as [S 1027](https://www.ncleg.gov/BillLookup/2025/S1027) proposes.",
+      "sourceUrl": "https://www.ncleg.gov/BillLookup/2025/S1027"
     },
     "Cooling affordability": {
       "status": "partial",
@@ -2585,10 +2585,10 @@
       "sourceUrl": "https://liheapch.ncat.org/docs/2027/state-plans/NC_Plan_2027.pdf"
     },
     "Large-load cost and grid protections": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Direct the Public Staff to seek large-load cost allocation and curtailment rules at the Utilities Commission.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Data centers must pay for their upfront costs and agree to [minimum billing demand](https://www.selc.org/wp-content/uploads/2026/11/2026-Duke-Energy-Carolinas-Rate-Adjustment-Order.pdf), but there are no energy curtailment rules.",
+      "sourceUrl": "https://www.selc.org/wp-content/uploads/2026/11/2026-Duke-Energy-Carolinas-Rate-Adjustment-Order.pdf"
     },
     "Worker heat standards": {
       "status": "gap",
@@ -2609,15 +2609,15 @@
       "sourceUrl": "https://regulations.justia.com/states/north-carolina/title-10a/chapter-70/subchapter-i/section-0900/section-70i-0916"
     },
     "Cooling investment in schools and childcare": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Survey school and childcare cooling, and aim school capital funds at the highest-need schools.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "[5 capital funding programs](https://www.dpi.nc.gov/districts-schools/district-operations/school-planning/capital-funding#CapitalFundingReports-1615) in the state can cover school HVAC upgrades, but no funding exists for childcare infrastructure.",
+      "sourceUrl": "https://www.dpi.nc.gov/districts-schools/district-operations/school-planning/capital-funding#CapitalFundingReports-1615"
     },
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[A state heat resilience toolkit](https://www.ncdps.gov/news/press-releases/2024/04/22/new-state-heat-resilience-toolkit-offers-solutions-reduce-heat-related-health-problems) and a health-based [heat alert system](https://www.dph.ncdhhs.gov/programs/epidemiology/occupational-and-environmental-epidemiology/climate-and-your-health/extreme-heat/nc-heat-health-alert-system) support local planning, but there's no statewide heat action plan.",
+      "text": "[A state heat resilience toolkit](https://www.ncdps.gov/news/press-releases/2024/04/22/new-state-heat-resilience-toolkit-offers-solutions-reduce-heat-related-health-problems) and a health-based [heat alert system](https://www.dph.ncdhhs.gov/programs/epidemiology/occupational-and-environmental-epidemiology/climate-and-your-health/extreme-heat/nc-heat-health-alert-system) support local planning and there is an [emergency operations plan](https://www.ncdps.gov/nceop-final-entire-plan/open) that includes heat, but there's no statewide heat action plan.",
       "sourceUrl": "https://www.ncdps.gov/news/press-releases/2024/04/22/new-state-heat-resilience-toolkit-offers-solutions-reduce-heat-related-health-problems"
     },
     "Named heat leader": {
@@ -2629,7 +2629,7 @@
     "Assessment of heat's toll": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "DPH publishes [heat health data](https://www.dph.ncdhhs.gov/programs-services/epidemiology/occupational-and-environmental-epidemiology/climate-and-your-health/extreme-heat/nc-heat-health-data-and-reports) and reports, but the state doesn't track heat's economic costs.",
+      "text": "DPH publishes [heat health data](https://www.dph.ncdhhs.gov/programs-services/epidemiology/occupational-and-environmental-epidemiology/climate-and-your-health/extreme-heat/nc-heat-health-data-and-reports) and reports, but the state doesn't track heat's economic costs, besides a [2020 climate risk assessment](https://files.nc.gov/ncdeq/climate-change/resilience-plan/2020-Climate-Risk-Assessment-and-Resilience-Plan.pdf).",
       "sourceUrl": "https://www.dph.ncdhhs.gov/programs-services/epidemiology/occupational-and-environmental-epidemiology/climate-and-your-health/extreme-heat/nc-heat-health-data-and-reports"
     },
     "Resilient infrastructure funding": {
@@ -2649,8 +2649,8 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[A percentage-of-income payment plan](https://affordability-toolkit.rmi.org/policies/percentage-of-income-payment-plans) and summer cooling assistance through [LIHEAP](https://www.hhs.nd.gov/news/cooling-assistance-available-qualifying-households-summer-heats), but no payment plans required before shutoff.",
-      "sourceUrl": "https://affordability-toolkit.rmi.org/policies/percentage-of-income-payment-plans"
+      "text": "Summer cooling assistance through [LIHEAP](https://www.hhs.nd.gov/news/cooling-assistance-available-qualifying-households-summer-heats), but no payment plans required before shutoff or affordability threshold.",
+      "sourceUrl": "https://www.hhs.nd.gov/news/cooling-assistance-available-qualifying-households-summer-heats"
     },
     "Right to cooling": {
       "status": "gap",
@@ -2683,15 +2683,15 @@
       "sourceUrl": null
     },
     "Heat safety standards for children": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Have childcare licensing check temperatures during visits, and set heat rules for classrooms, athletics, recess and PE.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Preschools have [a set maximum temperature](https://www.law.cornell.edu/regulations/north-dakota/N-D-A-C-75-03-11-18), but there are no rules for athletics, recess, and PE or temperature thresholds for childcare and school classrooms.",
+      "sourceUrl": "https://www.law.cornell.edu/regulations/north-dakota/N-D-A-C-75-03-11-18"
     },
     "Cooling investment in schools and childcare": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The state's [credit enhancement](https://www.nd.gov/dpi/data/sfn-forms) for school bonds lowers the cost of construction, but no funding is dedicated to cooling.",
+      "text": "The state's [credit enhancement](https://www.nd.gov/dpi/data/sfn-forms) for school bonds lowers the cost of construction, and the [State Energy Program](https://www.commerce.nd.gov/community-services/energy-efficiency-program/state-energy-program) offers funding for school HVAC. There is no clear source of funding for childcare.",
       "sourceUrl": "https://www.nd.gov/dpi/data/sfn-forms"
     },
     "Heat action plan": {
@@ -2713,10 +2713,10 @@
       "sourceUrl": null
     },
     "Resilient infrastructure funding": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Make heat an eligible use of existing resilience and infrastructure funds.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "The [Energy Conservation Grant](https://www.commerce.nd.gov/community-services/energy-efficiency-program/energy-conservation-grant) and [State Energy Program](https://www.commerce.nd.gov/community-services/energy-efficiency-program/state-energy-program) can cover HVAC costs for public buildings.",
+      "sourceUrl": "https://www.commerce.nd.gov/community-services/energy-efficiency-program/energy-conservation-grant"
     }
   },
   "Ohio": {
@@ -3009,10 +3009,10 @@
       "sourceUrl": "https://regulations.justia.com/states/pennsylvania/title-55/part-v/subpart-d/article-i/chapter-3270/physical-site/section-3270-70"
     },
     "Cooling investment in schools and childcare": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Survey school cooling, and aim the next capital budget at schools that closed for heat, like those in [Philadelphia and Pittsburgh](https://6abc.com/post/52-philadelphia-schools-dismiss-early-tuesday-sept-1-due-heat/19770606/).",
-      "sourceUrl": "https://6abc.com/post/52-philadelphia-schools-dismiss-early-tuesday-sept-1-due-heat/19770606/"
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "The [Public School Facility Improvement Grant program](https://dced.pa.gov/programs/public-school-facility-improvement-grant-program/) offers grants to public schools to upgrade HVAC systems. No clear funding source for childcare.",
+      "sourceUrl": "https://dced.pa.gov/programs/public-school-facility-improvement-grant-program/"
     },
     "Heat action plan": {
       "status": "partial",
@@ -3621,14 +3621,14 @@
     "Heat-ready homes": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The [energy code](https://www.dhcd.virginia.gov/wx) strengthens insulation and reflective roofing, but nothing requires cooling.",
-      "sourceUrl": "https://www.dhcd.virginia.gov/wx"
+      "text": "The [energy code](https://www.dhcd.virginia.gov/codes) strengthens insulation and reflective roofing, but nothing requires cooling.",
+      "sourceUrl": "https://www.dhcd.virginia.gov/codes"
     },
     "Large-load cost and grid protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The SCC created [a large-load rate class](https://www.governor.virginia.gov/newsroom/news-releases/2026/august-releases/name-1122241-en.html) at Dominion and assigned new data center transmission costs to those customers. There's no curtailment requirement.",
-      "sourceUrl": "https://www.governor.virginia.gov/newsroom/news-releases/2026/august-releases/name-1122241-en.html"
+      "text": "The SCC created [a large-load rate class](https://www.scc.virginia.gov/about-the-scc/newsreleases/release/2025/scc-rules-in-dev-biennial-review-case.html) at Dominion and assigned new data center transmission costs to those customers. There's no curtailment requirement.",
+      "sourceUrl": "https://www.scc.virginia.gov/about-the-scc/newsreleases/release/2025/scc-rules-in-dev-biennial-review-case.html"
     },
     "Worker heat standards": {
       "status": "gap",
@@ -3651,7 +3651,7 @@
     "Cooling investment in schools and childcare": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The state's [credit enhancement for school bonds](https://law.lis.virginia.gov/vacode/title15.2/chapter26/section15.2-2659/) lowers the cost of construction, but no funding is dedicated to cooling.",
+      "text": "The state's [credit enhancement for school bonds](https://law.lis.virginia.gov/vacode/title15.2/chapter26/section15.2-2659/) lowers the cost of construction, and the [School Construction Assistance Program](https://www.doe.virginia.gov/programs-services/school-operations-support-services/facility-construction-maintenance/school-construction-assistance-program) provides funding for HVAC. No clear funding source for childcare.",
       "sourceUrl": "https://law.lis.virginia.gov/vacode/title15.2/chapter26/section15.2-2659/"
     },
     "Heat action plan": {
@@ -3661,15 +3661,15 @@
       "sourceUrl": "https://www.vdem.virginia.gov/wp-content/uploads/2023/03/cova-hazard-mitigation-plan.pdf"
     },
     "Named heat leader": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Name a statewide heat lead in the same executive order.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Virginia has a Chief Resilience Officer and an [Office of Resilience](https://www.naturalresources.virginia.gov/virginia-office-of-resilience/), and the state is considering heat-related action.",
+      "sourceUrl": "https://www.naturalresources.virginia.gov/virginia-office-of-resilience/"
     },
     "Assessment of heat's toll": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[VDH](https://www.vdh.virginia.gov/surveillance-and-investigation/syndromic-surveillance/hri-surveillance/) tracks heat illness visits in season, but the state doesn't track heat's economic costs.",
+      "text": "[VDH](https://www.vdh.virginia.gov/surveillance-and-investigation/syndromic-surveillance/hri-surveillance/) tracks heat illness visits in season, but the state doesn't track heat's economic costs outside of [hazard mitigation plan updates](https://www.vdem.virginia.gov/wp-content/uploads/2023/03/cova-hazard-mitigation-plan.pdf).",
       "sourceUrl": "https://www.vdh.virginia.gov/surveillance-and-investigation/syndromic-surveillance/hri-surveillance/"
     },
     "Resilient infrastructure funding": {
@@ -3725,7 +3725,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare rules require [cooling](https://www.law.cornell.edu/regulations/washington/WAC-110-305-4275) once rooms pass a set temperature, and student athletes have [heat rules](https://koreystringer.institute.uconn.edu/hsssp-washington). There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare rules require [cooling](https://www.law.cornell.edu/regulations/washington/WAC-110-305-4275) once rooms pass a set temperature, and student athletes have [heat rules](https://koreystringer.institute.uconn.edu/hsssp-washington). There's no classroom standard, though [one is in the works](https://sboh.wa.gov/rulemaking/agency-rules-and-activity/2024-2025-school-rule-review-project), and no rules for recess or PE.",
       "sourceUrl": "https://www.law.cornell.edu/regulations/washington/WAC-110-305-4275"
     },
     "Cooling investment in schools and childcare": {
@@ -3737,7 +3737,7 @@
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Heat appears in [the Climate Resilience Strategy](https://ecology.wa.gov/about-us/who-we-are/news/2024/sept-30-climate-resilience-strategy) and [hazard mitigation plan](https://mil.wa.gov/enhanced-hazard-mitigation-plan), but there's no heat action plan.",
+      "text": "Heat appears in [the Climate Resilience Strategy](https://ecology.wa.gov/about-us/who-we-are/news/2024/sept-30-climate-resilience-strategy), the [hazard mitigation plan](https://mil.wa.gov/enhanced-hazard-mitigation-plan), and the [Climate Resilience Plan for Agriculture](https://agr.wa.gov/climateresiliencewaag), but there's no heat action plan. [HB1181](https://lawfilesext.leg.wa.gov/biennium/2023-24/Pdf/Bill%20Reports/House/1181-S2.E%20HBR%20PL%2023.pdf) requires the largest cities and counties to plan for extreme heat in comprehensive plans.",
       "sourceUrl": "https://ecology.wa.gov/about-us/who-we-are/news/2024/sept-30-climate-resilience-strategy"
     },
     "Named heat leader": {
@@ -3749,8 +3749,8 @@
     "Assessment of heat's toll": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[DOH](https://doh.wa.gov/community-and-environment/climate-and-health) tracks heat illness and deaths statewide, but the state doesn't track heat's economic costs.",
-      "sourceUrl": "https://doh.wa.gov/community-and-environment/climate-and-health"
+      "text": "[DOH](https://fortress.wa.gov/doh/wtn/WTNPortal/#!q0=758) tracks heat illness and deaths statewide, but the state doesn't track heat's economic costs outside of [hazard mitigation plan updates](https://mil.wa.gov/asset/6901219d7efe6/2023_WA_SEHMP_20251028.pdf).",
+      "sourceUrl": "https://fortress.wa.gov/doh/wtn/WTNPortal/#!q0=758"
     },
     "Resilient infrastructure funding": {
       "status": "partial",
@@ -3767,10 +3767,10 @@
       "sourceUrl": null
     },
     "Cooling affordability": {
-      "status": "partial",
-      "label": "Why it's partial",
-      "text": "[Summer cooling assistance through LIHEAP](https://liheapch.acf.gov/tables/cooling.htm), but no payment plans required before shutoff and no income-based bill program.",
-      "sourceUrl": "https://liheapch.acf.gov/tables/cooling.htm"
+      "status": "gap",
+      "label": "First step",
+      "text": "Allow summer cooling assistance through LIHEAP and require payment plans before shutoff.",
+      "sourceUrl": null
     },
     "Right to cooling": {
       "status": "gap",
