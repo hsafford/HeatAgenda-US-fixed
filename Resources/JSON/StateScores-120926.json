@@ -45,7 +45,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare has [an indoor heat standard](https://regulations.justia.com/states/alabama/title-660/chapter-660-5-26/section-660-5-26-01), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare has [an indoor heat standard](https://regulations.justia.com/states/alabama/title-660/chapter-660-5-26/section-660-5-26-01), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-alabama). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://regulations.justia.com/states/alabama/title-660/chapter-660-5-26/section-660-5-26-01"
     },
     "Cooling investment in schools and childcare": {
@@ -365,7 +365,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[SB 1248](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1248) sets heat safety standards for recess and PE, and childcare has an indoor heat standard. There's no indoor maximum for classrooms.",
+      "text": "[SB 1248](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1248) sets heat safety standards for recess and PE, and childcare has [an indoor heat standard](https://www.law.cornell.edu/regulations/california/22-CCR-101239). There's no indoor maximum for classrooms.",
       "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB1248"
     },
     "Cooling investment in schools and childcare": {
@@ -605,7 +605,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare must stay [below a maximum temperature or close](https://regulations.justia.com/states/delaware/title-14/900/933/part-v/section-933-v-48-0), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare must stay [below a maximum temperature or close](https://regulations.justia.com/states/delaware/title-14/900/933/part-v/section-933-v-48-0), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-delaware). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://regulations.justia.com/states/delaware/title-14/900/933/part-v/section-933-v-48-0"
     },
     "Cooling investment in schools and childcare": {
@@ -685,7 +685,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare has [an indoor heat standard](https://licensingregulations.acf.hhs.gov/sites/default/files/licensing_regulation/flcenterdec2019508.pdf), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare has [an indoor heat standard](https://licensingregulations.acf.hhs.gov/sites/default/files/licensing_regulation/flcenterdec2019508.pdf), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/florida-school-sport-safety/). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://licensingregulations.acf.hhs.gov/sites/default/files/licensing_regulation/flcenterdec2019508.pdf"
     },
     "Cooling investment in schools and childcare": {
@@ -715,8 +715,8 @@
     "Resilient infrastructure funding": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The Resilient Florida Program funds resilience projects, but heat isn't a named eligible use.",
-      "sourceUrl": null
+      "text": "[The Resilient Florida Program](https://floridadep.gov/rcp/resilient-florida-program) funds resilience projects, but heat isn't a named eligible use.",
+      "sourceUrl": "https://floridadep.gov/rcp/resilient-florida-program"
     }
   },
   "Georgia": {
@@ -845,7 +845,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[A state law addresses cooling public school classrooms](https://www.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-1510.htm), and student athletes have heat rules. There's no indoor maximum and no rules for childcare, recess or PE.",
+      "text": "[A state law addresses cooling public school classrooms](https://www.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-1510.htm), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-hawaii). There's no indoor maximum and no rules for childcare, recess or PE.",
       "sourceUrl": "https://www.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-1510.htm"
     },
     "Cooling investment in schools and childcare": {
@@ -1245,7 +1245,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare has [an indoor heat standard](https://www.law.cornell.edu/regulations/kansas/K-A-R-28-4-423), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare has [an indoor heat standard](https://www.law.cornell.edu/regulations/kansas/K-A-R-28-4-423), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-kansas). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://www.law.cornell.edu/regulations/kansas/K-A-R-28-4-423"
     },
     "Cooling investment in schools and childcare": {
@@ -1325,7 +1325,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Childcare rules require cooling once rooms pass a set temperature](https://www.law.cornell.edu/regulations/kentucky/922-KAR-1-300), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "[Childcare rules require cooling once rooms pass a set temperature](https://www.law.cornell.edu/regulations/kentucky/922-KAR-1-300), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-kentucky). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://www.law.cornell.edu/regulations/kentucky/922-KAR-1-300"
     },
     "Cooling investment in schools and childcare": {
@@ -1609,7 +1609,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Arrearage management programs and [tiered income-based discount rates](https://www.mass.gov/doc/phase-i-order-on-tiered-discount-rates/download), but summer cooling help (AC units through MassHealth) reaches only eligible MassHealth members, and LIHEAP has no cooling component.",
+      "text": "[Arrearage management programs](https://www.mass.gov/info-details/frequently-asked-questions-about-electric-and-gas-utilities) and [tiered income-based discount rates](https://www.mass.gov/doc/phase-i-order-on-tiered-discount-rates/download), but summer cooling help (AC units through MassHealth) reaches only eligible MassHealth members, and LIHEAP has no cooling component.",
       "sourceUrl": "https://www.mass.gov/doc/phase-i-order-on-tiered-discount-rates/download"
     },
     "Right to cooling": {
@@ -1683,13 +1683,13 @@
     "Shutoff protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Shutoff protections vary by utility; there's no single statewide heat standard.",
-      "sourceUrl": null
+      "text": "Each utility files its own [extreme weather disconnection policy](https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-460-134) with the MPSC; there's no single statewide heat standard.",
+      "sourceUrl": "https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-460-134"
     },
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The Michigan Energy Assistance Program covers cooling costs, and [the MPSC set a 6% energy burden target](https://www.michigan.gov/mpsc/commission/news-releases/2026/06/11/mpsc-sets-goal-to-lower-energy-burden-on-low-income-households). Discount rates and arrearage management aren't standard across utilities.",
+      "text": "[The Michigan Energy Assistance Program](https://www.michigan.gov/energygrants) covers cooling costs, and [the MPSC set a 6% energy burden target](https://www.michigan.gov/mpsc/commission/news-releases/2026/06/11/mpsc-sets-goal-to-lower-energy-burden-on-low-income-households). Discount rates and arrearage management aren't standard across utilities.",
       "sourceUrl": "https://www.michigan.gov/mpsc/commission/news-releases/2026/06/11/mpsc-sets-goal-to-lower-energy-burden-on-low-income-households"
     },
     "Right to cooling": {
@@ -1885,7 +1885,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[State law requires air conditioning in schools](https://codes.findlaw.com/ms/title-37-education/ms-code-sect-37-17-6/), and student athletes have heat rules. There's no indoor maximum and no rules for recess, PE or childcare.",
+      "text": "[State law requires air conditioning in schools](https://codes.findlaw.com/ms/title-37-education/ms-code-sect-37-17-6/), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-mississippi). There's no indoor maximum and no rules for recess, PE or childcare.",
       "sourceUrl": "https://codes.findlaw.com/ms/title-37-education/ms-code-sect-37-17-6/"
     },
     "Cooling investment in schools and childcare": {
@@ -1965,7 +1965,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Childcare must stay below a maximum temperature](https://regulations.justia.com/states/missouri/title-5/division-25/chapter-500/section-5-csr-25-500-082/), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "[Childcare must stay below a maximum temperature](https://regulations.justia.com/states/missouri/title-5/division-25/chapter-500/section-5-csr-25-500-082/), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-missouri). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://regulations.justia.com/states/missouri/title-5/division-25/chapter-500/section-5-csr-25-500-082/"
     },
     "Cooling investment in schools and childcare": {
@@ -2323,13 +2323,13 @@
     "Shutoff protections": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "[BPU rules bar shutoffs when the forecast high reaches 90°F](https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-14-3-3A-2), and a Summer Termination Program bars shutoffs June 15–Aug. 31 for eligible households.",
+      "text": "[BPU rules bar shutoffs when the forecast high reaches 90°F](https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-14-3-3A-2), and [a Summer Termination Program](https://pub.njleg.gov/Bills/2024/PL25/145_.HTM) bars shutoffs June 15–Aug. 31 for eligible households.",
       "sourceUrl": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-14-3-3A-2"
     },
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Deferred payment and arrearage help before shutoff and [the income-based Universal Service Fund](https://www.nj.gov/bpu/assistance/programs/), but LIHEAP cooling help is limited to households with a medical need for cooling.",
+      "text": "[Deferred payment and arrearage help before shutoff](https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-14-3-7-7) and [the income-based Universal Service Fund](https://www.nj.gov/bpu/assistance/programs/), but [LIHEAP cooling help](https://nj.gov/dca/dhcr/offices/hea.shtml) is limited to households with a medical need for cooling.",
       "sourceUrl": "https://www.nj.gov/bpu/assistance/programs/"
     },
     "Right to cooling": {
@@ -2383,7 +2383,7 @@
     "Named heat leader": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "DEP and [the Interagency Council on Climate Resilience](https://dep.nj.gov/climatechange/resilience/resilience-council/) lead the heat plan, but no one has explicit authority over heat.",
+      "text": "[DEP](https://dep.nj.gov/ocr/) and [the Interagency Council on Climate Resilience](https://dep.nj.gov/climatechange/resilience/resilience-council/) lead the heat plan, but no one has explicit authority over heat.",
       "sourceUrl": "https://dep.nj.gov/climatechange/resilience/resilience-council/"
     },
     "Assessment of heat's toll": {
@@ -2445,7 +2445,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Childcare must stay at or below 82°F](https://regulations.justia.com/states/new-mexico/title-8/chapter-16/part-2/section-8-16-2-38), and classrooms are expected to have HVAC that can hold 75°F. There's no enforceable classroom standard and no outdoor rules.",
+      "text": "[Childcare must stay at or below 82°F](https://regulations.justia.com/states/new-mexico/title-8/chapter-16/part-2/section-8-16-2-38), and classrooms are expected to have [HVAC that can hold 75°F](https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-6.27.31.12). There's no enforceable classroom standard and no outdoor rules.",
       "sourceUrl": "https://regulations.justia.com/states/new-mexico/title-8/chapter-16/part-2/section-8-16-2-38"
     },
     "Cooling investment in schools and childcare": {
@@ -2489,7 +2489,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Payment plans before shutoff, the Energy Affordability Program discount and the bill relief arrearage program, but [HEAP cooling help](https://www.ny.gov/services/apply-cooling-assistance) is limited to households with someone 60 or older, a child under 6, or a medical condition made worse by heat.",
+      "text": "[Payment plans before shutoff](https://dps.ny.gov/your-rights-residential-gas-electric-or-steam-customer-under-hefpa), [the Energy Affordability Program discount](https://dps.ny.gov/energy-affordability-program) and [the bill relief arrearage program](https://dps.ny.gov/electric-and-gas-bill-relief-program), but [HEAP cooling help](https://www.ny.gov/services/apply-cooling-assistance) is limited to households with someone 60 or older, a child under 6, or a medical condition made worse by heat.",
       "sourceUrl": "https://www.ny.gov/services/apply-cooling-assistance"
     },
     "Right to cooling": {
@@ -2569,8 +2569,8 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The state's Crisis Intervention Program can help with cooling emergencies, but there are no payment plans required before shutoff and no income-based bill program.",
-      "sourceUrl": null
+      "text": "[The state's Crisis Intervention Program](https://www.ncdhhs.gov/assistance/low-income-services/crisis-intervention-program) can help with cooling emergencies, but there are no payment plans required before shutoff and no income-based bill program.",
+      "sourceUrl": "https://www.ncdhhs.gov/assistance/low-income-services/crisis-intervention-program"
     },
     "Right to cooling": {
       "status": "gap",
@@ -2605,7 +2605,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Childcare rules require cooling once rooms pass a set temperature](https://regulations.justia.com/states/north-carolina/title-10a/chapter-70/subchapter-i/section-0900/section-70i-0916), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "[Childcare rules require cooling once rooms pass a set temperature](https://regulations.justia.com/states/north-carolina/title-10a/chapter-70/subchapter-i/section-0900/section-70i-0916), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-north-carolina). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://regulations.justia.com/states/north-carolina/title-10a/chapter-70/subchapter-i/section-0900/section-70i-0916"
     },
     "Cooling investment in schools and childcare": {
@@ -2623,7 +2623,7 @@
     "Named heat leader": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[A climate and health program at DPH](https://www.dph.ncdhhs.gov/programs/epidemiology/occupational-and-environmental-epidemiology/climate-and-your-health/extreme-heat) and a resilience office at DEQ work on heat without explicit authority over it.",
+      "text": "[A climate and health program at DPH](https://www.dph.ncdhhs.gov/programs/epidemiology/occupational-and-environmental-epidemiology/climate-and-your-health/extreme-heat) and [a resilience office at DEQ](https://www.deq.nc.gov/energy-climate/state-resilience-office/resilience-resources-local-communities) work on heat without explicit authority over it.",
       "sourceUrl": "https://www.dph.ncdhhs.gov/programs/epidemiology/occupational-and-environmental-epidemiology/climate-and-your-health/extreme-heat"
     },
     "Assessment of heat's toll": {
@@ -2649,7 +2649,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[A percentage-of-income payment plan](https://affordability-toolkit.rmi.org/policies/percentage-of-income-payment-plans) and summer cooling assistance through LIHEAP, but no payment plans required before shutoff.",
+      "text": "[A percentage-of-income payment plan](https://affordability-toolkit.rmi.org/policies/percentage-of-income-payment-plans) and [summer cooling assistance through LIHEAP](https://www.hhs.nd.gov/news/cooling-assistance-available-qualifying-households-summer-heats), but no payment plans required before shutoff.",
       "sourceUrl": "https://affordability-toolkit.rmi.org/policies/percentage-of-income-payment-plans"
     },
     "Right to cooling": {
@@ -2729,7 +2729,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The Percentage of Income Payment Plan sets income-based bills and erases arrears over time, but [HEAP Summer Crisis help](https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/heap-summer-crisis-program) is limited to households with someone 60 or older or a documented medical condition.",
+      "text": "[The Percentage of Income Payment Plan](https://www.occ.ohio.gov/factsheet/percentage-income-payment-plan-pipp-plus) sets income-based bills and erases arrears over time, but [HEAP Summer Crisis help](https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/heap-summer-crisis-program) is limited to households with someone 60 or older or a documented medical condition.",
       "sourceUrl": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/heap-summer-crisis-program"
     },
     "Right to cooling": {
@@ -2845,7 +2845,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare has [an indoor heat standard](https://oklahoma.gov/content/dam/ok/en/okdhs/documents/okdhs-publication-library/14-05.pdf), and student athletes have heat rules. There are no rules for classrooms, recess or PE.",
+      "text": "Childcare has [an indoor heat standard](https://oklahoma.gov/content/dam/ok/en/okdhs/documents/okdhs-publication-library/14-05.pdf), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-oklahoma). There are no rules for classrooms, recess or PE.",
       "sourceUrl": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/okdhs-publication-library/14-05.pdf"
     },
     "Cooling investment in schools and childcare": {
@@ -2895,13 +2895,13 @@
     "Right to cooling": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Renters have [a right to install cooling](https://www.oregon.gov/oha/HSD/OHP/Tools/Tenant-Rights-Cooling-Devices.pdf) and new rentals must have cooling (SB 1536), but there's no maximum indoor temperature for existing rentals.",
+      "text": "Renters have [a right to install cooling](https://www.oregon.gov/oha/HSD/OHP/Tools/Tenant-Rights-Cooling-Devices.pdf) and new rentals must have cooling ([SB 1536](https://olis.oregonlegislature.gov/liz/2022R1/Measures/Overview/SB1536)), but there's no maximum indoor temperature for existing rentals.",
       "sourceUrl": "https://www.oregon.gov/oha/HSD/OHP/Tools/Tenant-Rights-Cooling-Devices.pdf"
     },
     "Heat-ready homes": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "SB 1536 requires cooling in new rentals, but codes and state housing finance don't require cooling in all new homes, and [funding for the state's free AC and heat pump programs is running out](https://www.kdrv.com/news/top-stories/oregons-free-ac-program-for-vulnerable-residents-at-risk-of-ending/article_54456edc-487b-421e-81e7-8e5b716de2b4.html).",
+      "text": "[SB 1536](https://olis.oregonlegislature.gov/liz/2022R1/Measures/Overview/SB1536) requires cooling in new rentals, but codes and state housing finance don't require cooling in all new homes, and [funding for the state's free AC and heat pump programs is running out](https://www.kdrv.com/news/top-stories/oregons-free-ac-program-for-vulnerable-residents-at-risk-of-ending/article_54456edc-487b-421e-81e7-8e5b716de2b4.html).",
       "sourceUrl": "https://www.kdrv.com/news/top-stories/oregons-free-ac-program-for-vulnerable-residents-at-risk-of-ending/article_54456edc-487b-421e-81e7-8e5b716de2b4.html"
     },
     "Large-load cost and grid protections": {
@@ -2981,7 +2981,7 @@
     "Heat-ready homes": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "A tax credit scoring bonus for Passive House construction and [the Whole-Home Repairs program](https://dced.pa.gov/programs/covid-19-arpa-whole-home-repairs-program/) (now spent) supported cooler homes, but codes and the Housing Action Plan don't require cooling.",
+      "text": "[A tax credit scoring bonus for Passive House construction](https://www.phfa.org/forms/multifamily_news/news/2024/2025_2026_draft_qap.pdf) and [the Whole-Home Repairs program](https://dced.pa.gov/programs/covid-19-arpa-whole-home-repairs-program/) (now spent) supported cooler homes, but codes and the Housing Action Plan don't require cooling.",
       "sourceUrl": "https://dced.pa.gov/programs/covid-19-arpa-whole-home-repairs-program/"
     },
     "Large-load cost and grid protections": {
@@ -3165,7 +3165,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[A childcare rule requires closing when it's too hot](https://www.scchildcare.org/media/546/08.pdf), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "[A childcare rule requires closing when it's too hot](https://www.scchildcare.org/media/546/08.pdf), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-south-carolina). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://www.scchildcare.org/media/546/08.pdf"
     },
     "Cooling investment in schools and childcare": {
@@ -3325,7 +3325,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare has [a heat rule](https://regulations.justia.com/states/tennessee/title-0520/subtitle-0520-12/chapter-0520-12-01/section-0520-12-01-12), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare has [a heat rule](https://regulations.justia.com/states/tennessee/title-0520/subtitle-0520-12/chapter-0520-12-01/section-0520-12-01-12), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-tennessee). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://regulations.justia.com/states/tennessee/title-0520/subtitle-0520-12/chapter-0520-12-01/section-0520-12-01-12"
     },
     "Cooling investment in schools and childcare": {
@@ -3485,7 +3485,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare must stay below [a maximum temperature](https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R430-90-9), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare must stay below [a maximum temperature](https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R430-90-9), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-utah). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R430-90-9"
     },
     "Cooling investment in schools and childcare": {
@@ -3609,7 +3609,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Payment plans offered before disconnection (HB 906) and a percentage-of-income payment plan, but [DSS cooling assistance](https://www.dss.virginia.gov/benefit/ea/index.cgi) is limited to households with someone 60 or older, disabled, or under 6.",
+      "text": "[Payment plans offered before disconnection (HB 906)](https://law.lis.virginia.gov/vacode/title56/section56-245.1:4/) and [a percentage-of-income payment plan](https://dss.virginia.gov/relief/pipp/), but [DSS cooling assistance](https://www.dss.virginia.gov/benefit/ea/index.cgi) is limited to households with someone 60 or older, disabled, or under 6.",
       "sourceUrl": "https://www.dss.virginia.gov/benefit/ea/index.cgi"
     },
     "Right to cooling": {
@@ -3645,7 +3645,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare rules require [cooling once rooms pass a set temperature](https://law.lis.virginia.gov/admincode/title8/agency20/chapter780/section270/), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare rules require [cooling once rooms pass a set temperature](https://law.lis.virginia.gov/admincode/title8/agency20/chapter780/section270/), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-virginia). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://law.lis.virginia.gov/admincode/title8/agency20/chapter780/section270/"
     },
     "Cooling investment in schools and childcare": {
@@ -3725,7 +3725,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare rules require [cooling once rooms pass a set temperature](https://www.law.cornell.edu/regulations/washington/WAC-110-305-4275), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare rules require [cooling once rooms pass a set temperature](https://www.law.cornell.edu/regulations/washington/WAC-110-305-4275), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-washington). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://www.law.cornell.edu/regulations/washington/WAC-110-305-4275"
     },
     "Cooling investment in schools and childcare": {
@@ -3805,7 +3805,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare rules require [cooling once rooms pass a set temperature](https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-64-18-9), and student athletes have heat rules. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare rules require [cooling once rooms pass a set temperature](https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-64-18-9), and [student athletes have heat rules](https://koreystringer.institute.uconn.edu/hsssp-west-virginia). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-64-18-9"
     },
     "Cooling investment in schools and childcare": {
