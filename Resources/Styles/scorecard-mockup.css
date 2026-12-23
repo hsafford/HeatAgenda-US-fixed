@@ -449,20 +449,21 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 .stateBox[data-tier]:not(:has(>input:checked))::after{
   background-color: var(--TierFill, transparent);
 }
-/* Colorblind-safe diverging scale (ColorBrewer BrBG-8): fewer policy actions
-   in place reads warm/brown, more reads cool teal, instead of a single-hue
-   blue gradient that doesn't read as "good vs. bad" at a glance. 8 tiers
-   (not 4) so real differences among today's low scores still show up as
-   distinct colors — no state has cleared half of the agenda's 13 actions,
-   so tiers 5-7 go unused on the map for now, but still appear in the
-   legend below as the scale's unreached top end. */
+/* Colorblind-safe brown-to-teal scale: fewer policy actions in place reads
+   warm/brown, more reads cool teal, instead of a single-hue blue gradient
+   that doesn't read as "good vs. bad" at a glance. Only the bottom 2 of 8
+   tiers stay brown — green starts at the 2nd tier (3.25/13) instead of
+   the scale's midpoint, so most states read as some shade of teal instead
+   of clustering in brown. Tiers 5-7 go unused on the map for now (no state
+   has cleared half the agenda's 13 actions) but still appear in the legend
+   below as the scale's unreached top end. */
 .stateBox[data-tier="0"]{ --TierFill: #543005; --TierTextColor: #ffffff; }
 .stateBox[data-tier="1"]{ --TierFill: #8c510a; --TierTextColor: #ffffff; }
-.stateBox[data-tier="2"]{ --TierFill: #bf812d; --TierTextColor: #000000; }
-.stateBox[data-tier="3"]{ --TierFill: #dfc27d; --TierTextColor: #000000; }
-.stateBox[data-tier="4"]{ --TierFill: #c7eae5; --TierTextColor: #000000; }
-.stateBox[data-tier="5"]{ --TierFill: #80cdc1; --TierTextColor: #000000; }
-.stateBox[data-tier="6"]{ --TierFill: #35978f; --TierTextColor: #000000; }
+.stateBox[data-tier="2"]{ --TierFill: #e8f6f3; --TierTextColor: #000000; }
+.stateBox[data-tier="3"]{ --TierFill: #bad9d5; --TierTextColor: #000000; }
+.stateBox[data-tier="4"]{ --TierFill: #8cbcb7; --TierTextColor: #000000; }
+.stateBox[data-tier="5"]{ --TierFill: #5da09a; --TierTextColor: #000000; }
+.stateBox[data-tier="6"]{ --TierFill: #2f837c; --TierTextColor: #000000; }
 .stateBox[data-tier="7"]{ --TierFill: #01665e; --TierTextColor: #ffffff; }
 
 .ScorecardMapLegend{
@@ -491,11 +492,11 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 }
 .ScorecardMapLegendSwatch[data-tier="0"]{ background-color: #543005; }
 .ScorecardMapLegendSwatch[data-tier="1"]{ background-color: #8c510a; }
-.ScorecardMapLegendSwatch[data-tier="2"]{ background-color: #bf812d; }
-.ScorecardMapLegendSwatch[data-tier="3"]{ background-color: #dfc27d; }
-.ScorecardMapLegendSwatch[data-tier="4"]{ background-color: #c7eae5; }
-.ScorecardMapLegendSwatch[data-tier="5"]{ background-color: #80cdc1; }
-.ScorecardMapLegendSwatch[data-tier="6"]{ background-color: #35978f; }
+.ScorecardMapLegendSwatch[data-tier="2"]{ background-color: #e8f6f3; }
+.ScorecardMapLegendSwatch[data-tier="3"]{ background-color: #bad9d5; }
+.ScorecardMapLegendSwatch[data-tier="4"]{ background-color: #8cbcb7; }
+.ScorecardMapLegendSwatch[data-tier="5"]{ background-color: #5da09a; }
+.ScorecardMapLegendSwatch[data-tier="6"]{ background-color: #2f837c; }
 .ScorecardMapLegendSwatch[data-tier="7"]{ background-color: #01665e; }
 .ScorecardMapLegendSwatch[data-tier="unscored"]{ background-color: #ffffff; }
 
