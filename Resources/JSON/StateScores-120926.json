@@ -617,7 +617,7 @@
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[The 2025 Climate Action Plan](https://dnrec.delaware.gov/climate-plan/protecting-communities/extreme-heat) includes heat strategies, but it doesn't name leads or funding, and there's no standalone heat plan.",
+      "text": "[The 2025 Climate Action Plan](https://dnrec.delaware.gov/climate-plan/protecting-communities/extreme-heat) includes heat strategies, and [DHSS opens cooling centers](https://news.delaware.gov/2026/07/14/dhss-offers-cooling-centers-as-extreme-heat-returns/) during extreme heat, but it doesn't name leads or funding, and there's no standalone heat plan.",
       "sourceUrl": "https://dnrec.delaware.gov/climate-plan/protecting-communities/extreme-heat"
     },
     "Named heat leader": {
@@ -1335,10 +1335,10 @@
       "sourceUrl": "https://sfcc.ky.gov/Bond-Issuance/Pages/State-Intercept-Program.aspx"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing the Department for Public Health and Kentucky Emergency Management to write a statewide heat plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "[Kentucky Emergency Management tracks cooling centers](https://kyem.maps.arcgis.com/apps/dashboards/aa82d11972b5423597bff400c3ddcf76) during summer heat, but there's no standalone heat action plan.",
+      "sourceUrl": "https://kyem.maps.arcgis.com/apps/dashboards/aa82d11972b5423597bff400c3ddcf76"
     },
     "Named heat leader": {
       "status": "gap",
@@ -1895,10 +1895,10 @@
       "sourceUrl": null
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing MSDH and MEMA to write a statewide heat action plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [Climate Resiliency Support Annex](https://www.msema.org/sites/default/files/about/Climate-Resiliency-Support-Annex-2024-CEMP.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://www.msema.org/sites/default/files/about/Climate-Resiliency-Support-Annex-2024-CEMP.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -1975,10 +1975,10 @@
       "sourceUrl": "https://dese.mo.gov/financial-admin-services/school-finance/bond-direct-deposit"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing DHSS and SEMA to write a statewide heat action plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://sema.dps.mo.gov/docs/programs/LRMF/mitigation/MO_Hazard_Mitigation_Plan_2023-2028.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://sema.dps.mo.gov/docs/programs/LRMF/mitigation/MO_Hazard_Mitigation_Plan_2023-2028.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -2055,10 +2055,10 @@
       "sourceUrl": null
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing DPHHS and Disaster and Emergency Services to write a heat and smoke plan, building on [Missoula County's toolkit](https://www.climatereadymissoula.org/uploads/1/2/6/6/126687164/extreme_heat_toolkit_2026.pdf).",
-      "sourceUrl": "https://www.climatereadymissoula.org/uploads/1/2/6/6/126687164/extreme_heat_toolkit_2026.pdf"
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://des.mt.gov/Mitigation/FINAL_2023_MT_MHMP_20231003.pdf), but there's no standalone heat and smoke plan.",
+      "sourceUrl": "https://des.mt.gov/Mitigation/FINAL_2023_MT_MHMP_20231003.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -3655,10 +3655,10 @@
       "sourceUrl": "https://law.lis.virginia.gov/vacode/title15.2/chapter26/section15.2-2659/"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing VDH and VDEM to write a statewide heat plan, building on [the first Virginia Climate Assessment](https://www.vaclimate.gmu.edu/virginia-climate-assessment).",
-      "sourceUrl": "https://www.vaclimate.gmu.edu/virginia-climate-assessment"
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://www.vdem.virginia.gov/wp-content/uploads/2023/03/cova-hazard-mitigation-plan.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://www.vdem.virginia.gov/wp-content/uploads/2023/03/cova-hazard-mitigation-plan.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -3815,10 +3815,10 @@
       "sourceUrl": "https://sba.wv.gov/page/about-us"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing the Bureau for Public Health and emergency management to write a statewide heat plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://sro.wv.gov/Documents/Complete_WVHMP_2023_plan.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://sro.wv.gov/Documents/Complete_WVHMP_2023_plan.pdf"
     },
     "Named heat leader": {
       "status": "gap",
