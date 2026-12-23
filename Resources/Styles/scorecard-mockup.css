@@ -451,11 +451,14 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 }
 /* Colorblind-safe diverging scale (ColorBrewer BrBG): fewer policy actions
    in place reads warm/brown, more reads cool teal, instead of a single-hue
-   blue gradient that doesn't read as "good vs. bad" at a glance. */
+   blue gradient that doesn't read as "good vs. bad" at a glance. Tier 3 is
+   toned down from the BrBG scale's full-intensity teal (#018571) — no state
+   has cleared half of the agenda's 13 actions, so the top tier shouldn't
+   read as "done." */
 .stateBox[data-tier="0"]{ --TierFill: #a6611a; --TierTextColor: #ffffff; }
 .stateBox[data-tier="1"]{ --TierFill: #dfc27d; --TierTextColor: #000000; }
 .stateBox[data-tier="2"]{ --TierFill: #80cdc1; --TierTextColor: #000000; }
-.stateBox[data-tier="3"]{ --TierFill: #018571; --TierTextColor: #ffffff; }
+.stateBox[data-tier="3"]{ --TierFill: #4da892; --TierTextColor: #000000; }
 
 .ScorecardMapLegend{
   display: flex;
@@ -484,7 +487,7 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 .ScorecardMapLegendSwatch[data-tier="0"]{ background-color: #a6611a; }
 .ScorecardMapLegendSwatch[data-tier="1"]{ background-color: #dfc27d; }
 .ScorecardMapLegendSwatch[data-tier="2"]{ background-color: #80cdc1; }
-.ScorecardMapLegendSwatch[data-tier="3"]{ background-color: #018571; }
+.ScorecardMapLegendSwatch[data-tier="3"]{ background-color: #4da892; }
 .ScorecardMapLegendSwatch[data-tier="unscored"]{ background-color: #ffffff; }
 
 .ScorecardMapLegendItem{
