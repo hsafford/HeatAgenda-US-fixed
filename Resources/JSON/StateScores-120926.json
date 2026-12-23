@@ -1139,10 +1139,10 @@
       "sourceUrl": "https://www.legis.iowa.gov/docs/code/562A.15.pdf"
     },
     "Heat-ready homes": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Write cooling into the Iowa Finance Authority's next tax credit allocation plan and weatherization goals.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "[LIHEAP crisis funds](https://liheapch.ncat.org/docs/2027/state-plans/IA_Plan_2027.pdf) provide or repair AC for households with a medical need, but codes and the Iowa Finance Authority's tax credit plan don't require cooling.",
+      "sourceUrl": "https://liheapch.ncat.org/docs/2027/state-plans/IA_Plan_2027.pdf"
     },
     "Large-load cost and grid protections": {
       "status": "gap",
@@ -1607,9 +1607,9 @@
       "sourceUrl": "https://malegislature.gov/Bills/194/H3972"
     },
     "Cooling affordability": {
-      "status": "in-place",
-      "label": "Why it's in place",
-      "text": "All three parts: arrearage management programs, [tiered income-based discount rates set by the DPU](https://www.mass.gov/doc/phase-i-order-on-tiered-discount-rates/download), and air conditioners for eligible MassHealth members through the state's Medicaid waiver.",
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Arrearage management programs and [tiered income-based discount rates](https://www.mass.gov/doc/phase-i-order-on-tiered-discount-rates/download), but summer cooling help (AC units through MassHealth) reaches only eligible MassHealth members, and LIHEAP has no cooling component.",
       "sourceUrl": "https://www.mass.gov/doc/phase-i-order-on-tiered-discount-rates/download"
     },
     "Right to cooling": {
@@ -2259,10 +2259,10 @@
       "sourceUrl": "https://www.nhpr.org/nh-news/2022-07-20/nh-has-no-law-limiting-the-maximum-temperature-in-rentals-but-tenants-can-still-put-in-ac-units"
     },
     "Heat-ready homes": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Write cooling into NHHFA's next tax credit allocation plan and NHSaves program goals.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "[LIHEAP-funded weatherization](https://liheapch.ncat.org/docs/2027/state-plans/NH_Plan_2027.pdf) repairs and replaces cooling-only systems for households with a medical need, but codes and NHHFA's tax credit plan don't require cooling.",
+      "sourceUrl": "https://liheapch.ncat.org/docs/2027/state-plans/NH_Plan_2027.pdf"
     },
     "Large-load cost and grid protections": {
       "status": "gap",
@@ -2327,9 +2327,9 @@
       "sourceUrl": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-14-3-3A-2"
     },
     "Cooling affordability": {
-      "status": "in-place",
-      "label": "Why it's in place",
-      "text": "All three parts: deferred payment and arrearage help before shutoff, [the income-based Universal Service Fund](https://www.nj.gov/bpu/assistance/programs/), and LIHEAP cooling help, plus cooling devices through the Medicaid waiver.",
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Deferred payment and arrearage help before shutoff and [the income-based Universal Service Fund](https://www.nj.gov/bpu/assistance/programs/), but LIHEAP cooling help is limited to households with a medical need for cooling.",
       "sourceUrl": "https://www.nj.gov/bpu/assistance/programs/"
     },
     "Right to cooling": {
@@ -2487,9 +2487,9 @@
       "sourceUrl": "https://dps.ny.gov/news/psc-announces-extreme-heat-protections-consumers"
     },
     "Cooling affordability": {
-      "status": "in-place",
-      "label": "Why it's in place",
-      "text": "All three parts: [HEAP cooling assistance](https://www.ny.gov/services/apply-cooling-assistance), the Energy Affordability Program discount and the bill relief arrearage program, plus free AC for high-risk Essential Plan members.",
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Payment plans before shutoff, the Energy Affordability Program discount and the bill relief arrearage program, but [HEAP cooling help](https://www.ny.gov/services/apply-cooling-assistance) is limited to households with someone 60 or older, a child under 6, or a medical condition made worse by heat.",
       "sourceUrl": "https://www.ny.gov/services/apply-cooling-assistance"
     },
     "Right to cooling": {
@@ -2727,9 +2727,9 @@
       "sourceUrl": null
     },
     "Cooling affordability": {
-      "status": "in-place",
-      "label": "Why it's in place",
-      "text": "All three parts: the Percentage of Income Payment Plan sets income-based bills and erases arrears over time, and [the HEAP Summer Crisis Program](https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/heap-summer-crisis-program) helps with cooling bills and AC units.",
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "The Percentage of Income Payment Plan sets income-based bills and erases arrears over time, but [HEAP Summer Crisis help](https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/heap-summer-crisis-program) is limited to households with someone 60 or older or a documented medical condition.",
       "sourceUrl": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance/heap-summer-crisis-program"
     },
     "Right to cooling": {
@@ -2889,7 +2889,7 @@
     "Cooling affordability": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "All three parts: [arrearage management programs at the electric utilities](https://oregoncub.org/news/blog/oregons-electric-utilities-launch-new-past-due-bill-programs/3354/), income-based discount rates, and summer cooling help through Medicaid cooling benefits (AC units, power banks).",
+      "text": "All three parts: [arrearage management programs at the electric utilities](https://oregoncub.org/news/blog/oregons-electric-utilities-launch-new-past-due-bill-programs/3354/), income-based discount rates, and LIHEAP summer cooling assistance open to eligible households, plus Medicaid cooling benefits (AC units, power banks).",
       "sourceUrl": "https://oregoncub.org/news/blog/oregons-electric-utilities-launch-new-past-due-bill-programs/3354/"
     },
     "Right to cooling": {
@@ -3607,9 +3607,9 @@
       "sourceUrl": "https://law.lis.virginia.gov/vacode/title56/chapter10/section56-245.1:3/"
     },
     "Cooling affordability": {
-      "status": "in-place",
-      "label": "Why it's in place",
-      "text": "All three parts: payment plans offered before disconnection (HB 906), a percentage-of-income payment plan, and [summer cooling assistance through DSS](https://www.dss.virginia.gov/benefit/ea/index.cgi).",
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Payment plans offered before disconnection (HB 906) and a percentage-of-income payment plan, but [DSS cooling assistance](https://www.dss.virginia.gov/benefit/ea/index.cgi) is limited to households with someone 60 or older, disabled, or under 6.",
       "sourceUrl": "https://www.dss.virginia.gov/benefit/ea/index.cgi"
     },
     "Right to cooling": {
