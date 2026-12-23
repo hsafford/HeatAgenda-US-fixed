@@ -1651,7 +1651,7 @@
     "Cooling investment in schools and childcare": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "The School Building Authority's [Accelerated Repair Program](https://www.massschoolbuildings.org/programs/Accelerated_Repair) funds HVAC upgrades, and family childcare providers can get [capital grants](https://www.mass.gov/info-details/early-education-and-out-of-school-time-capital-grants). Nothing covers AC school buses.",
+      "text": "The School Building Authority's [Accelerated Repair Program](https://www.massschoolbuildings.org/programs/Accelerated_Repair) funds HVAC upgrades, and family childcare providers can get [capital grants](https://www.mass.gov/info-details/early-education-and-out-of-school-time-capital-grants).",
       "sourceUrl": "https://www.massschoolbuildings.org/programs/Accelerated_Repair"
     },
     "Heat action plan": {
@@ -1675,7 +1675,7 @@
     "Resilient infrastructure funding": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[A Cooling Corridors grant program](https://www.mass.gov/how-to/apply-to-the-cooling-corridors-grant-program) funds heat-resilient infrastructure, but nothing funds cooling in care and custody facilities.",
+      "text": "Programs like [Cooling Corridors grant program](https://www.mass.gov/how-to/apply-to-the-cooling-corridors-grant-program) and the [MVP Action Grant](https://www.mass.gov/info-details/mvp-action-grant) fund heat-resilient infrastructure, but nothing funds cooling in care and custody facilities.",
       "sourceUrl": "https://www.mass.gov/how-to/apply-to-the-cooling-corridors-grant-program"
     }
   },
