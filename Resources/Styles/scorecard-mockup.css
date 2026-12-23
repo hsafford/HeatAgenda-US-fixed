@@ -488,6 +488,9 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 .ScorecardMapLegendSwatch[data-tier="1"]{ background-color: #dfc27d; }
 .ScorecardMapLegendSwatch[data-tier="2"]{ background-color: #80cdc1; }
 .ScorecardMapLegendSwatch[data-tier="3"]{ background-color: #4da892; }
+/* The scale's true ceiling — full BrBG intensity — shown for reference
+   even though no state has reached it; see the tier-3 fill note above. */
+.ScorecardMapLegendSwatch[data-tier="ceiling"]{ background-color: #018571; }
 .ScorecardMapLegendSwatch[data-tier="unscored"]{ background-color: #ffffff; }
 
 .ScorecardMapLegendItem{
