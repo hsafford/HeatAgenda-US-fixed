@@ -15,11 +15,11 @@ SERVICES.forEach(s => {
   $('#Services').append(li)
 })
 
-/* Resources grouped by pillar: featured first, then FAS, then external */
-const rank = r => (r.featured ? 0 : r.source === 'FAS' ? 1 : 2)
+/* Resources grouped by pillar: FAS first, then external, otherwise in listed order */
+const rank = r => (r.source === 'FAS' ? 0 : 1)
 
 PILLARS.forEach(p => {
-  const items = RESOURCES.filter(r => r.pillar === p).sort((a, b) => rank(a) - rank(b) || b.year - a.year)
+  const items = RESOURCES.filter(r => r.pillar === p).sort((a, b) => rank(a) - rank(b))
   const sec = document.createElement('section')
   sec.className = 'PillarList'
   sec.dataset.pillar = p
@@ -27,7 +27,7 @@ PILLARS.forEach(p => {
   sec.innerHTML = `<h3 class="PillarListHead">${esc(p)}</h3>
     <ul>${items.map(r => `
       <li data-text="${esc((r.title + ' ' + r.desc + ' ' + (r.org || '')).toLowerCase())}">
-        <a href="${r.url}"${r.source === 'External' ? ' target="_blank" rel="noopener"' : ''}>${esc(r.title)}</a>
+        <a href="${r.url}" target="_blank" rel="noopener">${esc(r.title)}</a>
         <span class="ResSource ResSource--${r.source}">${r.source === 'FAS' ? 'FAS' : esc(r.org) + ' ↗'}</span>
         <p>${esc(r.desc)}</p>
       </li>`).join('')}
@@ -79,6 +79,9 @@ function update() {
     sec.hidden = !sec.querySelector('li:not([hidden])')
   })
 
+  $('#Empty').textContent = pillar && !q
+    ? `${pillar} resources are coming soon.`
+    : 'No resources match your search.'
   $('#Empty').hidden = matches.length > 0
   renderPager(paged, pages, start, visible.length, matches.length)
 }
