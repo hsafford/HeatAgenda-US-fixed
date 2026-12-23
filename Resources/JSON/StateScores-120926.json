@@ -55,10 +55,10 @@
       "sourceUrl": "https://www.apr.org/news/2023-08-28/alabama-school-districts-move-to-air-condition-buses-officials-asking-for-state-relief"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing ADPH and AEMA to write a statewide heat action plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://ema.alabama.gov/wp-content/uploads/2025/06/AL-2023-SHMP-Final-Plan.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://ema.alabama.gov/wp-content/uploads/2025/06/AL-2023-SHMP-Final-Plan.pdf"
     },
     "Named heat leader": {
       "status": "partial",
@@ -775,10 +775,10 @@
       "sourceUrl": "https://www.atlantanewsfirst.com/2026/08/18/decatur-middle-school-moves-virtual-learning-after-air-conditioner-issues/"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing DPH and GEMA to write a statewide heat action plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://gema.georgia.gov/document/document/ga-hazard-mitigation-strategy-standard-and-enhanced-plan-2019/download), but there's no standalone heat action plan.",
+      "sourceUrl": "https://gema.georgia.gov/document/document/ga-hazard-mitigation-strategy-standard-and-enhanced-plan-2019/download"
     },
     "Named heat leader": {
       "status": "gap",
@@ -855,10 +855,10 @@
       "sourceUrl": "https://files.hawaii.gov/auditor/Reports/2025/25-09.pdf"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing DOH and HI-EMA to write a statewide heat action plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://dod.hawaii.gov/hiema/files/2023/01/2023_Hawaii_SHMP_4.2_RA-ClimateSeaLevel.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://dod.hawaii.gov/hiema/files/2023/01/2023_Hawaii_SHMP_4.2_RA-ClimateSeaLevel.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -935,10 +935,10 @@
       "sourceUrl": "https://sto.idaho.gov/Debt-Management/Idaho-School-Bond-Guaranty-ISBG"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing IDHW and the Office of Emergency Management to write a statewide heat action plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://ioem.idaho.gov/wp-content/uploads/2023/06/Idaho-SHMP_Chapters1-2.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://ioem.idaho.gov/wp-content/uploads/2023/06/Idaho-SHMP_Chapters1-2.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -1015,10 +1015,10 @@
       "sourceUrl": null
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing IDPH and IEMA to write a state heat plan before next summer.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "[Keep Cool Illinois](https://keepcool.illinois.gov) coordinates cooling centers statewide, but there's no standalone heat action plan.",
+      "sourceUrl": "https://keepcool.illinois.gov"
     },
     "Named heat leader": {
       "status": "gap",
@@ -1095,10 +1095,10 @@
       "sourceUrl": "https://iga.in.gov/laws/2024/ic/titles/20#20-48-1"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing IDOH and IDHS to write a statewide heat action plan, building on [Indiana University's local planning help](https://healthycities.luddy.indiana.edu/beattheheat/).",
-      "sourceUrl": "https://healthycities.luddy.indiana.edu/beattheheat/"
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "IDHS runs a [cooling center locator](https://on.in.gov/coolingcenters), and [Indiana University](https://healthycities.luddy.indiana.edu/beattheheat/) offers local planning help, but there's no standalone heat action plan.",
+      "sourceUrl": "https://on.in.gov/coolingcenters"
     },
     "Named heat leader": {
       "status": "gap",
@@ -1735,10 +1735,10 @@
       "sourceUrl": "https://www.michigan.gov/mde/news-and-information/press-releases/2026/07/17/224m-awarded-by-mde-for-infrastructure-work"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing MDHHS and state emergency management to write a heat action plan before next summer.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://www.michigan.gov/-/media/Project/Websites/msp/EMHSD/Publications/MHMP.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://www.michigan.gov/-/media/Project/Websites/msp/EMHSD/Publications/MHMP.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -2135,10 +2135,10 @@
       "sourceUrl": "https://coolingcrisis.org/uploads/media/CCI-State-Reports-Nebraska.pdf"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing DHHS and NEMA to write a statewide heat action plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://nema.nebraska.gov/assets/files/hazard-mitigation/hazmitplan2021.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://nema.nebraska.gov/assets/files/hazard-mitigation/hazmitplan2021.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -3015,10 +3015,10 @@
       "sourceUrl": "https://6abc.com/post/52-philadelphia-schools-dismiss-early-tuesday-sept-1-due-heat/19770606/"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing DOH and PEMA to write a statewide heat action plan, building on Philadelphia's heat warning system.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/mitigation/planning/2023%20hazard%20mitigation%20plan.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/mitigation/planning/2023%20hazard%20mitigation%20plan.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -3175,10 +3175,10 @@
       "sourceUrl": "https://www.postandcourier.com/education-lab/sc-heat-wave-school-buses-hvac-students-safe/article_4829ac37-a2be-4d6f-bd8f-62a25ab0d8fb.html"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing DPH and emergency management to write a statewide heat action plan.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://www.scemd.org/media/1713/2023-sc-state-hazard-mitigation-plan.pdf), but there's no standalone heat action plan.",
+      "sourceUrl": "https://www.scemd.org/media/1713/2023-sc-state-hazard-mitigation-plan.pdf"
     },
     "Named heat leader": {
       "status": "gap",
@@ -3255,10 +3255,10 @@
       "sourceUrl": "https://mylrc.sdlegislature.gov/api/Documents/Attachment/269343.pdf?Year=2024"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing DOH and the Office of Emergency Management to write a heat plan covering people and livestock.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "Heat appears in the state's [hazard mitigation plan](https://www.sd.gov/sys_attachment.do?sys_id=38629be11b82aa50df4edb1de54bcbc4&sysparm_viewer_table=kb_knowledge&sysparm_viewer_id=e862d7e11b82aa50df4edb1de54bcbae), but there's no standalone heat plan covering people and livestock.",
+      "sourceUrl": "https://www.sd.gov/sys_attachment.do?sys_id=38629be11b82aa50df4edb1de54bcbc4&sysparm_viewer_table=kb_knowledge&sysparm_viewer_id=e862d7e11b82aa50df4edb1de54bcbae"
     },
     "Named heat leader": {
       "status": "gap",
@@ -3415,10 +3415,10 @@
       "sourceUrl": "https://www.click2houston.com/news/local/2026/08/25/houston-isd-parents-say-broken-air-conditioning-is-making-classrooms-too-hot/"
     },
     "Heat action plan": {
-      "status": "gap",
-      "label": "First step",
-      "text": "Issue an executive order directing DSHS and TDEM to write a statewide heat action plan before next summer, building on plans in Houston, San Antonio, Austin, Dallas and El Paso.",
-      "sourceUrl": null
+      "status": "partial",
+      "label": "Why it's partial",
+      "text": "TDEM runs a [cooling center locator](https://tdem.texas.gov/cool), but there's no statewide heat action plan.",
+      "sourceUrl": "https://tdem.texas.gov/cool"
     },
     "Named heat leader": {
       "status": "gap",
