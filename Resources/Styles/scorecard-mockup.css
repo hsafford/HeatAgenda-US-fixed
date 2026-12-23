@@ -449,13 +449,22 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 .stateBox[data-tier]:not(:has(>input:checked))::after{
   background-color: var(--TierFill, transparent);
 }
-/* Colorblind-safe diverging scale (ColorBrewer BrBG): fewer policy actions
-   in place reads warm/brown, more reads cool teal, instead of a single-hue
-   blue gradient that doesn't read as "good vs. bad" at a glance. */
-.stateBox[data-tier="0"]{ --TierFill: #a6611a; --TierTextColor: #ffffff; }
-.stateBox[data-tier="1"]{ --TierFill: #dfc27d; --TierTextColor: #000000; }
-.stateBox[data-tier="2"]{ --TierFill: #80cdc1; --TierTextColor: #000000; }
-.stateBox[data-tier="3"]{ --TierFill: #018571; --TierTextColor: #ffffff; }
+/* Colorblind-safe brown-to-teal scale: fewer policy actions in place reads
+   warm/brown, more reads cool teal, instead of a single-hue blue gradient
+   that doesn't read as "good vs. bad" at a glance. The bottom 3 of 8 tiers
+   stay brown — teal starts at the 4th tier (4.875/13) — so a meaningful
+   middle band of low-to-mid scores still reads as brown before flipping
+   over. Tiers 5-7 go unused on the map for now (no state has cleared half
+   the agenda's 13 actions) but still appear in the legend gradient below
+   as the scale's unreached top end. */
+.stateBox[data-tier="0"]{ --TierFill: #543005; --TierTextColor: #ffffff; }
+.stateBox[data-tier="1"]{ --TierFill: #8c510a; --TierTextColor: #ffffff; }
+.stateBox[data-tier="2"]{ --TierFill: #bf812d; --TierTextColor: #000000; }
+.stateBox[data-tier="3"]{ --TierFill: #e8f6f3; --TierTextColor: #000000; }
+.stateBox[data-tier="4"]{ --TierFill: #aed2ce; --TierTextColor: #000000; }
+.stateBox[data-tier="5"]{ --TierFill: #74aea8; --TierTextColor: #000000; }
+.stateBox[data-tier="6"]{ --TierFill: #3b8a83; --TierTextColor: #000000; }
+.stateBox[data-tier="7"]{ --TierFill: #01665e; --TierTextColor: #ffffff; }
 
 .ScorecardMapLegend{
   display: flex;
@@ -469,9 +478,23 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   margin-top: 0.25rem;
 }
 
+/* A single continuous bar standing in for the 8 discrete map tiers —
+   simpler to scan than 8 individual chips, while still showing the same
+   brown-to-teal range (including the unreached top end) at a glance. The
+   first tier is a flat, hard-edged block rather than blending in, so the
+   "fewer" end still reads as one concrete brown instead of fading from it. */
 .ScorecardMapLegendScale{
-  display: inline-flex;
-  gap: 0.2rem;
+  display: inline-block;
+  width: 6rem;
+  height: 1rem;
+  border: 1px solid rgba(0,0,0,0.25);
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    #543005 0%, #543005 12.5%,
+    #8c510a 12.5%, #bf812d 25%, #bf812d 37.5%,
+    #e8f6f3 37.5%, #aed2ce 50%, #74aea8 62.5%, #3b8a83 75%, #01665e 100%
+  );
 }
 
 .ScorecardMapLegendSwatch{
@@ -481,18 +504,6 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   border: 1px solid rgba(0,0,0,0.25);
   border-radius: 2px;
 }
-.ScorecardMapLegendSwatch[data-tier="0"]{ background-color: #a6611a; }
-.ScorecardMapLegendSwatch[data-tier="1"]{ background-color: #dfc27d; }
-.ScorecardMapLegendSwatch[data-tier="2"]{ background-color: #80cdc1; }
-.ScorecardMapLegendSwatch[data-tier="3"]{ background-color: #018571; }
-.ScorecardMapLegendSwatch[data-tier="unscored"]{ background-color: #ffffff; }
-
-.ScorecardMapLegendItem{
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-}
-
 .ScorecardMapLegend-Tag{
   display: inline-flex;
   align-items: center;
