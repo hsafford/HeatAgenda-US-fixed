@@ -449,16 +449,21 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
 .stateBox[data-tier]:not(:has(>input:checked))::after{
   background-color: var(--TierFill, transparent);
 }
-/* Colorblind-safe diverging scale (ColorBrewer BrBG): fewer policy actions
+/* Colorblind-safe diverging scale (ColorBrewer BrBG-8): fewer policy actions
    in place reads warm/brown, more reads cool teal, instead of a single-hue
-   blue gradient that doesn't read as "good vs. bad" at a glance. Tier 3 is
-   toned down from the BrBG scale's full-intensity teal (#018571) — no state
-   has cleared half of the agenda's 13 actions, so the top tier shouldn't
-   read as "done." */
-.stateBox[data-tier="0"]{ --TierFill: #a6611a; --TierTextColor: #ffffff; }
-.stateBox[data-tier="1"]{ --TierFill: #dfc27d; --TierTextColor: #000000; }
-.stateBox[data-tier="2"]{ --TierFill: #80cdc1; --TierTextColor: #000000; }
-.stateBox[data-tier="3"]{ --TierFill: #4da892; --TierTextColor: #000000; }
+   blue gradient that doesn't read as "good vs. bad" at a glance. 8 tiers
+   (not 4) so real differences among today's low scores still show up as
+   distinct colors — no state has cleared half of the agenda's 13 actions,
+   so tiers 5-7 go unused on the map for now, but still appear in the
+   legend below as the scale's unreached top end. */
+.stateBox[data-tier="0"]{ --TierFill: #543005; --TierTextColor: #ffffff; }
+.stateBox[data-tier="1"]{ --TierFill: #8c510a; --TierTextColor: #ffffff; }
+.stateBox[data-tier="2"]{ --TierFill: #bf812d; --TierTextColor: #000000; }
+.stateBox[data-tier="3"]{ --TierFill: #dfc27d; --TierTextColor: #000000; }
+.stateBox[data-tier="4"]{ --TierFill: #c7eae5; --TierTextColor: #000000; }
+.stateBox[data-tier="5"]{ --TierFill: #80cdc1; --TierTextColor: #000000; }
+.stateBox[data-tier="6"]{ --TierFill: #35978f; --TierTextColor: #000000; }
+.stateBox[data-tier="7"]{ --TierFill: #01665e; --TierTextColor: #ffffff; }
 
 .ScorecardMapLegend{
   display: flex;
@@ -484,13 +489,14 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   border: 1px solid rgba(0,0,0,0.25);
   border-radius: 2px;
 }
-.ScorecardMapLegendSwatch[data-tier="0"]{ background-color: #a6611a; }
-.ScorecardMapLegendSwatch[data-tier="1"]{ background-color: #dfc27d; }
-.ScorecardMapLegendSwatch[data-tier="2"]{ background-color: #80cdc1; }
-.ScorecardMapLegendSwatch[data-tier="3"]{ background-color: #4da892; }
-/* The scale's true ceiling — full BrBG intensity — shown for reference
-   even though no state has reached it; see the tier-3 fill note above. */
-.ScorecardMapLegendSwatch[data-tier="ceiling"]{ background-color: #018571; }
+.ScorecardMapLegendSwatch[data-tier="0"]{ background-color: #543005; }
+.ScorecardMapLegendSwatch[data-tier="1"]{ background-color: #8c510a; }
+.ScorecardMapLegendSwatch[data-tier="2"]{ background-color: #bf812d; }
+.ScorecardMapLegendSwatch[data-tier="3"]{ background-color: #dfc27d; }
+.ScorecardMapLegendSwatch[data-tier="4"]{ background-color: #c7eae5; }
+.ScorecardMapLegendSwatch[data-tier="5"]{ background-color: #80cdc1; }
+.ScorecardMapLegendSwatch[data-tier="6"]{ background-color: #35978f; }
+.ScorecardMapLegendSwatch[data-tier="7"]{ background-color: #01665e; }
 .ScorecardMapLegendSwatch[data-tier="unscored"]{ background-color: #ffffff; }
 
 .ScorecardMapLegendItem{

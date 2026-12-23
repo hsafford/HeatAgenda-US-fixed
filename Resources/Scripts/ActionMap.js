@@ -118,15 +118,18 @@ const stateFractions = scoredStates.map(({ State }) => {
     return { State, fraction: total ? score / total : 0, score, total }
 })
 const statsByState = new Map(stateFractions.map(s => [s.State, s]))
-// Fixed, even quarters of the full 0–13 point scale (not quantiles of the
+// 8 fixed, even eighths of the full 0–13 point scale (not quantiles of the
 // states' actual scores), so a state's color reflects its absolute progress
-// against the whole agenda rather than its rank among other states.
-const breaks = [0.25, 0.5, 0.75]
+// against the whole agenda rather than its rank among other states. Finer
+// than a 4-tier split so real differences among today's low scores still
+// show up as different colors, even though the top tiers go unused for now.
+const TIER_COUNT = 8
+const breaks = Array.from({ length: TIER_COUNT - 1 }, (_, i) => (i + 1) / TIER_COUNT)
 function tierFor(fraction){
-    if(fraction <= breaks[0]) return 0
-    if(fraction <= breaks[1]) return 1
-    if(fraction <= breaks[2]) return 2
-    return 3
+    for(let tier = 0; tier < breaks.length; tier++){
+        if(fraction <= breaks[tier]) return tier
+    }
+    return TIER_COUNT - 1
 }
 const tierByState = new Map(stateFractions.map(s => [s.State, tierFor(s.fraction)]))
 
