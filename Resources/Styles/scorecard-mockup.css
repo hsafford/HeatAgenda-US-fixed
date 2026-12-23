@@ -504,14 +504,6 @@ main.StateExplorerContent:has(.ScorecardLayout) .StateMapSection{
   border: 1px solid rgba(0,0,0,0.25);
   border-radius: 2px;
 }
-.ScorecardMapLegendSwatch[data-tier="unscored"]{ background-color: #ffffff; }
-
-.ScorecardMapLegendItem{
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-}
-
 .ScorecardMapLegend-Tag{
   display: inline-flex;
   align-items: center;
