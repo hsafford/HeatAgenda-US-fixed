@@ -150,11 +150,30 @@ document.addEventListener('click', e => {
 })
 
 /*
-  Where requests go. Paste the form-service endpoint here (for example a
-  Formspree form URL, https://formspree.io/f/xxxxxxx), set up to email the
-  FAS inbox. While it's empty, the form only shows a "not sent" note.
+  Where requests go. For now the button opens an email to FORM_EMAIL in the
+  visitor's own mail app, filled in from the form, and they press send there.
+  To send straight from the page instead, paste a form-service URL (for example
+  https://formspree.io/f/xxxxxxx) into FORM_ENDPOINT; it takes priority.
 */
+const FORM_EMAIL = 'gwickerson@fas.org'
 const FORM_ENDPOINT = ''
+
+function requestMailto(form) {
+  const f = form.elements
+  const role = f.role.value === 'Other' ? `Other: ${f.role_other.value}` : f.role.value
+  const support = f.service.selectedOptions[0].text
+  const body = [
+    ['Name', f.name.value],
+    ['Email', f.email.value],
+    ['Organization or office', f.org.value],
+    ['Role', role],
+    ['State', f.state.value],
+    ['Type of support', support],
+  ].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`)
+  if (f.msg.value) body.push('', 'What they need:', f.msg.value)
+  const subject = `Heat policy support request: ${support}`
+  return `mailto:${FORM_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.join('\n').replace(/\r?\n/g, '\r\n'))}`
+}
 
 const note = $('#FormNote')
 const showNote = (text, isError = false) => {
@@ -167,7 +186,10 @@ $('#RequestForm').addEventListener('submit', async e => {
   e.preventDefault()
   const form = e.target
   if (!FORM_ENDPOINT) {
-    showNote('Not sent: this form isn’t connected to an inbox yet.')
+    const link = document.createElement('a')
+    link.href = requestMailto(form)
+    link.click()
+    showNote(`Your request should open in your email app. Press send there to finish. If nothing opens, email us at ${FORM_EMAIL}.`)
     return
   }
   const btn = form.querySelector('button[type=submit]')

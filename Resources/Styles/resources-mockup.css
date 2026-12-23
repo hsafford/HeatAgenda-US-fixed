@@ -766,7 +766,7 @@ a.btn.btn-small, button.btn-small{
   grid-template-columns: 1fr 1fr;
   gap: 0.75rem;
 }
-.FormNote{ font-size: 0.85rem; color: #1b7a52; font-weight: 700; }
+#RequestForm .FormNote{ font-size: 0.85rem; color: #1b7a52; font-weight: 700; }
 
 /* =========================================================
    OPTION C — simplified
@@ -797,7 +797,7 @@ a.btn.btn-small, button.btn-small{
 
 /* Request form: "Other" role description */
 .RequestForm .RoleOther[hidden]{ display: none; }
-.FormNote--error{ color: #b3261e; }
+#RequestForm .FormNote--error{ color: #b3261e; }
 
 .SimpleTools{
   display: flex;
