@@ -3701,7 +3701,7 @@
     "Heat-ready homes": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "The [energy code](https://www.canarymedia.com/articles/heat-pumps/heat-pumps-now-required-for-new-homes-in-washington-state) requires heat pumps, which also cool, in new homes, and weatherization and [cap-and-invest](https://www.commerce.wa.gov/program-index/home-electrification-and-appliance-rebate-hear-program) programs fund heat pumps in existing homes.",
+      "text": "The [energy code](https://www.canarymedia.com/articles/heat-pumps/heat-pumps-now-required-for-new-homes-in-washington-state) requires heat pumps, which also cool, in new homes, and [weatherization](https://www.commerce.wa.gov/weatherization/) and [cap-and-invest](https://www.commerce.wa.gov/program-index/home-electrification-and-appliance-rebate-hear-program) programs fund heat pumps in existing homes.",
       "sourceUrl": "https://www.canarymedia.com/articles/heat-pumps/heat-pumps-now-required-for-new-homes-in-washington-state"
     },
     "Large-load cost and grid protections": {
