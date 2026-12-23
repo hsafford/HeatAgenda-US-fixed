@@ -9,7 +9,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Summer cooling assistance](https://liheapch.acf.gov/profiles/Alabama.htm) and low-income discount rates, but no payment plans required before shutoff.",
+      "text": "[Summer cooling assistance](https://liheapch.acf.gov/profiles/Alabama.htm) and low-income [discount rates](https://liheapch.ncat.org/node/1228), but no payment plans required before shutoff.",
       "sourceUrl": "https://liheapch.acf.gov/profiles/Alabama.htm"
     },
     "Right to cooling": {
@@ -323,13 +323,13 @@
     "Shutoff protections": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "CPUC rules bar disconnections when temperatures reach 90°F for all CPUC-regulated utilities; the trigger was lowered in [July 2026](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K649/610649527.PDF).",
+      "text": "[CPUC rules](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K649/610649527.PDF) bar disconnections when temperatures reach 90°F for all CPUC-regulated utilities; the trigger was lowered in [July 2026](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K649/610649527.PDF).",
       "sourceUrl": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K649/610649527.PDF"
     },
     "Cooling affordability": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "All three parts: an arrearage management plan, [income-based discounts (CARE and FERA)](https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program) and LIHEAP cooling help, though only about 6% of LIHEAP goes to cooling.",
+      "text": "All three parts: an [arrearage management](https://www.cpuc.ca.gov/-/media/cpuc-website/about-cpuc/documents/transparency-and-reporting/fact_sheets/cpuc-income-qualified-programs_11072025.pdf) plan, [income-based discounts (CARE and FERA)](https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program) and [LIHEAP](https://csd.ca.gov/pages/liheapprogram.aspx) cooling help, though only about 6% of LIHEAP goes to cooling.",
       "sourceUrl": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-program"
     },
     "Right to cooling": {
@@ -341,7 +341,7 @@
     "Heat-ready homes": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Cool roof rules in the [Title 24](https://coolroofs.org/resources/california-title-24) energy code and a statewide heat pump program (TECH Clean California) help, but codes and housing finance don't require cooling.",
+      "text": "Cool roof rules in the [Title 24](https://coolroofs.org/resources/california-title-24) energy code and a statewide heat pump program ([TECH Clean California](https://techcleanca.com)) help, but codes and housing finance don't require cooling.",
       "sourceUrl": "https://coolroofs.org/resources/california-title-24"
     },
     "Large-load cost and grid protections": {
@@ -389,7 +389,7 @@
     "Assessment of heat's toll": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Statewide syndromic surveillance](https://trackingcalifornia.org/topics/heat-related-illness#gsc.tab=0) tracks heat illness, and the Department of Insurance did a one-time study of heat-wave losses ($7.7B). The state doesn't track heat's economic costs on an ongoing basis.",
+      "text": "[Statewide syndromic surveillance](https://trackingcalifornia.org/topics/heat-related-illness#gsc.tab=0) tracks heat illness, and the Department of Insurance did a one-time study of heat-wave losses ([$7.7B](https://www.insurance.ca.gov/0400-news/0100-press-releases/2024/release026-2024.cfm)). The state doesn't track heat's economic costs on an ongoing basis.",
       "sourceUrl": "https://trackingcalifornia.org/topics/heat-related-illness#gsc.tab=0"
     },
     "Resilient infrastructure funding": {
@@ -433,7 +433,7 @@
     "Worker heat standards": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Heat protections cover farmworkers only, and [HB26-1272](https://leg.colorado.gov/bills/HB26-1272) requires heat injury data and a model heat plan. There's no enforceable rule for all industries.",
+      "text": "Heat protections cover [farmworkers](https://www.law.cornell.edu/regulations/colorado/department-1100/division-1101_1/7-CCR-1103-15) only, and [HB26-1272](https://leg.colorado.gov/bills/HB26-1272) requires heat injury data and a model heat plan. There's no enforceable rule for all industries.",
       "sourceUrl": "https://leg.colorado.gov/bills/HB26-1272"
     },
     "Income protection": {
@@ -489,7 +489,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Arrearage management programs](https://portal.ct.gov/pura/consumer-services/payment-assistance-programs) and low-income discount rates, but no cooling crisis assistance.",
+      "text": "[Arrearage management](https://portal.ct.gov/pura/consumer-services/payment-assistance-programs) programs and low-income [discount rates](https://portal.ct.gov/PURA/Press-Releases/2022/PURA-Establishes-Low-Income-Discount-Rate-for-Qualifying-Residential-Electric-Customers), but no cooling crisis assistance.",
       "sourceUrl": "https://portal.ct.gov/pura/consumer-services/payment-assistance-programs"
     },
     "Right to cooling": {
@@ -525,7 +525,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare licensing has [a heat rule](https://eregulations.ct.gov/eRegsPortal/Browse/getDocument?guid=%7BE0A94395-0000-CB2B-9225-09CF421FDD49%7D), and school athletics require heat illness training and emergency plans. There's no standard for classrooms, PE or recess.",
+      "text": "Childcare licensing has [a heat rule](https://eregulations.ct.gov/eRegsPortal/Browse/getDocument?guid=%7BE0A94395-0000-CB2B-9225-09CF421FDD49%7D), and school athletics require [heat illness training](https://ciac.fpsports.org/resources/Resources/Medical%20Handbook.pdf) and emergency plans. There's no standard for classrooms, PE or recess.",
       "sourceUrl": "https://eregulations.ct.gov/eRegsPortal/Browse/getDocument?guid=%7BE0A94395-0000-CB2B-9225-09CF421FDD49%7D"
     },
     "Cooling investment in schools and childcare": {
@@ -735,7 +735,7 @@
     "Right to cooling": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Rentals must have [functional cooling](https://www.legis.ga.gov/legislation/64363) where it's provided, and landlords must repair AC they provide. There's no maximum temperature.",
+      "text": "Rentals must have [functional cooling](https://www.legis.ga.gov/legislation/64363) where it's provided, and landlords must [repair](https://www.legis.ga.gov/legislation/64363) AC they provide. There's no maximum temperature.",
       "sourceUrl": "https://www.legis.ga.gov/legislation/64363"
     },
     "Heat-ready homes": {
@@ -765,7 +765,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Student athletes have heat rules, and childcare must stay between [65°F and 85°F](https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-591-1-1-.25). There are no limits for classrooms and no rules for recess, PE or pre-K.",
+      "text": "Student athletes have [heat rules](https://koreystringer.institute.uconn.edu/hsssp-georgia), and childcare must stay between [65°F and 85°F](https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-591-1-1-.25). There are no limits for classrooms and no rules for recess, PE or pre-K.",
       "sourceUrl": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-591-1-1-.25"
     },
     "Cooling investment in schools and childcare": {
@@ -969,7 +969,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "A [percentage-of-income payment plan](https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/utilitybillassistance/documents/pipp-brochure-2019.pdf) with arrearage management and a new discount rate, but no summer energy assistance.",
+      "text": "A [percentage-of-income payment plan](https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/utilitybillassistance/documents/pipp-brochure-2019.pdf) with [arrearage management](https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/utilitybillassistance/documents/pipp-brochure-2019.pdf) and a new [discount rate](https://www.illinois.gov/news/release.html?releaseid=25833), but no summer energy assistance.",
       "sourceUrl": "https://dceo.illinois.gov/content/dam/soi/en/web/dceo/communityservices/utilitybillassistance/documents/pipp-brochure-2019.pdf"
     },
     "Right to cooling": {
@@ -1035,7 +1035,7 @@
     "Resilient infrastructure funding": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "CRGA and the [Illinois Climate Bank](https://illinoisclimatebank.com) fund grid resilience, storage and efficiency, but heat isn't their focus.",
+      "text": "[CRGA](https://ipa.illinois.gov/crga.html) and the [Illinois Climate Bank](https://illinoisclimatebank.com) fund grid resilience, storage and efficiency, but heat isn't their focus.",
       "sourceUrl": "https://illinoisclimatebank.com"
     }
   },
@@ -1165,7 +1165,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare must provide \"sufficient\" cooling, and a statewide [athletics policy](https://www.iahsaa.org/wp-content/uploads/2024/08/WBGT-Guidance8.5.24.pdf) adjusts practice for heat. There are no classroom, PE or recess standards.",
+      "text": "Childcare must provide \"[sufficient](https://www.legis.iowa.gov/docs/iac/rule/02-05-2025.441.109.11.pdf)\" cooling, and a statewide [athletics policy](https://www.iahsaa.org/wp-content/uploads/2024/08/WBGT-Guidance8.5.24.pdf) adjusts practice for heat. There are no classroom, PE or recess standards.",
       "sourceUrl": "https://www.iahsaa.org/wp-content/uploads/2024/08/WBGT-Guidance8.5.24.pdf"
     },
     "Cooling investment in schools and childcare": {
@@ -1485,7 +1485,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Every district must set a [classroom temperature policy](https://legislature.maine.gov/legis/bills/display_ps.asp?LD=11&snum=132), and childcare licensing has a heat rule. There's no statewide maximum and no outdoor rules.",
+      "text": "Every district must set a [classroom temperature policy](https://legislature.maine.gov/legis/bills/display_ps.asp?LD=11&snum=132), and childcare licensing has [a heat rule](https://www1.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/childrens-licensing-and-investigation/documents/10-144-CMR-Ch33-Family-Child-Care-Provider-Licensing-Rule_fnl.pdf). There's no statewide maximum and no outdoor rules.",
       "sourceUrl": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=11&snum=132"
     },
     "Cooling investment in schools and childcare": {
@@ -1529,7 +1529,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Expanded energy assistance, discount rates and a goal of capping low-income bills at [6% of income](https://governor.prod.maryland.gov/news/press-releases/governor-moore-announces-energy-assistance-programs-lower-utility-bills). No statewide arrearage management is required before shutoff.",
+      "text": "[Expanded energy assistance](https://governor.prod.maryland.gov/news/press-releases/governor-moore-announces-energy-assistance-programs-lower-utility-bills), [discount rates](https://psc.maryland.gov/news/2026/psc-advances-discounted-rate-mechanism-for-limited-income-utility-customers/) and a goal of capping low-income bills at [6% of income](https://psc.maryland.gov/news/2026/psc-advances-discounted-rate-mechanism-for-limited-income-utility-customers/). No statewide arrearage management is required before shutoff.",
       "sourceUrl": "https://governor.prod.maryland.gov/news/press-releases/governor-moore-announces-energy-assistance-programs-lower-utility-bills"
     },
     "Right to cooling": {
@@ -1577,7 +1577,7 @@
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[MDH](https://health.maryland.gov/preparedness/docs/MDH%20Extreme%20Heat%20Emergency%20Plan%202025.pdf) has a heat emergency plan and the state has a resilience strategy, but there's no standing plan for long-term heat resilience.",
+      "text": "[MDH](https://health.maryland.gov/preparedness/docs/MDH%20Extreme%20Heat%20Emergency%20Plan%202025.pdf) has a heat emergency plan and the state has a [resilience strategy](https://mdem.maryland.gov/pages/resilience-strategy.aspx), but there's no standing plan for long-term heat resilience.",
       "sourceUrl": "https://health.maryland.gov/preparedness/docs/MDH%20Extreme%20Heat%20Emergency%20Plan%202025.pdf"
     },
     "Named heat leader": {
@@ -1621,7 +1621,7 @@
     "Heat-ready homes": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Stretch and specialized energy codes](https://www.mass.gov/info-details/2025-massachusetts-building-energy-codes), energy standards in the tax credit plan and Mass Save heat pump incentives support cooler homes, but none requires cooling.",
+      "text": "[Stretch and specialized energy codes](https://www.mass.gov/info-details/2025-massachusetts-building-energy-codes), energy standards in the [tax credit plan](https://www.mass.gov/doc/2025-2026-lihtc-qap/download) and [Mass Save](https://www.masssave.com/HeatPumps) heat pump incentives support cooler homes, but none requires cooling.",
       "sourceUrl": "https://www.mass.gov/info-details/2025-massachusetts-building-energy-codes"
     },
     "Large-load cost and grid protections": {
@@ -1651,7 +1651,7 @@
     "Cooling investment in schools and childcare": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The School Building Authority's [Accelerated Repair Program](https://www.massschoolbuildings.org/programs/Accelerated_Repair) funds HVAC upgrades, and family childcare providers can get capital grants. Nothing covers school buses.",
+      "text": "The School Building Authority's [Accelerated Repair Program](https://www.massschoolbuildings.org/programs/Accelerated_Repair) funds HVAC upgrades, and family childcare providers can get [capital grants](https://www.mass.gov/info-details/early-education-and-out-of-school-time-capital-grants). Nothing covers school buses.",
       "sourceUrl": "https://www.massschoolbuildings.org/programs/Accelerated_Repair"
     },
     "Heat action plan": {
@@ -1947,7 +1947,7 @@
     "Large-load cost and grid protections": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[SB 4 (2025)](https://psc.mo.gov/General/Utility_Tariffs_for_Large_Load_Customers) requires large-load tariffs that make data centers pay their share of costs; Ameren and Evergy tariffs are approved. There's no curtailment requirement.",
+      "text": "[SB 4 (2025)](https://psc.mo.gov/General/Utility_Tariffs_for_Large_Load_Customers) requires large-load tariffs that make data centers pay their share of costs; Ameren and Evergy tariffs are [approved](https://psc.mo.gov/General/Utility_Tariffs_for_Large_Load_Customers). There's no curtailment requirement.",
       "sourceUrl": "https://psc.mo.gov/General/Utility_Tariffs_for_Large_Load_Customers"
     },
     "Worker heat standards": {
@@ -2365,7 +2365,7 @@
     "Heat safety standards for children": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Childcare must stay below [a maximum temperature](https://regulations.justia.com/states/new-jersey/title-3a/chapter-56/subchapter-4/section-3a-56-4-4), and districts must follow the athletic association's heat policy. There's no classroom standard and no rules for recess or PE.",
+      "text": "Childcare must stay below [a maximum temperature](https://regulations.justia.com/states/new-jersey/title-3a/chapter-56/subchapter-4/section-3a-56-4-4), and districts must follow the athletic association's [heat policy](https://koreystringer.institute.uconn.edu/hsssp-new-jersey). There's no classroom standard and no rules for recess or PE.",
       "sourceUrl": "https://regulations.justia.com/states/new-jersey/title-3a/chapter-56/subchapter-4/section-3a-56-4-4"
     },
     "Cooling investment in schools and childcare": {
@@ -2617,7 +2617,7 @@
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[A state heat resilience toolkit](https://www.ncdps.gov/news/press-releases/2024/04/22/new-state-heat-resilience-toolkit-offers-solutions-reduce-heat-related-health-problems) and a health-based heat alert system support local planning, but there's no statewide heat action plan.",
+      "text": "[A state heat resilience toolkit](https://www.ncdps.gov/news/press-releases/2024/04/22/new-state-heat-resilience-toolkit-offers-solutions-reduce-heat-related-health-problems) and a health-based [heat alert system](https://www.dph.ncdhhs.gov/programs/epidemiology/occupational-and-environmental-epidemiology/climate-and-your-health/extreme-heat/nc-heat-health-alert-system) support local planning, but there's no statewide heat action plan.",
       "sourceUrl": "https://www.ncdps.gov/news/press-releases/2024/04/22/new-state-heat-resilience-toolkit-offers-solutions-reduce-heat-related-health-problems"
     },
     "Named heat leader": {
@@ -2889,7 +2889,7 @@
     "Cooling affordability": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "All three parts: [arrearage management](https://oregoncub.org/news/blog/oregons-electric-utilities-launch-new-past-due-bill-programs/3354/) programs at the electric utilities, income-based discount rates, and LIHEAP summer cooling assistance open to eligible households, plus Medicaid cooling benefits (AC units, power banks).",
+      "text": "All three parts: [arrearage management](https://oregoncub.org/news/blog/oregons-electric-utilities-launch-new-past-due-bill-programs/3354/) programs at the electric utilities, [income-based discount rates](https://www.oregon.gov/puc/utilities/Documents/LIUPWG-OR-LowIncomePrograms.pdf), and [LIHEAP](https://www.oregon.gov/ohcs/energy-weatherization/Documents/state-plans/2027-liheap-model-plan-draft.pdf) summer cooling assistance open to eligible households, plus [Medicaid cooling benefits](https://www.oregon.gov/oha/HSD/OHP/Pages/Climate-Supports.aspx) (AC units, power banks).",
       "sourceUrl": "https://oregoncub.org/news/blog/oregons-electric-utilities-launch-new-past-due-bill-programs/3354/"
     },
     "Right to cooling": {
@@ -3049,7 +3049,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "A [25–30% low-income discount](https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2023-04/Low-Income%20Ratepayers%27%20Discount%20and%20Funding%20Sources%20RTO%20%284-3-23%29.pdf) and arrearage forgiveness, but no summer cooling assistance for bills or devices.",
+      "text": "A [25–30% low-income discount](https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2023-04/Low-Income%20Ratepayers%27%20Discount%20and%20Funding%20Sources%20RTO%20%284-3-23%29.pdf) and [arrearage forgiveness](https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2023-04/Low-Income%20Ratepayers%27%20Discount%20and%20Funding%20Sources%20RTO%20%284-3-23%29.pdf), but no summer cooling assistance for bills or devices.",
       "sourceUrl": "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2023-04/Low-Income%20Ratepayers%27%20Discount%20and%20Funding%20Sources%20RTO%20%284-3-23%29.pdf"
     },
     "Right to cooling": {
@@ -3449,7 +3449,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "An income-based electric discount (the HELP lifeline program) and summer cooling assistance through [LIHEAP](https://liheapch.acf.gov/profiles/Utah.htm), but no payment plans required before shutoff.",
+      "text": "An income-based electric discount ([the HELP lifeline program](https://liheapch.ncat.org/node/1325)) and summer cooling assistance through [LIHEAP](https://liheapch.acf.gov/profiles/Utah.htm), but no payment plans required before shutoff.",
       "sourceUrl": "https://liheapch.acf.gov/profiles/Utah.htm"
     },
     "Right to cooling": {
@@ -3577,7 +3577,7 @@
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Town heat guidance](https://www.healthvermont.gov/sites/default/files/document/env-ch-hot-weather-planning-guidance-summary.pdf) and the state resilience strategy cover heat, but there's no statewide heat plan.",
+      "text": "[Town heat guidance](https://www.healthvermont.gov/sites/default/files/document/env-ch-hot-weather-planning-guidance-summary.pdf) and the state [resilience strategy](https://climatechange.vermont.gov/resilience) cover heat, but there's no statewide heat plan.",
       "sourceUrl": "https://www.healthvermont.gov/sites/default/files/document/env-ch-hot-weather-planning-guidance-summary.pdf"
     },
     "Named heat leader": {
@@ -3595,7 +3595,7 @@
     "Resilient infrastructure funding": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The [Climate Superfund](https://climatechange.vermont.gov/climate-superfund) and resilience strategy support resilience where heat competes with other hazards.",
+      "text": "The [Climate Superfund](https://climatechange.vermont.gov/climate-superfund) and [resilience strategy](https://climatechange.vermont.gov/resilience) support resilience where heat competes with other hazards.",
       "sourceUrl": "https://climatechange.vermont.gov/climate-superfund"
     }
   },
@@ -3689,7 +3689,7 @@
     "Cooling affordability": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "[Clean energy law](https://app.leg.wa.gov/RCW/default.aspx?cite=19.405&full=true) requires utilities to fund low-income assistance and cut energy burdens, and disconnection notices must explain payment plans. Utilities only have to offer equal-payment plans, not plans for past-due bills, and there's no summer cooling assistance.",
+      "text": "[Clean energy law](https://app.leg.wa.gov/RCW/default.aspx?cite=19.405&full=true) requires utilities to fund low-income assistance and cut energy burdens, and [disconnection notices](https://apps.leg.wa.gov/wac/default.aspx?cite=480-100-128) must explain payment plans. Utilities only have to offer equal-payment plans, not plans for past-due bills, and there's no summer cooling assistance.",
       "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.405&full=true"
     },
     "Right to cooling": {
@@ -3701,7 +3701,7 @@
     "Heat-ready homes": {
       "status": "in-place",
       "label": "Why it's in place",
-      "text": "The [energy code](https://www.canarymedia.com/articles/heat-pumps/heat-pumps-now-required-for-new-homes-in-washington-state) requires heat pumps, which also cool, in new homes, and weatherization and cap-and-invest programs fund heat pumps in existing homes.",
+      "text": "The [energy code](https://www.canarymedia.com/articles/heat-pumps/heat-pumps-now-required-for-new-homes-in-washington-state) requires heat pumps, which also cool, in new homes, and weatherization and [cap-and-invest](https://www.commerce.wa.gov/program-index/home-electrification-and-appliance-rebate-hear-program) programs fund heat pumps in existing homes.",
       "sourceUrl": "https://www.canarymedia.com/articles/heat-pumps/heat-pumps-now-required-for-new-homes-in-washington-state"
     },
     "Large-load cost and grid protections": {
@@ -3731,13 +3731,13 @@
     "Cooling investment in schools and childcare": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "The [school bond guarantee](https://tre.wa.gov/financing-and-debt/other-programs/school-bond-guarantee-program) lowers construction costs, and Commerce grants fund backup power at schools, but no funding is dedicated to cooling.",
+      "text": "The [school bond guarantee](https://tre.wa.gov/financing-and-debt/other-programs/school-bond-guarantee-program) lowers construction costs, and [Commerce grants](https://www.commerce.wa.gov/lighting-the-way-how-valley-view-elementary-is-becoming-a-community-resilience-hub/) fund backup power at schools, but no funding is dedicated to cooling.",
       "sourceUrl": "https://tre.wa.gov/financing-and-debt/other-programs/school-bond-guarantee-program"
     },
     "Heat action plan": {
       "status": "partial",
       "label": "Why it's partial",
-      "text": "Heat appears in [the Climate Resilience Strategy](https://ecology.wa.gov/about-us/who-we-are/news/2024/sept-30-climate-resilience-strategy) and hazard mitigation plan, but there's no heat action plan.",
+      "text": "Heat appears in [the Climate Resilience Strategy](https://ecology.wa.gov/about-us/who-we-are/news/2024/sept-30-climate-resilience-strategy) and [hazard mitigation plan](https://mil.wa.gov/enhanced-hazard-mitigation-plan), but there's no heat action plan.",
       "sourceUrl": "https://ecology.wa.gov/about-us/who-we-are/news/2024/sept-30-climate-resilience-strategy"
     },
     "Named heat leader": {
