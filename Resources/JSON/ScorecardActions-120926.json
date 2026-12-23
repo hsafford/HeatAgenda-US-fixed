@@ -20,15 +20,15 @@
     "Agenda Policy": "Cooling affordability",
     "Recommendations": ["Protect energy access during hot weather"],
     "In Place": "(1) Payment plans or arrearage management required before shutoff. (2) An energy burden target or income-based bill program. (3) Summer cooling assistance (AC unit provision or bill help).",
-    "Partial": "One or two of the three actions.",
+    "Partial": "One or two of the three actions; or programs that cover only certain populations.",
     "Fastest First Step": "Open LIHEAP to summer cooling; direct or request the PUC to set an energy burden target."
   },
   {
     "Pillar": "Safe Homes",
     "Agenda Policy": "Heat-ready homes",
     "Recommendations": ["Create a heat-resilient housing supply", "Upgrade existing homes for extreme heat"],
-    "In Place": "Statewide effort to get cooling in new and existing homes. For new homes, codes and state housing funding (tax credit plan, housing trust funds) require cooling. For existing homes, housing programs (weatherization, repair, efficiency) support cooling upgrades. Prioritizing those without cooling is the gold standard, and noted as such.",
-    "Partial": "Some of the policies represented; cooling standards in only some state-funded housing; cool-roof or similar code provisions but no overall home cooling aim; or housing programs that don't fund cooling-related upgrades.",
+    "In Place": "Statewide effort to get cooling in new and existing homes. For new homes, codes and state housing funding (tax credit plan, housing trust funds) require cooling. For existing homes, housing programs (weatherization, repair, efficiency) support cooling upgrades for all households. Prioritizing those without cooling is the gold standard, and noted as such.",
+    "Partial": "Some of the policies represented; cooling standards in only some state-funded housing; cool-roof or similar code provisions but no overall home cooling aim; housing programs that don't fund cooling-related upgrades; or programs that only cover certain populations.",
     "Fastest First Step": "Write cooling explicitly into the next tax credit allocation plan and efficiency program goals."
   },
   {
