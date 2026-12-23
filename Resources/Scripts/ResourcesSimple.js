@@ -15,11 +15,11 @@ SERVICES.forEach(s => {
   $('#Services').append(li)
 })
 
-/* Resources grouped by pillar: featured first, then FAS, then external */
-const rank = r => (r.featured ? 0 : r.source === 'FAS' ? 1 : 2)
+/* Resources grouped by pillar: FAS first, then external, otherwise in listed order */
+const rank = r => (r.source === 'FAS' ? 0 : 1)
 
 PILLARS.forEach(p => {
-  const items = RESOURCES.filter(r => r.pillar === p).sort((a, b) => rank(a) - rank(b) || b.year - a.year)
+  const items = RESOURCES.filter(r => r.pillar === p).sort((a, b) => rank(a) - rank(b))
   const sec = document.createElement('section')
   sec.className = 'PillarList'
   sec.dataset.pillar = p
@@ -27,7 +27,7 @@ PILLARS.forEach(p => {
   sec.innerHTML = `<h3 class="PillarListHead">${esc(p)}</h3>
     <ul>${items.map(r => `
       <li data-text="${esc((r.title + ' ' + r.desc + ' ' + (r.org || '')).toLowerCase())}">
-        <a href="${r.url}"${r.source === 'External' ? ' target="_blank" rel="noopener"' : ''}>${esc(r.title)}</a>
+        <a href="${r.url}" target="_blank" rel="noopener">${esc(r.title)}</a>
         <span class="ResSource ResSource--${r.source}">${r.source === 'FAS' ? 'FAS' : esc(r.org) + ' ↗'}</span>
         <p>${esc(r.desc)}</p>
       </li>`).join('')}
@@ -79,6 +79,9 @@ function update() {
     sec.hidden = !sec.querySelector('li:not([hidden])')
   })
 
+  $('#Empty').textContent = pillar && !q
+    ? `${pillar} resources are coming soon.`
+    : 'No resources match your search.'
   $('#Empty').hidden = matches.length > 0
   renderPager(paged, pages, start, visible.length, matches.length)
 }
@@ -147,11 +150,30 @@ document.addEventListener('click', e => {
 })
 
 /*
-  Where requests go. Paste the form-service endpoint here (for example a
-  Formspree form URL, https://formspree.io/f/xxxxxxx), set up to email the
-  FAS inbox. While it's empty, the form only shows a "not sent" note.
+  Where requests go. For now the button opens an email to FORM_EMAIL in the
+  visitor's own mail app, filled in from the form, and they press send there.
+  To send straight from the page instead, paste a form-service URL (for example
+  https://formspree.io/f/xxxxxxx) into FORM_ENDPOINT; it takes priority.
 */
+const FORM_EMAIL = 'gwickerson@fas.org'
 const FORM_ENDPOINT = ''
+
+function requestMailto(form) {
+  const f = form.elements
+  const role = f.role.value === 'Other' ? `Other: ${f.role_other.value}` : f.role.value
+  const support = f.service.selectedOptions[0].text
+  const body = [
+    ['Name', f.name.value],
+    ['Email', f.email.value],
+    ['Organization or office', f.org.value],
+    ['Role', role],
+    ['State', f.state.value],
+    ['Type of support', support],
+  ].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`)
+  if (f.msg.value) body.push('', 'What they need:', f.msg.value)
+  const subject = `Heat policy support request: ${support}`
+  return `mailto:${FORM_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.join('\n').replace(/\r?\n/g, '\r\n'))}`
+}
 
 const note = $('#FormNote')
 const showNote = (text, isError = false) => {
@@ -164,7 +186,10 @@ $('#RequestForm').addEventListener('submit', async e => {
   e.preventDefault()
   const form = e.target
   if (!FORM_ENDPOINT) {
-    showNote('Not sent: this form isn’t connected to an inbox yet.')
+    const link = document.createElement('a')
+    link.href = requestMailto(form)
+    link.click()
+    showNote(`Your request should open in your email app. Press send there to finish. If nothing opens, email us at ${FORM_EMAIL}.`)
     return
   }
   const btn = form.querySelector('button[type=submit]')

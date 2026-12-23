@@ -1,20 +1,14 @@
-// Sample data for the Resources page sketches (resources-option-a/b/c.html).
-// Titles marked "sample" are placeholders, not real publications.
+// Content for the Implementation Support page (resources-option-c.html).
+//
+// To add a resource, copy an entry in RESOURCES and edit it:
+//   source: 'FAS' for work FAS led or co-led, otherwise 'External' plus org
+//   Within each pillar, FAS items show first, then the order below.
 
 export const PILLARS = [
-  'Safe Workplaces',
   'Safe Homes',
+  'Safe Workplaces',
   'Safe Schools and Childcare',
   'Safe Communities',
-]
-
-export const TYPES = [
-  'Model Policy',
-  'Issue Brief',
-  'Memo',
-  'Toolkit',
-  'Testimony & Comments',
-  'Data & Tools',
 ]
 
 export const SERVICES = [
@@ -45,87 +39,61 @@ export const SERVICES = [
 ]
 
 export const RESOURCES = [
-  // Safe Workplaces
-  { title: 'Model State Heat Illness Prevention Standard', type: 'Model Policy', pillar: 'Safe Workplaces', source: 'FAS', year: 2026, featured: true,
-    desc: 'Bill language for indoor and outdoor worker protections: rest, shade, water, acclimatization, and heat illness prevention plans.' },
-  { title: 'Protecting Workers When Federal Rules Stall', type: 'Issue Brief', pillar: 'Safe Workplaces', source: 'FAS', year: 2026,
-    desc: 'What states and cities can do under existing authority while a federal heat standard is pending.' },
-  { title: 'Sample Testimony: State Workplace Heat Standard', type: 'Testimony & Comments', pillar: 'Safe Workplaces', source: 'FAS', year: 2025,
-    desc: 'Adaptable testimony template for legislative hearings on occupational heat protections.' },
-  { title: 'OSHA National Emphasis Program on Heat', type: 'Data & Tools', pillar: 'Safe Workplaces', source: 'External', org: 'U.S. Department of Labor', year: 2022,
-    desc: 'Federal enforcement program for heat-related hazards, a reference point for state plans.' },
-
   // Safe Homes
-  { title: 'Model Ordinance: Maximum Indoor Temperature for Rentals', type: 'Model Policy', pillar: 'Safe Homes', source: 'FAS', year: 2026, featured: true,
-    desc: 'Ordinance language setting a cooling standard for rental housing, with enforcement and tenant-protection provisions.' },
-  { title: 'Utility Shutoff Protections During Extreme Heat', type: 'Memo', pillar: 'Safe Homes', source: 'FAS', year: 2026,
-    desc: 'Options for regulators and legislatures to pause disconnections during heat events.' },
-  { title: 'Cooling as a Basic Need: Funding Options for States', type: 'Issue Brief', pillar: 'Safe Homes', source: 'FAS', year: 2025,
-    desc: 'How LIHEAP, Medicaid flexibilities, and state funds can pay for cooling access.' },
-  { title: 'Heat-Ready Housing Checklist', type: 'Toolkit', pillar: 'Safe Homes', source: 'External', org: 'Partner organization', year: 2025,
-    desc: 'Practical checklist for housing authorities and landlords preparing for heat season.' },
+  { title: 'Air Conditioning Prevalence and Heat Risk', pillar: 'Safe Homes', source: 'FAS',
+    url: 'https://fas.org/publication/uneven-heat-death-risk-despite-air-conditioning/',
+    desc: 'FAS and Groundswell published a report modeling how access to residential air conditioning can reduce heat-related deaths in three cities: Boston, Minneapolis, and Houston.' },
+  { title: 'Too Hot Not to Handle', pillar: 'Safe Homes', source: 'FAS',
+    url: 'https://fas.org/publication/too-hot-not-to-handle/',
+    desc: 'This toolkit introduces policy principles for resilient cooling and outlines policy options state and local governments can use to expand access to it.' },
+  { title: 'Extreme Heat and Urban Heat Island Code Overlay', pillar: 'Safe Homes', source: 'External', org: 'New Buildings Institute',
+    url: 'https://newbuildings.org/resource/extreme-heat-and-urban-heat-island-code-overlay/',
+    desc: 'The New Buildings Institute offers model building code language on cool surfaces and maximum indoor temperatures that jurisdictions can adapt into an ordinance, zoning code, or incentive program.' },
+  { title: 'Utility Disconnections Dashboard', pillar: 'Safe Homes', source: 'External', org: 'Energy Justice Lab',
+    url: 'https://utilitydisconnections.org/',
+    desc: 'The Energy Justice Lab, co-directed by researchers at Indiana University and the University of Pennsylvania, tracks utility disconnections across the country and the state policies that protect customers, including during hot weather.' },
+
+  // Safe Workplaces
+  { title: 'Protect Workers from Heat', pillar: 'Safe Workplaces', source: 'FAS',
+    url: 'https://protectworkersfromheat.org/',
+    desc: 'Partnership of FAS, BlueGreen Alliance, and the Natural Resources Defense Council to showcase the best workplace heat protections; assist partners in drafting legislation, regulations, and bargaining language; and help advocates pursue worker heat protections.' },
+  { title: 'Model Occupational Heat Standard', pillar: 'Safe Workplaces', source: 'External', org: 'Harvard Law School',
+    url: 'https://emmettclinic.law.harvard.edu/publication/model-occupational-heat-standard/',
+    desc: 'Harvard Law School’s Emmett Environmental Law & Policy Clinic partnered with FAS and other organizations on this annotated model standard, which gives policymakers regulatory language they can adapt to protect workers from heat in their own jurisdictions.' },
+  { title: 'Preventing Heat Illness in Agricultural Settings', pillar: 'Safe Workplaces', source: 'External', org: 'Vermont Law and Graduate School',
+    url: 'https://cafs.vermontlaw.edu/wp-content/uploads/preventing-heat-illness-in-agricultural-workplace-2025.pdf',
+    desc: 'Vermont Law and Graduate School’s Center for Agriculture and Food Systems, in partnership with Farmworker Justice, reviews state measures to address heat in the workplace and offers a template rule policymakers can use as a starting point.' },
 
   // Safe Schools and Childcare
-  { title: 'Back-to-School in Extreme Heat Toolkit', type: 'Toolkit', pillar: 'Safe Schools and Childcare', source: 'FAS', year: 2026, featured: true,
-    desc: 'Guidance for districts and state agencies on heat-safe school openings, athletics, and facilities.' },
-  { title: 'Model Policy: Heat Action Plans for School Districts', type: 'Model Policy', pillar: 'Safe Schools and Childcare', source: 'FAS', year: 2026,
-    desc: 'State statute requiring district heat plans, with indoor temperature thresholds and activity guidance.' },
-  { title: 'Comment Letter: Childcare Licensing and Heat', type: 'Testimony & Comments', pillar: 'Safe Schools and Childcare', source: 'FAS', year: 2025,
-    desc: 'Example comments on adding heat safety to childcare licensing rules.' },
-  { title: 'Heat and Learning: Research Summary', type: 'Data & Tools', pillar: 'Safe Schools and Childcare', source: 'External', org: 'Research partner', year: 2024,
-    desc: 'Evidence on how classroom heat affects learning outcomes and attendance.' },
+  { title: 'Back to School in Extreme Heat Toolkit', pillar: 'Safe Schools and Childcare', source: 'FAS',
+    url: './Resources/Assets/Documents/back-to-school-in-extreme-heat-toolkit.pdf',
+    desc: 'The toolkit outlines a week of action messaging framework, provides scripts and sample language for various stakeholders, and highlights a few policy options to protect students, teachers, and staff in schools.' },
+  { title: 'Play It Cool', pillar: 'Safe Schools and Childcare', source: 'External', org: 'Aspen Institute',
+    url: 'https://www.aspeninstitute.org/programs/energy-and-environment-program/play-it-cool/',
+    desc: 'The Aspen Institute launched its Play It Cool public service campaign to keep children safe as extreme heat increasingly affects youth sports and outdoor play.' },
+  { title: 'HeatReady Schools', pillar: 'Safe Schools and Childcare', source: 'External', org: 'Arizona State University',
+    url: 'https://globalfutures.asu.edu/heatready/schools/about/',
+    desc: 'Arizona State University’s HeatReady Schools program offers an educator toolkit and 30 recommendations, spanning training, prevention, school policy, community, and environment, to help schools prepare for and respond to heat.' },
+  { title: 'Exertional Heat Illness Policy Template', pillar: 'Safe Schools and Childcare', source: 'External', org: 'Korey Stringer Institute',
+    url: 'https://koreystringer.institute.uconn.edu/templates/',
+    desc: 'The University of Connecticut’s Korey Stringer Institute provides policy templates for athletic programs, including a fill-in policy for preventing and treating exertional heat illness.' },
 
   // Safe Communities
-  { title: 'The Extreme Heat Tech Stack: The Solutions Leaders Urgently Need', type: 'Issue Brief', pillar: 'Safe Communities', source: 'FAS', year: 2026, featured: true,
-    desc: 'The data, forecasting, and early-warning tools state and local leaders need to manage heat risk.' },
-  { title: 'Model Policy: Chief Heat Officer and Heat Response Plan', type: 'Model Policy', pillar: 'Safe Communities', source: 'FAS', year: 2026,
-    desc: 'Executive order and ordinance language creating a heat lead and a coordinated response plan.' },
-  { title: 'NWS HeatRisk', type: 'Data & Tools', pillar: 'Safe Communities', source: 'External', org: 'NOAA / CDC', year: 2024,
-    desc: 'Health-based heat forecast to trigger alerts, cooling centers, and outreach.' },
-  { title: 'Heat.gov Planning & Preparedness', type: 'Data & Tools', pillar: 'Safe Communities', source: 'External', org: 'NIHHIS', year: 2024,
-    desc: 'Federal hub of heat planning guides, maps, and funding opportunities.' },
+  { title: 'Heat Plan Database', pillar: 'Safe Communities', source: 'FAS',
+    url: 'https://heatplans.urbantech.info/',
+    desc: 'FAS, in collaboration with Cornell Public Health, the Jacobs Technion-Cornell Institute, and the Redstone Global Center at George Washington University, created a database compiling local action plans across US states and cities.' },
+  { title: 'Smart Surfaces Policy Tracker', pillar: 'Safe Communities', source: 'External', org: 'Smart Surfaces Coalition',
+    url: 'https://smartsurfacespolicy.org/policies/',
+    desc: 'The Smart Surfaces Coalition’s tracker offers model ordinance language, compares regulatory metrics across communities, and analyzes the U.S. policy landscape around cool and green roofs, porous and permeable pavements, low-carbon concrete, urban forestry, and more.' },
+  { title: 'Building Heat Resilient Communities', pillar: 'Safe Communities', source: 'External', org: 'UCLA',
+    url: 'https://innovation.luskin.ucla.edu/publication/building-heat-resilient-communities/',
+    desc: 'UCLA, Arizona State University, and the University of Arizona created this toolkit, with a planning framework and workbook, to help communities assess, plan for, and implement strategies to address extreme heat.' },
+  { title: 'HeatRisk Tool', pillar: 'Safe Communities', source: 'External', org: 'National Weather Service',
+    url: 'https://heat.gov/data-tools/heatrisk-tool/',
+    desc: 'The National Weather Service forecasts the potential heat risk over a 24-hour period.' },
+  { title: 'Heat.gov', pillar: 'Safe Communities', source: 'External', org: 'NIHHIS',
+    url: 'https://heat.gov/',
+    desc: 'The National Integrated Heat Health Information System (NIHHIS)’s website compiles science, resources, and information about federal programs to reduce heat risk.' },
 ]
 
-// Real external links for the External items (used by sketch C).
-const EXT_URLS = {
-  'OSHA National Emphasis Program on Heat': 'https://www.osha.gov/enforcement/directives/cpl-03-00-024',
-  'NWS HeatRisk': 'https://www.wpc.ncep.noaa.gov/heatrisk/',
-  'Heat.gov Planning & Preparedness': 'https://www.heat.gov',
-}
-RESOURCES.forEach(r => {
-  r.url = EXT_URLS[r.title] || '#'
-  r.format = r.source === 'External' ? 'Web' : (r.type === 'Model Policy' ? 'DOCX + PDF' : 'PDF')
-})
-
-export const pillarSlug =(p) => p.toLowerCase().replace(/[^a-z]+/g, '-')
-
-export const typeIcon = {
-  'Model Policy': '§',
-  'Issue Brief': '◧',
-  'Memo': '✎',
-  'Toolkit': '⚒',
-  'Testimony & Comments': '❝',
-  'Data & Tools': '▦',
-}
-
-export function resourceCard(r, { showPillar = true } = {}) {
-  const li = document.createElement('li')
-  li.className = 'ResCard'
-  li.dataset.pillar = r.pillar
-  li.dataset.type = r.type
-  li.dataset.source = r.source
-  li.innerHTML = `
-    <a class="ResCardLink" href="${r.url || '#'}"${r.source === 'External' ? ' target="_blank" rel="noopener"' : ''}>
-      <div class="ResCardTop">
-        <span class="ResType">${r.type}</span>
-        <span class="ResSource ResSource--${r.source}">${r.source === 'FAS' ? 'FAS' : (r.org || 'External')}</span>
-      </div>
-      <h3 class="ResCardTitle">${r.title}</h3>
-      <p class="ResCardDesc">${r.desc}</p>
-      <div class="ResCardMeta">
-        ${showPillar ? `<span class="ResPillarDot">${r.pillar}</span>` : ''}
-        <span>${r.year}</span>
-      </div>
-    </a>`
-  return li
-}
+export const pillarSlug = (p) => p.toLowerCase().replace(/[^a-z]+/g, '-')
